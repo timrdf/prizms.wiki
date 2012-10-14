@@ -21,3 +21,5 @@ Visualizations are frequently discussed and treated in qualitatively different w
 Clearly, the work from the visualization community shows that there are many possibilities and considerations
 
 Data manipulation is an inherent part of creating visualizations.
+
+How can a single small contribution impact the largest possible community?
