@@ -4,7 +4,7 @@ Visualizations are useful and ubiquitous. They are *useful* because they enable 
 
 Because visualizations provide so much value to so many people, it stands to reason that **it should be as easy as possible to make the most effective visualizations for the task at hand**. Conversely, when fewer people are empowered to create visualizations and they expend more time to create poorer results, a nontrivial amount of intellectual progress is lost. And because of the ubiquity of visualization use, *any* inefficiency or inadequacy of *any* approach is compounded to a profound and inexcusable intellectual debt.
 
-Visualization design is a struggle to understand the world.
+Ultimately, visualization design is a struggle to understand the world.
 
 The fundamental purpose of visualization is to communicate and share common domain models.
 
