@@ -1,6 +1,6 @@
 ### Abstract
 
-Visualizations are useful and ubiquitous. Visualizations are useful for a myriad of purposes because they enable insights and facilitate communication. They can stand across time to be referenced and re-referenced by a variety of audiences with varying sets of objectives. Visualizations are also commonplace within virtually every human endeavor, from formal scientific studies to personal decision making.
+Visualizations are useful and ubiquitous. They are useful for a myriad of purposes because they enable insights and facilitate communication. They can stand across time to be referenced and re-referenced by a variety of audiences with varying sets of objectives. Visualizations are also commonplace within virtually every human endeavor, from formal scientific studies to personal decision making.
 
 Because visualizations provide so much value to so many people, it stands to reason that it should be as easy as possible to make the most effective visualizations for the task at hand. When fewer people take more time to create poorer visualizations, a significant amount of productivity is lost. 
 
