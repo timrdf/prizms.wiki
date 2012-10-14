@@ -4,15 +4,15 @@ Visualizations are useful and ubiquitous. They are *useful* because they enable 
 
 Because visualizations provide so much value to so many people, it stands to reason that **it should be as easy as possible to make the most effective visualizations for the task at hand**. Conversely, when fewer people are empowered to create visualizations and they expend more time to create poorer results, a nontrivial amount of intellectual progress is lost. Because of the ubiquity of visualization use, *any* inefficiency or inadequacy of *any* approach is compounded to a profound and inexcusable intellectual debt.
 
-Ultimately, visualization design is a struggle to understand the world. Thus, any approach to the design and creation of a visualization should be evaluated according to *how many* people are enabled to earn *how much* intellectual progress.
+Ultimately, visualization design is a struggle to understand the world. Thus, any approach to the design and creation of a visualization should be evaluated according to *how many* people are enabled to earn *how much* intellectual progress. To find inefficiencies, we identify four inherent roles involved in the visualization design and creation process:
 
-The fundamental purpose of visualization is to communicate and share common domain models.
-
-Four roles are involved in the creation of visualization: 
 * the data producer, 
 * the domain expert, 
 * the visualization designer, and 
 * the audience.
+
+The fundamental purpose of visualization is to communicate and share common domain models.
+
 
 While a visualization is being designed, Visualization design implicitly involves the development models for the domain of analysis. models of the domain, done in spite of the data's model of the domain. The visualization implementations impute 
 
