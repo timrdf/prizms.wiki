@@ -1,6 +1,6 @@
 ### Abstract
 
-Visualizations are useful and ubiquitous. They are useful because they enable insights and facilitate communication. They are used within virtually every human endeavor, from formal scientific studies to personal decision making. They can also stand across time to be referenced and re-referenced by a variety of audiences with varying sets of objectives. 
+Visualizations are useful and ubiquitous. They are useful because they enable insights and facilitate communication. They are ubiquitous because they are used within virtually every human endeavor, from formal scientific studies to personal decision making. They can also stand across time to be referenced and re-referenced by a variety of audiences with varying sets of objectives. 
 
 Because visualizations provide so much value to so many people, it stands to reason that it should be as easy as possible to make the most effective visualizations for the task at hand. When fewer people take more time to create poorer visualizations, a significant amount of productivity is lost. 
 
