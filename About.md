@@ -8,13 +8,15 @@ Visualization design is a struggle to understand the world.
 
 The fundamental purpose of visualization is to communicate and share common domain models.
 
-Three roles are involved in the creation of visualization: the domain expert, the visualization designer, and the audience.
+Four roles are involved in the creation of visualization: 
+* the data producer, 
+* the domain expert, 
+* the visualization designer, and 
+* the audience.
 
 While a visualization is being designed, Visualization design implicitly involves the development models for the domain of analysis. models of the domain, done in spite of the data's model of the domain. The visualization implementations impute 
 
 Visualizations are frequently discussed and treated in qualitatively different ways than the data from which they are constructed. At a fundamental level, there is very little difference between data and their visualizations. In
-
-
 
 Clearly, the work from the visualization community shows that there are many possibilities and considerations
 
