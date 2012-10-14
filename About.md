@@ -4,4 +4,14 @@ Visualizations are useful for a myriad of purposes. They enable insights and und
 
 Because visualizations provide so much value to so many people, it stands to reason that it should be as easy as possible to make the most effective visualizations for the task at hand. When fewer people take more time to create poorer visualizations, a significant amount of productivity is lost. 
 
+Visualization design is a struggle to understand the world.
+
+While a visualization is being designed, Visualization design implicitly involves the development models for the domain of analysis. models of the domain, done in spite of the data's model of the domain. The visualization implementations impute 
+
 Visualizations are frequently discussed and treated in qualitatively different ways than the data from which they are constructed. At a fundamental level, there is very little difference between data and their visualizations. In
+
+
+
+Clearly, the work from the visualization community shows that there are many possibilities and considerations
+
+Data manipulation is an inherent part of creating visualizations.
