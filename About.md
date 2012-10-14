@@ -1,5 +1,3 @@
-### Abstract
-
 Visualizations are useful and ubiquitous. 
 * They are *useful* because they enable insights and facilitate communication. 
 * They are *ubiquitous* because they are used within virtually every intellectual human endeavor from personal decision making to formal scientific study. Visualizations can also stand across time to be referenced and re-referenced by a variety of audiences that represent varying sets of objectives. 
