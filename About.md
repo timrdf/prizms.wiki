@@ -2,7 +2,7 @@
 
 Visualizations are useful and ubiquitous. They are *useful* because they enable insights and facilitate communication. They are *ubiquitous* because they are used within virtually every intellectual human endeavor, from personal decision making to formal scientific studies. Visualizations can also stand across time to be referenced and re-referenced by a variety of audiences with varying sets of objectives. 
 
-Because visualizations provide so much value to so many people, it stands to reason that it should be as easy as possible to make the most effective visualizations for the task at hand. When fewer people are able to create visualizations, and they take more time to create poorer results, intellectual productivity and progress is unnecessarily inhibited.
+Because visualizations provide so much value to so many people, it stands to reason that it should be as easy as possible to make the most effective visualizations for the task at hand. When fewer people are able to create visualizations, and they take more time to create poorer results, a significant amount of intellectual progress is lost.
 
 Visualization design is a struggle to understand the world.
 
