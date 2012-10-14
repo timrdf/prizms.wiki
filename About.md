@@ -4,7 +4,7 @@ Visualizations are useful and ubiquitous.
 
 Because visualizations provide so much value to so many people, it stands to reason that **it should be as easy as possible to make the most effective visualizations for the task at hand**. Conversely, when fewer people are empowered to create visualizations and they expend more time to create poorer results, a nontrivial amount of intellectual progress is lost. Because of the ubiquity of visualization use, *any* inefficiency or inadequacy or inaccessibility of *any* approach is compounded to amass a **profound intellectual debt**. The cost of this intellectual debt is poorer understanding of the world which can lead to poorer decision making.
 
-Ultimately, visualization design is a struggle to understand the world. Thus, any approach to the design and creation of a visualization should be evaluated according to *how many* people are enabled to earn *how much* progress within *their own* intellectual pursuits. To explore the causes of inefficiencies, we distinguish four inherent roles involved in the visualization design and creation process:
+Ultimately, visualization design is a struggle to understand the world. Thus, any approach to the design and creation of a visualization should be evaluated according to *how many* people are enabled to earn *how much* progress within *their own* intellectual pursuits. To explore the causes of inefficiencies, we distinguish four roles inherently involved in the visualization design and creation process:
 
 * the data producer, 
 * the domain expert, 
