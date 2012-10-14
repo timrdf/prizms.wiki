@@ -11,7 +11,7 @@ Ultimately, visualization design is a struggle to understand the world. Thus, an
 * the visualization designer, and 
 * the audience.
 
-These four roles can be used to frame any visualization design and creation effort.
+These four roles can be used to frame any visualization design and creation effort. In the simplest efforts, a single person serves all four roles. They created the data, they know what the data represent, they know what the audience needs to do with the data, they *are* the audience, they know the appropriate visual strategies to apply, and they know how to implement the desired visualization.
 
 The fundamental purpose of visualization is to communicate and share common domain models.
 
