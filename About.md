@@ -20,6 +20,8 @@ These four roles can be used to frame a visualization design effort so that we c
 
 In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, the cost required to communicate among the roles is not expended. Problems arise, however, in the much more common cases where these four roles are fulfilled by different individuals. Consider a relatively simple case where two individuals proficiently fulfill these four roles: one colleague provides field data to another in the same research group, who then creates a visualization for their own purpose. The difference between this case and the simplest case is illustrated below.
 
+<img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles.png" width="200px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
+
 The fundamental purpose of visualization is to communicate and share common domain models.
 
 
