@@ -19,7 +19,7 @@ These four roles can be used to frame a visualization design effort so that we c
 * she knows the technologies that create visualizations, so she can implement the desired visualization; and
 * she made the visualization, so she knows how to interpret and use it to fulfill her objectives.
 
-In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, the cost required to communicate among those roles is minimized. Problems arise, however, in the much more common cases where these four roles are fulfilled by different individuals. Consider a second (relatively simple) case where two individuals proficiently fulfill the same four roles: a researcher provides field data to another colleague in the same research group, who then creates a visualization for his own purpose. The difference between this case and the previous one is illustrated below.
+In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, the cost required to communicate among those roles is minimized. Problems arise, however, in the much more common cases where these four roles are fulfilled by different individuals. Consider a second (relatively simple) case where two individuals proficiently fulfill the same four roles. For example, when a researcher provides field data to another colleague in the same research group, who then creates a visualization for his own purpose. The difference between this case and the previous one is illustrated below.
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles-2.png" width="700px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
 
