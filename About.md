@@ -43,3 +43,13 @@ Clearly, the work from the visualization community shows that there are many pos
 Data manipulation is an inherent part of creating visualizations.
 
 How can a single small contribution impact the largest possible community?
+
+### Technology Components
+
+* csv2rdf4lod-automation
+* DataFAQS
+* LODSPeakr
+* d3.js (qb.js?)
+* RH's cognitive modeling system
+
+Linked Data and semantic web throughout.
