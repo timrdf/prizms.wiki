@@ -71,7 +71,7 @@ Linked Data and semantic web throughout. Pump primed with comprehensive analysis
 
 #### Contributions
 
-The contributions of this work are focused towards three relatively distinct communities.
+The contributions of this work are focused towards four relatively distinct communities.
 
 For the visualization community:
 * Convince them that their current socio-technical practices do not scale.
@@ -85,6 +85,10 @@ For the semantic web community:
 
 For the provenance community:
 * Demonstrate the use of provenance within a loosely-coupled data ecosystem.
+
+For the cognitive science community:
+* Demonstrate how Linked Data can enable presumption-free working memory and more adaptive cognitive agents.
+* Apply cognitive modeling to real-world problems.
 
 #### Related work
 
