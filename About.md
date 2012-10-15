@@ -95,4 +95,5 @@ For the cognitive science community:
 #### Related work
 
 * Many eyes is not open
+* Tableaux is not open
 * VIVO looks at academic publication network (reuse their ontology - and system?)
