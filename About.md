@@ -46,6 +46,7 @@ How can a single small contribution impact the largest possible community?
 
 ### Technology Components
 
+* CKAN
 * csv2rdf4lod-automation
 * DataFAQS
 * LODSPeakr
