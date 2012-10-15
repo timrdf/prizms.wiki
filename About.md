@@ -85,6 +85,7 @@ For the semantic web community:
 
 For the provenance community:
 * Demonstrate the use of provenance within a loosely-coupled data ecosystem.
+* Characterizations of the problems and development of solutions.
 
 For the cognitive science community:
 * Demonstrate how Linked Data can enable presumption-free working memory and more adaptive cognitive agents.
