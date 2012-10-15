@@ -35,20 +35,9 @@ In this second case, the costs remain relatively small, since the visualization 
 
 Comparing these three cases convinces us that the source of inefficiency is the transition between and among different individuals that serve different roles within the visualization creation process.
 
+The fundamental purpose of visualization is to communicate and share common domain models. Visualizations are frequently discussed and treated in qualitatively different ways than the data from which they are constructed. At a fundamental level, there is very little difference between data and their visualizations. While a visualization is being designed, visualization design implicitly involves the development models for the domain of analysis. models of the domain, done in spite of the data's model of the domain. The visualization implementations impute meaning into the underlying data -- leaving the original data just as meaningless for the next use. Data manipulation is an inherent part of creating visualizations.
 
-
-The fundamental purpose of visualization is to communicate and share common domain models.
-
-
-While a visualization is being designed, Visualization design implicitly involves the development models for the domain of analysis. models of the domain, done in spite of the data's model of the domain. The visualization implementations impute 
-
-Visualizations are frequently discussed and treated in qualitatively different ways than the data from which they are constructed. At a fundamental level, there is very little difference between data and their visualizations. In
-
-Clearly, the work from the visualization community shows that there are many possibilities and considerations
-
-Data manipulation is an inherent part of creating visualizations.
-
-How can a single small contribution impact the largest possible community?
+Clearly, the work from the visualization community shows that there are many possibilities and considerations. How can a single small contribution impact the largest possible community?
 
 #### Approach
 
