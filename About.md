@@ -56,6 +56,7 @@ Although Prizms' lofty objectives can provide end users with a valuable service,
 
 * CKAN
 * csv2rdf4lod-automation
+* PROV-O + PML-3
 * DataFAQS
 * LODSPeakr
 * d3.js (qb.js?)
