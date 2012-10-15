@@ -22,7 +22,7 @@ In many ways, this simplest case is an ideal situation. If one person proficient
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles.png" width="700px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
 
-In this second case, the costs remain relatively small, since the visualization designer *is* the audience of the visualization result, *and* the creator and the audience are both domain experts and are familiar with the original data.
+In this second case, the costs remain relatively small, since the visualization designer *is* the audience of the visualization result, and the designer and the audience are both domain experts familiar with the original data.
 
 The fundamental purpose of visualization is to communicate and share common domain models.
 
