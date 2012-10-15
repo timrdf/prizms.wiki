@@ -27,7 +27,7 @@ In this second case, the costs remain relatively small, since the visualization 
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles-3.png" width="700px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
 
-Comparing these three cases convinces us that the source of inefficiency is the transition between and among different individuals *serving different roles* within the visualization creation process.
+Comparing these three cases convinces us that the source of inefficiency is the transition between and among different individuals that serve different roles within the visualization creation process.
 
 
 
