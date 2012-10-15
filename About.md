@@ -54,3 +54,5 @@ How can a single small contribution impact the largest possible community?
 * RH's cognitive modeling system
 
 Linked Data and semantic web throughout.
+
+<img src="https://raw.github.com/timrdf/prizms/master/doc/technology-components.png" width="700px" alt="Prisms system architecture"/>
