@@ -6,32 +6,33 @@ Because visualizations provide so much value to so many people, it stands to rea
 
 #### Inefficiencies in visualization design
 
-Ultimately, visualization design is a struggle to understand the world. Thus, any approach to the design and creation of a visualization should be evaluated according to *how many* people are enabled to earn *how much* progress within *their own* intellectual pursuits. To explore the causes of inefficiencies, we distinguish four roles inherently involved in the visualization design and creation process:
+Ultimately, visualization design is a struggle to understand the world. Thus, any approach to the design and creation of a visualization should be evaluated according to *how many* people are enabled to earn *how much* progress within *their own* intellectual pursuits. To explore the causes of inefficiencies, we distinguish five roles inherently involved in the visualization design and creation process:
 
 * the data producer, 
 * the domain expert, 
-* the visualization designer, and 
+* the visualization designer, 
+* the visualization implementer, and 
 * the audience.
 
-These four roles can be used to frame a visualization design effort so that we can find, understand, and fix sources of inefficiency. In the simplest case, consider a single person serving all four roles, i.e.,
+These five roles can be used to frame a visualization design effort so that we can find, understand, and fix sources of inefficiency. In the simplest case, consider a single person serving all five roles, i.e., 
 
 * she created the data, so she knows what the data represent; 
-* she *is* the audience, so she knows the tasks that she needs to perform; 
+* she is an expert in the topic, so understands the content;
 * she knows the tradeoffs of the many visual techniques that can be applied, so she can select the appropriate visual strategy;
 * she knows the technologies that create visualizations, so she can implement the desired visualization; and
-* she made the visualization, so she knows how to interpret and use it to fulfill her objectives.
+* she *is* the audience, so she knows how to interpret the visualization and the tasks that she needs to perform; 
 
-In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, the cost required to communicate among those roles is minimized. Problems arise, however, in the much more common cases where these four roles are fulfilled by different individuals. Consider a second (relatively simple) case where two individuals proficiently fulfill the same four roles. For example, when a researcher provides field data to another colleague in the same research group, who then creates a visualization for his own purpose. The difference between this case and the previous one is illustrated below.
+In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, the cost required to communicate among those roles is minimized. Problems arise, however, in the much more common cases where these five roles are fulfilled by different individuals. Consider a second (relatively simple) case where two individuals proficiently fulfill the same five roles. For example, when a researcher provides field data to another colleague in the same research group, who then creates a visualization for his own purpose. The difference between this case and the previous one is illustrated below.
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles-2.png" width="700px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
 
-    Figure 1: Two cases are relatively simple because the same individual fulfill all or most of the four roles.
+    Figure 1: Two cases are relatively simple because the same individual fulfill all or most of the five roles.
 
-In this second case, the costs remain relatively small, since the visualization designer *is* the audience of the visualization result, and both the designer and the audience are domain experts familiar with the original data (i.e., they are the same person). In a third case (illustrated below), we can consider a more complex situation where four distinct individuals each fulfill the four different roles. Surely, the cost to produce the same visualization as in the previous two cases would be greater.
+In this second case, the costs remain relatively small, since the visualization designer *is* the audience of the visualization result, and both the designer and the audience are domain experts familiar with the original data (i.e., they are the same person). In a third case (illustrated below), we can consider a more complex situation where five distinct individuals each fulfill the five different roles. Surely, the cost to produce the same visualization as in the previous two cases would be greater.
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles-3.png" width="700px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
 
-    Figure 2: A third use case is more costly when distinct individuals fulfill each of the four roles.
+    Figure 2: A third use case is more costly when distinct individuals fulfill each of the five roles.
 
 Comparing these three cases convinces us that the source of inefficiency is the transition between and among different individuals that serve different roles within the visualization creation process.
 
