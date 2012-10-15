@@ -16,7 +16,7 @@ These four roles can be used to frame a visualization design effort so that we c
 * She created the data, so she knows what the data represent; 
 * she *is* the audience, so she knows the tasks that the audience needs to perform; 
 * she knows the tradeoffs of the many visual techniques that can be applied, so she can select the appropriate visual strategy; and 
-* she knows and can manipulate the technologies that create visualizations, so she can implement the desired visualization.
+* she knows the technologies that create visualizations, so she can implement the desired visualization.
 
 The fundamental purpose of visualization is to communicate and share common domain models.
 
