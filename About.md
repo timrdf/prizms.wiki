@@ -2,7 +2,11 @@ Visualizations are useful and ubiquitous.
 * They are *useful* because they enable insights and facilitate communication. Visualizations increase our understanding of the world and help us make better decisions.
 * They are *ubiquitous* because they are used within virtually every intellectual human endeavor, from informal personal decisions to formal scientific study. Visualizations can also stand through time to be referenced (and re-referenced) by various audiences with objectives that vary through time. 
 
+### Compounding intellectual debt
+
 Because visualizations provide so much value to so many people, it stands to reason that **it should be as easy as possible to make the most effective visualizations for the task at hand**. Conversely, when fewer people are able to create visualizations and they expend more time to create poorer results, a degree of intellectual progress is lost. Because the need for visualization is so ubiquitous, *any* inefficiency or inadequacy or inaccessibility of *any* approach compounds to amass a **profound intellectual debt**. The cost of this intellectual debt is a poorer understanding of the world and thus poorer decision making about how to affect its future.
+
+### Inefficiencies in visualization design
 
 Ultimately, visualization design is a struggle to understand the world. Thus, any approach to the design and creation of a visualization should be evaluated according to *how many* people are enabled to earn *how much* progress within *their own* intellectual pursuits. To explore the causes of inefficiencies, we distinguish four roles inherently involved in the visualization design and creation process:
 
@@ -43,6 +47,8 @@ Clearly, the work from the visualization community shows that there are many pos
 Data manipulation is an inherent part of creating visualizations.
 
 How can a single small contribution impact the largest possible community?
+
+### Approach
 
 Prizms is a data ecosystem built around the hypothesis that *really good visualizations* can be created faster and more easily when the data being visualized is *really well structured*. Prizms attempts to break the traditional visualization development paradigm by generating visuals in a "pull forward" fashion that does not require direct user action. When visualizations come "for free", users can spend more time focusing on their current objectives in their problem domain.
 
