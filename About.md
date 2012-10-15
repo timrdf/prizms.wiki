@@ -1,6 +1,6 @@
 Visualizations are useful and ubiquitous. 
 * They are *useful* because they enable insights and facilitate communication. Visualizations increase our understanding of the world and help us make better decisions.
-* They are *ubiquitous* because they are used within virtually every intellectual human endeavor, from informal personal decisions to formal scientific study. Visualizations can also stand through time to be referenced (and re-referenced) by a variety of audiences with objectives that vary through time. 
+* They are *ubiquitous* because they are used within virtually every intellectual human endeavor, from informal personal decisions to formal scientific study. Visualizations can also stand through time to be referenced (and re-referenced) by various audiences with objectives that vary through time. 
 
 Because visualizations provide so much value to so many people, it stands to reason that **it should be as easy as possible to make the most effective visualizations for the task at hand**. Conversely, when fewer people are able to create visualizations and they expend more time to create poorer results, a nontrivial amount of intellectual progress is lost. Because the need and use of visualization is so ubiquitous, *any* inefficiency or inadequacy or inaccessibility of *any* approach is compounded to amass a **profound intellectual debt**. The cost of this intellectual debt is poorer understanding of the world and thus poorer decision making.
 
