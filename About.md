@@ -14,7 +14,7 @@ Ultimately, visualization design is a struggle to understand the world. Thus, an
 These four roles can be used to frame a visualization design effort so that we can find, understand, and fix sources of inefficiency. In the simplest case, consider a single person serving all four roles, i.e.,
 
 * she created the data, so she knows what the data represent; 
-* she *is* the audience, so she knows the tasks that the she needs to perform; 
+* she *is* the audience, so she knows the tasks that she needs to perform; 
 * she knows the tradeoffs of the many visual techniques that can be applied, so she can select the appropriate visual strategy;
 * she knows the technologies that create visualizations, so she can implement the desired visualization; and
 * she made the visualization, so she knows how to interpret and use it to fulfill her objectives.
