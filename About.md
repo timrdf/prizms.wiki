@@ -61,6 +61,32 @@ Although Prizms' lofty objectives can provide end users with a valuable service,
 * d3.js (qb.js?)
 * RH's cognitive modeling system
 
-Linked Data and semantic web throughout.
+Linked Data and semantic web throughout. Pump primed with comprehensive analysis of visualization community:
+* papers
+* implementations, data
+* people (affiliations, graduations, transitions to new affiliations, collaborations)
+* attended conferences
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/technology-components.png" width="700px" alt="Prisms system architecture"/>
+
+#### Contributions
+
+The contributions of this work are focused towards three relatively distinct communities.
+
+For the visualization community:
+* Convince them that their current socio-technical practices do not scale.
+* Demonstrate to them how new socio-technical practices can accelerate progress in their field.
+* Inspire action from them to adopt newer socio-technical practices.
+
+For the semantic web community:
+* Comprehensive information about the state-of-art within the visualization community.
+* Demonstrate the application of the state-of-actinable-practice within the visualization community.
+* Demonstrate the application of Linked Data and semantic web principles to a comprehensive, real-world problem.
+
+For the provenance community:
+* Demonstrate the use of provenance within a loosely-coupled data ecosystem.
+
+#### Related work
+
+* Many eyes is not open
+* VIVO looks at academic publication network (reuse their ontology - and system?)
