@@ -15,8 +15,9 @@ These four roles can be used to frame a visualization design effort so that we c
 
 * she created the data, so she knows what the data represent; 
 * she *is* the audience, so she knows the tasks that the she needs to perform; 
-* she knows the tradeoffs of the many visual techniques that can be applied, so she can select the appropriate visual strategy; and 
-* she knows the technologies that create visualizations, so she can implement the desired visualization.
+* she knows the tradeoffs of the many visual techniques that can be applied, so she can select the appropriate visual strategy;
+* she knows the technologies that create visualizations, so she can implement the desired visualization; and
+* she made the visualization, so she knows how to interpret and use it to fulfill her objectives.
 
 In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, the cost required to communicate among the roles is minimized. Problems arise, however, in the much more common cases where these four roles are fulfilled by different individuals. Consider a second (relatively simple) case where two individuals proficiently fulfill the same four roles: a researcher provides field data to another colleague in the same research group, who then creates a visualization for his own purpose. The difference between this case and the previous one is illustrated below.
 
