@@ -27,6 +27,9 @@ In this second case, the costs remain relatively small, since the visualization 
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles-3.png" width="700px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
 
+
+
+
 The fundamental purpose of visualization is to communicate and share common domain models.
 
 
