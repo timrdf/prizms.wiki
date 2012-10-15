@@ -18,7 +18,7 @@ These four roles can be used to frame a visualization design effort so that we c
 * she knows the tradeoffs of the many visual techniques that can be applied, so she can select the appropriate visual strategy; and 
 * she knows the technologies that create visualizations, so she can implement the desired visualization.
 
-In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, effort to communicate between the role is not expended.
+In many ways, this simplest case is an ideal situation. If one person proficiently fulfills all roles in a visualization effort, effort to communicate between the roles is not expended. Problems arise, however, in the much more common cases where these four roles are fulfilled by different individuals. 
 
 The fundamental purpose of visualization is to communicate and share common domain models.
 
