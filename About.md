@@ -44,7 +44,9 @@ The fundamental purpose of visualization is to communicate, and shared domain mo
 
 Clearly, the work from the visualization community shows that there are many possibilities and considerations. But how can a single small contribution impact the largest possible community?
 
-   \sum model exchange
+```
+\sum model exchange
+```
 
 #### Approach
 
