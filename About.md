@@ -1,4 +1,4 @@
-If we had explicit visualization knowledge, how much more cheaply could we make visualizations, and how much better would they be?
+If we used explicit visualization knowledge, how much more cheaply could we make visualizations, and how much better would they be?
 
 Visualizations are useful and ubiquitous. 
 * They are *useful* because they enable insights and facilitate communication. Visualizations increase our understanding of the world and help us make better decisions.
