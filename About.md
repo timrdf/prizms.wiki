@@ -40,9 +40,9 @@ Comparing these three cases convinces us that the source of inefficiency is the 
 
 #### Exchanging models is costly
 
-The fundamental purpose of visualization is to communicate, and shared domain models are at the core of communication. Visualizations are frequently discussed and treated in qualitatively different ways than the data from which they are constructed. At a fundamental level, there is very little difference between data and their visualizations. While a visualization is being designed, visualization design implicitly involves the development models for the domain of analysis. models of the domain, done in spite of the data's model of the domain. The visualization implementations impute meaning into the underlying data -- leaving the original data just as meaningless for the next use. Data manipulation is an inherent part of creating visualizations.
+The fundamental purpose of visualization is to communicate, and shared domain models are at the core of communication. Visualizations are frequently discussed and treated in qualitatively different ways than the data from which they are constructed. At a fundamental level, there is very little difference between data and their visualizations. While a visualization is being designed, visualization design implicitly involves the development of models for the domain of analysis. Often, visualization models of the domain are created in spite of the data's model of the domain, instead of as a complement to it. Visualization implementations impute meaning into the underlying data, whilst leaving the original data just as meaningless as it was for the next use. Data manipulation is an inherent part of creating visualizations, but is virtually never a first class entity in the discussions of the visualization community.
 
-Clearly, the work from the visualization community shows that there are many possibilities and considerations. How can a single small contribution impact the largest possible community?
+Clearly, the work from the visualization community shows that there are many possibilities and considerations. But how can a single small contribution impact the largest possible community?
 
 #### Approach
 
