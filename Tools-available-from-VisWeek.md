@@ -5,3 +5,4 @@
 * http://www.informatik.uni-rostock.de/~ct/software/TrajectoryVis/TrajectoryVis.html
 * https://engineering.purdue.edu/HIVELab/projects/SimulSort/
 * http://www.justintalbot.com/research/slope-ratio-model/
+* http://aviz.fr/Research/VisualSedimentation
