@@ -34,7 +34,7 @@ In this second case, the costs remain relatively small, since the visualization 
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/visual-design-roles-3.png" width="700px" alt="Simplest and relatively simple cases for the fulfillment of roles in visualization creation"/>
 
-    Figure 2: A third use case is more costly when distinct individuals fulfill each of the five roles.
+    Figure 2: A third case is more costly when distinct individuals fulfill each of the five roles.
 
 Comparing these three cases convinces us that the source of inefficiency is the transition between and among different individuals that serve different roles within the visualization creation process.
 
