@@ -44,6 +44,8 @@ The fundamental purpose of visualization is to communicate, and shared domain mo
 
 Clearly, the work from the visualization community shows that there are many possibilities and considerations. But how can a single small contribution impact the largest possible community?
 
+   \sum model exchange
+
 #### Approach
 
 Prizms is a data ecosystem built around the hypothesis that *really good visualizations* can be created faster and more easily when the data being visualized is *really well structured*. Prizms attempts to break the traditional visualization development paradigm by generating visuals in a "pull forward" fashion that does not require direct user action. When visualizations come "for free", users can spend more time focusing on their current objectives in their problem domain.
