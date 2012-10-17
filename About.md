@@ -19,7 +19,7 @@ Ultimately, visualization design is a struggle to understand the world. Thus, an
 These five roles can be used to frame a visualization design effort so that we can find, understand, and fix sources of inefficiency. In the simplest case, consider a single person serving all five roles, i.e., 
 
 * she created the data, so she knows what the data represent; 
-* she is an expert in the topic, so understands the content;
+* she is an expert in the topic, so she understands the content;
 * she knows the tradeoffs of the many visual techniques that can be applied, so she can select the appropriate visual strategy;
 * she knows the technologies that create visualizations, so she can implement the desired visualization; and
 * she *is* the audience, so she knows how to interpret the visualization and the tasks that she needs to perform; 
