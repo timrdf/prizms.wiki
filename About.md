@@ -50,6 +50,8 @@ Clearly, the work from the visualization community shows that there are many pos
 
 #### Approach
 
+If explicit visualization knowledge were used, the number of model exchanges would be reduced and thus would reduce the cost to create visualizations.
+
 Prizms is a data ecosystem built around the hypothesis that *really good visualizations* can be created faster and more easily when the data being visualized is *really well structured*. Prizms attempts to break the traditional visualization development paradigm by generating visuals in a "pull forward" fashion that does not require direct user action. When visualizations come "for free", users can spend more time focusing on their current objectives in their problem domain.
 
 Although Prizms' lofty objectives can provide end users with a valuable service, Prizms more importantly stands as a reflection of the visualization community's state-of-practice in open and actionable visualization knowledge.
