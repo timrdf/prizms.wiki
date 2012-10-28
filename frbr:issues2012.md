@@ -1,4 +1,5 @@
 Title: **Towards Data-Centric Digital Communities: An example for the Department of Health and Human Services**
+Date: October 31, 2012, at [Department of Cognitive Science Colloquium](http://www.cogsci.rpi.edu/pl/issues-cognitive-science/issues-talk-100001054)
 
 ### Abstract
 
