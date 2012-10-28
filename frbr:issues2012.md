@@ -1,4 +1,4 @@
-Towards Data Centric Digital Communities: An example for the Department of Health and Human Services
+Towards Data-Centric Digital Communities: An example for the Department of Health and Human Services
 
 ### Abstract
 
