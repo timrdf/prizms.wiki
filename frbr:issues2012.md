@@ -1,0 +1,3 @@
+### Abstract
+
+The World Wide Web has made it easier for academics, governments, and hobbyists to distribute data about their topics of interest. This variety of content offers a great potential for consumers to conduct their own novel explorations into topics that both affects and interests them. However, several challenges stand between the current state of practice and uninhibited democratic data use.
