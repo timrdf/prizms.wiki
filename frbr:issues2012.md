@@ -2,7 +2,7 @@
 * Date: October 31, 2012, at [Department of Cognitive Science Colloquium](http://www.cogsci.rpi.edu/pl/issues-cognitive-science/issues-talk-100001054)
 * slides: [7 MB pdf](http://bit.ly/RsFGUL)
 * Previous issues talks: [Spring 2010 (second talk at @36 minutes)](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-video-archive?vid=118&egid=&pageid=509&siteid=26), [Spring 2011](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:-Issues-in-Cognitive-Science-talk-2011), [Spring 2012](https://github.com/timrdf/DataFAQs/wiki/frbr:lebo2012issues)
-* @timrdf
+* [@timrdf](https://twitter.com/timrdf)
 
 ### Abstract
 
