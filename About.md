@@ -103,3 +103,4 @@ For the cognitive science community:
 * Many eyes is not open
 * Tableaux is not open
 * VIVO looks at academic publication network (reuse their ontology - and system?)
+* http://lists.okfn.org/pipermail/ckan-dev/2012-November/003369.html
