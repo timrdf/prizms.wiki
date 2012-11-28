@@ -63,3 +63,7 @@ It would be nice to have all format descriptions. We could do so by following th
 * 1 could be done with a SPARQL query
 * 2+3 could be done in a SADI service that annotates with pronom:strFileFormatID property
 * 4 could be done with [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh)
+
+## Running DROID from the command line
+
+The GUI tosses a lot of Exceptions that prevent DROID from running. Hopefully the command line interface will circumvent these issues. Fortunately, the GUI gives documentation on how to do that. "The best way to access help about how to use the command line is from the DROID GUI navigating to: Help -> Help -> Profiling your files -> Command line control [1](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/9n8kpJoWxzU)"
