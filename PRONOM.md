@@ -92,3 +92,5 @@ Type: Container Version:  20120828  File name: container-signature-20120828.xml
 Type: Binary Version:  63  File name: DROID_SignatureFile_V63.xml
 Type: Binary Version:  65  File name: DROID_SignatureFile_V65.xml
 ```
+
+It's not clear where DROID stores the signature files locally. They are listed [here](http://www.nationalarchives.gov.uk/aboutapps/pronom/droid-signature-files.htm).
