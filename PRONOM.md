@@ -1,4 +1,4 @@
-The [DROID (Digital Record and Object Identification)](http://digital-preservation.github.com/droid/) tool reports formats that are maintained by [PRONOM](http://www.nationalarchives.gov.uk/aboutapps/pronom/), which reinvented content negotiation that needs to be reverse engineered.
+The [DROID (Digital Record and Object Identification)](http://digital-preservation.github.com/droid/) tool reports formats that are maintained by [PRONOM](http://www.nationalarchives.gov.uk/aboutapps/pronom/), which reinvented a form of content negotiation that needs to be reverse engineered.
 
 ## Descriptions of file formats:
 
