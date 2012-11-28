@@ -110,8 +110,9 @@ file "`pwd`/container-signature-20120828.xml" --open-archives --recurse --quiet
 
 The above does not give the full output that that GUI does. It only gives the node and its format. It does not provide:
 
+* the file nesting structure ("parent node")
 * md5 of the node
-* description of the format
+* description of the node's format
 
 ```
 zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-command-line-6.1.jar!/META-INF/MANIFEST.MF,Unknown
