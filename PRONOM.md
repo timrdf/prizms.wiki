@@ -99,11 +99,13 @@ It's not clear where DROID stores the signature files locally. They are listed [
 
 It's not clear where DROID stores the container signature files locally. One is available in github as [container-signature-20120828.xml](https://github.com/digital-preservation/droid/blob/master/droid-container/src/main/resources/container-signature-20120828.xml).
 
-My best stab at running in No Profile mode:
+My best stab at running in No Profile mode (scroll right):
 
 ```
 bash-3.2$ java -Xmx2048m -jar droid-binary-6.1-bin/droid-command-line-6.1.jar --no-profile-resource "`pwd`/droid-binary-6.1-bin" --signature-file "`pwd`/../../DROID_SignatureFile_V65.xml"  --container-
 file "`pwd`/container-signature-20120828.xml" --open-archives --recurse --quiet
+
+
 ```
 
 The above does not give the full output that that GUI does. It only gives the node and its format. It does not provide:
