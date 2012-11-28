@@ -108,7 +108,7 @@ file "`pwd`/container-signature-20120828.xml" --open-archives --recurse --quiet
 
 ```
 
-The above does not give the full output that that GUI does. It only gives the node and its format. It does not provide:
+The above command does not give the full output that the GUI provides; It only gives the node and its format. It does not provide, but we'd like to get:
 
 * the file nesting structure ("parent node")
 * md5 of the node
