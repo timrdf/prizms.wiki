@@ -135,7 +135,7 @@ zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-comma
 .
 
 <Droid/6.1/guess-for/ui-spring.xml/1>
-   a dc:format;
+   a dc:format, rdf:Statement;
    sio:references <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
    prov:wasAttributedTo <Droid/6.1/looking-at/ui-spring.xml>;
 .
