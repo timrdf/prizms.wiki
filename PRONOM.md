@@ -125,5 +125,23 @@ zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-comma
 ## Provenance of file format assertions
 
 ```
-<ui-spring.xml> dc:format <fmt/101> .
+<ui-spring.xml>
+
+  # unqualified triple.
+  dc:format <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
+
+  # qualification of triple
+  sio:attribute [
+     a dc:format;
+     sio:value <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
+     prov:wasAttributedTo [
+        a prov:Agent;
+        prov:specializationOf pronom:Droid/6.1;
+        prov:entity           pronom:Droid/6.1;
+
+        a prov:Attribution;
+        prov:hadPlan droid:extension; # or, droid:bit-sequence-analysis
+     ];
+  ];
+.
 ```
