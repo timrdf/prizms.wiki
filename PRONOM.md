@@ -17,6 +17,31 @@ The following curl command will retrieve an XML description of format `263`. The
 curl -F strAction='Save As XML' -F strFileFormatID=1001 \
 http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx
 ```
+The curl command returns:
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<PRONOM-Report xmlns="http://pronom.nationalarchives.gov.uk">
+  <report_format_detail>
+    <FileFormat>
+      <FormatID>1001</FormatID>
+      <FormatName>Microsoft Works Spreadsheet for DOS</FormatName>
+      <FormatVersion>3a</FormatVersion>
+      <FormatAliases>
+      </FormatAliases>
+      <FormatFamilies>
+      </FormatFamilies>
+      <FormatTypes>Spreadsheet</FormatTypes>
+...
+```
+
+and the CSV version returns:
+
+```
+"File Format ID","Format Name","Format Version","Other names","Identifiers: Type, Identifier","Format Families","Classification","Disclosure","Description","Technical Environment","Orientation","Byte Orders","Related File Formats: Relationship Type, Related Format ID, Related Format Name, Related Format Version","Release Date","Withdrawn Date","Developers: Developer ID, Developer Name","Support: Support ID, Support Name","Provenance Source ID","Provenance Source Name","Provenance Source Date","Provenance Description","Last Updated Date","Format Note","Documents: Document ID, Display Text, Document Type, Availability, Availability Note, 'Authors: Author ID, Author Name', Publication Date, Title, 'Publishers: Publisher ID, Publisher Name', 'Document Identifiers: Type, Identifier', Document Rights, Document Note","External Signatures: Signature ID, Signature Type, Signature","Internal Signatures: Signature ID, Signature Name, Signature Description, 'Byte Sequence: Position Type, Offset, Byte ordering, Value'","Compression Types: Compression ID, Compression Name, Compression Version, Compression Other Names, 'Compression Identifiers: Type, Identifier', Family, Description, Lossiness, Release Date, Withdrawn Date, 'Developers: Developer ID, Developer Name', 'Support: Support ID, Support Name', Compression Documentation, Compression Rights, Compression Note","Character Encodings: Encoding ID, Encoding Name, Encoding Version, Encoding Aliases, 'Encoding Identifiers: Type, Identifier', Family, Description, Code Page, Code Unit Width, Encoding Form Width, Release Date, Withdrawn Date, 'Developers: Developer ID, Developer Name', 'Support: Support ID, Support Name', Encoding Documentation, Encoding IPR, Encoding Note","Rights: IPR ID, IPR Type, IPR Date, 'Owners: Owner ID, Owner Name', IPR Jurisdiction, Licence Details, 'IPR Identifiers: Type, Identifier', IPR Note","Reference Files: Reference File ID, Reference File Name, 'Reference File Identifiers: Type, Identifier', Reference File Description, Reference File Documentation, Reference File Rights, Reference File Note","Properties: Name, Description, Type, Value, Minimum Value, Maximum Value, Risk, High Risk" 
+"1001","Microsoft Works Spreadsheet for DOS","3a","","PUID,fmt/263;","","Spreadsheet","","PUID deprecated. Please see fmt/166: Microsoft Works Spreadsheet 1-5","","Text","","","","","","","1","Digital Preservation Department / The National Archives","25 Feb 2010","","25 Feb 2010","","","981,File extension,wks;","","","","","",""
+```
+
 
 
 Using the same pattern as above, the following POST will obtain the description of format http://www.nationalarchives.gov.uk/pronom/fmt/17
