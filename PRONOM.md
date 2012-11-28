@@ -213,3 +213,27 @@ Jim's WWW would say:
    ];
 .
 ```
+
+Nested bundles should fix:
+
+```
+implicit_has-attribute:format_62 
+   a dcterms:format ;
+   e1:method value_of_method:Extension ;
+   e1:extension_mismatch "false"^^xsd:boolean .
+```
+
+to become:
+
+```
+implicit_has-attribute:format_62 
+   a dcterms:format ;
+   e1:extension_mismatch "false"^^xsd:boolean;
+   prov:wasAttributedTo [
+      a prov:Agent, prov:Attribution;
+      prov:agent <spec_of_droid>;
+      prov:specializationOf <droid/6.1>;
+      prov:hadPlan value_of_method:Extension ;
+   ];
+.
+```
