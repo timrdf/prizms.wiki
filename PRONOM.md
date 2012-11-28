@@ -55,7 +55,7 @@ curl -F strAction='Save As XML' -F strFileFormatID=616 \
 http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx
 ```
 
-Many formats are listed in PRONOM's [release notes](http://www.nationalarchives.gov.uk/aboutapps/pronom/release-notes.xml). It might be that all formats are listed at []()`//InternalSignature[@ID]`
+Many formats are listed in PRONOM's [release notes](http://www.nationalarchives.gov.uk/aboutapps/pronom/release-notes.xml). It might be that all formats are listed at [DROID_SignatureFile_V65.xml](http://www.nationalarchives.gov.uk/documents/DROID_SignatureFile_V65.xml)`//InternalSignature[@ID]`
 
 ## Gather them all
 
