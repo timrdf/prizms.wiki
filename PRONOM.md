@@ -11,7 +11,7 @@ When the DROID output uses format identifier `263`, the page source of http://ww
 ​</form>​
 ```
 
-The following curl command will retrieve an XML description of format `263`. The same can be done for CSV by changing the value of `strAction`. Unfortunately, the `strFileFormatID` does not match the format identifier.
+The following curl command will retrieve an XML description of format `263`. The same can be done for CSV by changing the value of `strAction`. Unfortunately, the `strFileFormatID` does not match the format identifier, so we have to work through the HTML page to determine the command.
 
 ```curl -F strAction='Save As XML' -F strFileFormatID=1001 http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx```
 
