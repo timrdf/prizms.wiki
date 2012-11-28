@@ -60,7 +60,6 @@ It would be nice to have all format descriptions. We could do so by following th
 * 3) Parse the HTML for the format's `strFileFormatID`
 * 4) Retrieve the XML and CSV descriptions of the format using the curl command pattern above.
 
-
 * 1 could be done with a SPARQL query
 * 2+3 could be done in a SADI service that annotates with pronom:strFileFormatID property
 * 4 could be done with [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh)
