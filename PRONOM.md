@@ -158,3 +158,41 @@ pronom:Droid/6.1 a prov:Agent .
 http://www.semanticdesktop.org/ontologies/nfo/
 
 (TODO: revisit `domain_instances/tw-data-gov/boulder-svn-on-boulder-datagov/source/lebot-rpi-edu/boulder-datagov-droid/version/2012-Nov-28`)
+
+```
+<http://logd.tw.rpi.edu/source/lebot-rpi-edu/dataset/boulder-datagov-droid/version/2012-Nov-28/412846>
+   rdfs:label "412846" ;
+   dcterms:identifier "412846" ;
+   coin:slug "412846" ;
+   nfo:belongsToContainer <http://logd.tw.rpi.edu/source/lebot-rpi-edu/dataset/boulder-datagov-droid/version/2012-Nov-28/412829> ;
+   prov:atLocation <file:///Users/datagov/compare-datagov-dirs/analyze/all-raw/csv2rdf4lod/data/source/data.gov/1610/version/2009-May-18/source> ;
+   nfo:fileName "source" ;
+   a nfo:Folder ;
+   dcterms:modified "2010-06-06T14:05:04-04:00"^^xsd:dateTime ;
+   e1:extension_mismatch "false"^^xsd:boolean ;
+.
+
+<http://logd.tw.rpi.edu/source/lebot-rpi-edu/dataset/boulder-datagov-droid/version/2012-Nov-28/412855> 
+   rdfs:label "412855" ;
+   dcterms:identifier "412855" ;
+   coin:slug "412855" ;
+   nfo:belongsToContainer <http://logd.tw.rpi.edu/source/lebot-rpi-edu/dataset/boulder-datagov-droid/version/2012-Nov-28/412846> ;
+   prov:atLocation <file:///Users/datagov/compare-datagov-dirs/analyze/all-raw/csv2rdf4lod/data/source/data.gov/1610/version/2009-May-18/source/Rank_Gender_Race.xls> ;
+   nfo:fileName "Rank_Gender_Race.xls" ;
+   e1:method "Extension" ;
+   nfo:fileSize "0"^^xsd:integer ;
+   a nfo:FileDataObject ;
+   e1:ext "xls" ;
+   dcterms:modified "2010-06-06T14:05:03-04:00"^^xsd:dateTime ;
+   e1:extension_mismatch "false"^^xsd:boolean ;
+   prov:specializationOf <http://logd.tw.rpi.edu/id/file/md5/d41d8cd98f00b204e9800998ecf8427e> ;
+   e1:format_count "7"^^xsd:integer ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/172> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/173> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/174> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/175> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/176> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/177> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/178> ;
+.
+```
