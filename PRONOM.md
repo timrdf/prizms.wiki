@@ -67,3 +67,11 @@ It would be nice to have all format descriptions. We could do so by following th
 ## Running DROID from the command line
 
 The GUI tosses a lot of java exceptions that prevent DROID from profiling the files. Hopefully the command line interface will circumvent these issues. Fortunately, the GUI gives documentation on how to do that. According to [Ross Spencer](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/9n8kpJoWxzU), "The best way to access help about how to use the command line is from the DROID GUI navigating to: `Help -> Help -> Profiling your files -> Command line control`."
+
+The documentation doesn't make it obvious where the executable is. It's:
+
+```
+droid-binary-6.1-bin$ java -Xmx2048m -jar droid-command-line-6.1.jar
+```
+
+(from [the zip](https://github.com/downloads/digital-preservation/droid/droid-binary-6.1-bin.zip) mentiond [here](http://digital-preservation.github.com/droid/))
