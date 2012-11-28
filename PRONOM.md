@@ -1,5 +1,7 @@
 The [DROID (Digital Record and Object Identification)](http://digital-preservation.github.com/droid/) tool reports formats that are maintained by [PRONOM](http://www.nationalarchives.gov.uk/aboutapps/pronom/), which reinvented a form of content negotiation that needs to be reverse engineered. PRONOM is part of [PREMIS](http://www.loc.gov/standards/premis/tools.html) and has a draft [RDFS schema](http://test.linkeddatapronom.nationalarchives.gov.uk/vocabulary/pronom-vocabulary.htm).
 
+DROID has a [github](https://github.com/digital-preservation/droid) and [Google Group](https://groups.google.com/forum/?fromgroups#!forum/droid-list).
+
 ## Descriptions of file formats:
 
 When the DROID output uses format identifier `263`, the page source of http://www.nationalarchives.gov.uk/pronom/fmt/263 contains the form data that can used to obtain XML or CSV descriptions of the format:
@@ -88,4 +90,3 @@ Type: Container Version:  20120828  File name: container-signature-20120828.xml
 Type: Binary Version:  63  File name: DROID_SignatureFile_V63.xml
 Type: Binary Version:  65  File name: DROID_SignatureFile_V65.xml
 ```
-
