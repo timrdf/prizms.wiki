@@ -152,3 +152,9 @@ zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-comma
 
 pronom:Droid/6.1 a prov:Agent .
 ```
+
+## Converting the full DROID output to RDF
+
+http://www.semanticdesktop.org/ontologies/nfo/
+
+(TODO: revisit `domain_instances/tw-data-gov/boulder-svn-on-boulder-datagov/source/lebot-rpi-edu/boulder-datagov-droid/version/2012-Nov-28`)
