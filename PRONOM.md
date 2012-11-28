@@ -196,3 +196,20 @@ http://www.semanticdesktop.org/ontologies/nfo/
    dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/178> ;
 .
 ```
+
+Jim's WWW would say:
+
+```
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/172> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/173> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/174> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/175> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/176> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/177> ;
+   dcterms:format <http://www.nationalarchives.gov.uk/pronom/fmt/178> ;
+   sio:has-attribute [
+      a dcterms:format;
+      sio:count 7;
+   ];
+.
+```
