@@ -229,6 +229,7 @@ to become:
 implicit_has-attribute:format_62 
    a dcterms:format ;
    e1:extension_mismatch "false"^^xsd:boolean;
+   sio:references <http://www.nationalarchives.gov.uk/pronom/x-fmt/111>;
    prov:wasAttributedTo [
       a prov:Agent, prov:Attribution;
       prov:agent <spec_of_droid>;
