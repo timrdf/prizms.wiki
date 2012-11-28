@@ -56,6 +56,6 @@ http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx
 It would be nice to have all format descriptions. We could do so by following these steps:
 
 * Find all formats mentioned in our DROID output (e.g. `263`)
-* Retrieve http://www.nationalarchives.gov.uk/pronom/fmt/`$FMT` as HTML
+* Retrieve http://www.nationalarchives.gov.uk/pronom/fmt/{FMT} as HTML
 * Parse the HTML for the format's `strFileFormatID`
 * Retrieve the XML and CSV descriptions of the format using the curl command pattern above.
