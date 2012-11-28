@@ -73,3 +73,19 @@ The documentation doesn't make it obvious where the executable is. It is (from [
 ```
 droid-binary-6.1-bin$ java -Xmx2048m -jar droid-command-line-6.1.jar
 ```
+
+Some useful arguments:
+
+```
+bash-3.2$ java -Xmx2048m -jar droid-command-line-6.1.jar --version
+6.1
+
+bash-3.2$ java -Xmx2048m -jar droid-command-line-6.1.jar --download-signature-update
+No signature updates are available
+
+bash-3.2$ java -Xmx2048m -jar droid-command-line-6.1.jar --list-signature-files
+Type: Container Version:  20120828  File name: container-signature-20120828.xml
+Type: Binary Version:  63  File name: DROID_SignatureFile_V63.xml
+Type: Binary Version:  65  File name: DROID_SignatureFile_V65.xml
+```
+
