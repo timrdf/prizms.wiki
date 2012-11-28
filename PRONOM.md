@@ -131,11 +131,13 @@ zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-comma
   dc:format <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
 
   # qualification of triple
-  sio:has-attribute [
-     a dc:format;
-     sio:references <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
-     prov:wasAttributedTo <Droid/6.1/looking-at/ui-spring.xml>;
-  ];
+  sio:has-attribute <Droid/6.1/guess-for/ui-spring.xml/1>;
+.
+
+<Droid/6.1/guess-for/ui-spring.xml/1>
+   a dc:format;
+   sio:references <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
+   prov:wasAttributedTo <Droid/6.1/looking-at/ui-spring.xml>;
 .
 
 <Droid/6.1/looking-at/ui-spring.xml>
