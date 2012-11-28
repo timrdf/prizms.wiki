@@ -50,3 +50,12 @@ Using the same pattern as above, the following POST will obtain the description 
 curl -F strAction='Save As XML' -F strFileFormatID=616 \
 http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx
 ```
+
+## Gather them all
+
+It would be nice to have all format descriptions. We could do so by following these steps:
+
+* Find all formats mentioned in our DROID output (e.g. `263`)
+* Retrieve http://www.nationalarchives.gov.uk/pronom/fmt/`<FMT>` as HTML
+* Parse the HTML for the format's `strFileFormatID`
+* Retrieve the XML and CSV descriptions of the format using the curl command pattern above.
