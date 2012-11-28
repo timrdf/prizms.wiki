@@ -1,0 +1,20 @@
+[PRONOM](http://www.nationalarchives.gov.uk/aboutapps/pronom/)
+
+## Descriptions of file formats:
+
+When the DROID output uses format identifier `263`, the page source of http://www.nationalarchives.gov.uk/pronom/fmt/263 contains the form data that can used to obtain XML or CSV descriptions of the format:
+
+```
+<form action=​"/​PRONOM/​Format/​proFormatDetailListAction.aspx" id=​"frmSaveAs" name=​"SaveAs" method=​"post">​
+  <input type=​"hidden" id=​"hidSaveFormAction" name=​"strAction"       value>​
+  <input type=​"hidden"                        name=​"strFileFormatID" value=​"1001">
+​</form>​
+```
+
+
+```curl -F strAction='Save As XML' -F strFileFormatID=1001 http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx```
+
+
+Using the same pattern as above, the following POST will obtain the description of format http://www.nationalarchives.gov.uk/pronom/fmt/17
+
+```curl -F strAction='Save As XML' -F strFileFormatID=616 http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx```
