@@ -55,6 +55,8 @@ curl -F strAction='Save As XML' -F strFileFormatID=616 \
 http://www.nationalarchives.gov.uk/PRONOM/Format/proFormatDetailListAction.aspx
 ```
 
+Many formats are listed in PRONOM's [release notes](http://www.nationalarchives.gov.uk/aboutapps/pronom/release-notes.xml).
+
 ## Gather them all
 
 It would be nice to have all format descriptions. We could do so by following these steps:
