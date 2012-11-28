@@ -121,3 +121,9 @@ zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-comma
 zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-command-line-6.1.jar!/META-INF/cxf/org.apache.cxf.Logger,Unknown
 zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-command-line-6.1.jar!/META-INF/ui-spring.xml,fmt/101
 ```
+
+## Provenance of file format assertions
+
+```
+<ui-spring.xml> dc:format <fmt/101> .
+```
