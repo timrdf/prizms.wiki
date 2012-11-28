@@ -137,9 +137,9 @@ zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-comma
      prov:wasAttributedTo [
         a prov:Agent;
         prov:specializationOf pronom:Droid/6.1;
-        prov:entity           pronom:Droid/6.1;
 
         a prov:Attribution;
+        prov:entity           pronom:Droid/6.1;
         prov:hadPlan droid:extension; # or, droid:bit-sequence-analysis
      ];
   ];
