@@ -128,10 +128,10 @@ zip://Users/me/utilities/droid/github/snapshots/droid-binary-6.1-bin/droid-comma
 <ui-spring.xml>
 
   # unqualified triple.
-  dc:format <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
+  dc:format       <http://www.nationalarchives.gov.uk/pronom/fmt/101>;
 
   # qualification of triple
-  sio:has-attribute <Droid/6.1/guess-for/ui-spring.xml/1>;
+  sio:has-attribute     <Droid/6.1/guess-for/ui-spring.xml/1>;
 .
 
 <Droid/6.1/guess-for/ui-spring.xml/1>
