@@ -71,6 +71,8 @@ It would be nice to have all format descriptions. We could do so by following th
 * 2+3 could be done in a SADI service that annotates with pronom:strFileFormatID property
 * 4 could be done with [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh)
 
+They are now all gathered at `utilities/droid/source/nationalarchives-gov-uk/pronom/version/2012-Oct-25/source`
+
 ## Running DROID from the command line
 
 The GUI tosses a lot of java exceptions that prevent DROID from profiling the files. Hopefully the command line interface will circumvent these issues. Fortunately, the GUI gives documentation on how to do that. According to [Ross Spencer](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/9n8kpJoWxzU), *"The best way to access help about how to use the command line is from the DROID GUI navigating to: `Help -> Help -> Profiling your files -> Command line control`."*
