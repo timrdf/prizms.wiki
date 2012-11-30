@@ -245,5 +245,5 @@ implicit_has-attribute:format_62
 
 ## Reported issues
 
-* https://github.com/digital-preservation/droid/issues/15
-* https://github.com/digital-preservation/droid/issues/16
+* https://github.com/digital-preservation/droid/issues/15 -p vs. --profile vs. --profile(s)
+* https://github.com/digital-preservation/droid/issues/16 BeanCreationException in Java 7
