@@ -66,7 +66,7 @@ It would be nice to have all format descriptions. We could do so by following th
 
 * 1 could be done in a variety of ways.
     * Many formats are listed in the HTML of PRONOM's [release notes](http://www.nationalarchives.gov.uk/aboutapps/pronom/release-notes.xml). 
-    * It might be that all formats are listed at [DROID_SignatureFile_V65.xml](http://www.nationalarchives.gov.uk/documents/DROID_SignatureFile_V65.xml)`//InternalSignature[@ID]`.
+    * It might be that all formats are listed at [DROID_SignatureFile_V65.xml](http://www.nationalarchives.gov.uk/documents/DROID_SignatureFile_V65.xml)`//FileFormat[@PUID]`.
     * Grabbing the PUID column from DROID's output will give the formats that you've found locally.
 * 2+3 could be done in a SADI service that annotates with pronom:strFileFormatID property
 * 4 could be done with [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh)
