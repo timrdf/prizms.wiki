@@ -98,9 +98,9 @@ Type: Binary Version:  63  File name: DROID_SignatureFile_V63.xml
 Type: Binary Version:  65  File name: DROID_SignatureFile_V65.xml
 ```
 
-It's not clear where DROID stores the signature files locally. They are listed [here](http://www.nationalarchives.gov.uk/aboutapps/pronom/droid-signature-files.htm).
+It's not clear where DROID stores the signature files locally (answer: `~/.droid6`). They are listed [here](http://www.nationalarchives.gov.uk/aboutapps/pronom/droid-signature-files.htm).
 
-It's not clear where DROID stores the container signature files locally. One is available in github as [container-signature-20120828.xml](https://raw.github.com/digital-preservation/droid/master/droid-container/src/main/resources/container-signature-20120828.xml).
+It's not clear where DROID stores the container signature files locally (answer: `~/.droid6`). One is available in github as [container-signature-20120828.xml](https://raw.github.com/digital-preservation/droid/master/droid-container/src/main/resources/container-signature-20120828.xml).
 
 ### Running in No Profile Mode
 
