@@ -102,6 +102,8 @@ It's not clear where DROID stores the signature files locally. They are listed [
 
 It's not clear where DROID stores the container signature files locally. One is available in github as [container-signature-20120828.xml](https://github.com/digital-preservation/droid/blob/master/droid-container/src/main/resources/container-signature-20120828.xml).
 
+### Running in No Profile Mode
+
 My best stab at running in No Profile mode (scroll right; uses [DROID_SignatureFile_V65.xml](http://www.nationalarchives.gov.uk/documents/DROID_SignatureFile_V65.xml) and [container-signature-20120828.xml](https://github.com/digital-preservation/droid/blob/master/droid-container/src/main/resources/container-signature-20120828.xml)):
 
 ```
