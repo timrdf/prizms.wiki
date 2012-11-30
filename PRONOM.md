@@ -242,3 +242,8 @@ implicit_has-attribute:format_62
    ];
 .
 ```
+
+## Reported issues
+
+* https://github.com/digital-preservation/droid/issues/15
+* https://github.com/digital-preservation/droid/issues/16
