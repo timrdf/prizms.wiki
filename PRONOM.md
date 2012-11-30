@@ -250,3 +250,4 @@ implicit_has-attribute:format_62
 * https://github.com/digital-preservation/droid/issues/16 BeanCreationException in Java 7
 * https://github.com/digital-preservation/droid/issues/17 github does not build
 * ["Full" CSV dump from DROID command line?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DRmKU1qyGIk)
+* [Installing Java 1.6 on Mac OS 10.8?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/lDWlUO58A6I)
