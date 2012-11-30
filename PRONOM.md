@@ -249,3 +249,4 @@ implicit_has-attribute:format_62
 * https://github.com/digital-preservation/droid/issues/15 -p vs. --profile vs. --profile(s)
 * https://github.com/digital-preservation/droid/issues/16 BeanCreationException in Java 7
 * https://github.com/digital-preservation/droid/issues/17 github does not build
+* ["Full" CSV dump from DROID command line?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DRmKU1qyGIk)
