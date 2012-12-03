@@ -251,3 +251,4 @@ implicit_has-attribute:format_62
 * https://github.com/digital-preservation/droid/issues/17 github does not build
 * ["Full" CSV dump from DROID command line?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DRmKU1qyGIk)
 * [Installing Java 1.6 on Mac OS 10.8?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/lDWlUO58A6I)
+    * http://support.apple.com/kb/DL1572 delivers improved security, reliability, and compatibility by updating Java SE 6 to 1.6.0_37.
