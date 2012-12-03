@@ -252,3 +252,7 @@ implicit_has-attribute:format_62
         * http://support.apple.com/kb/DL1572 delivers improved security, reliability, and compatibility by updating Java SE 6 to 1.6.0_37.
 * https://github.com/digital-preservation/droid/issues/17 github does not build
 * ["Full" CSV dump from DROID command line?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DRmKU1qyGIk)
+
+## Related work 
+
+* Nick Del Rio pointed out NASA [Giovanni](http://disc.sci.gsfc.nasa.gov/giovanni/overview/index.html) was working on something called DataProbe that was supposed to do the things DROID does, but DataProbe might not be as flexible as DROID (as far as the set of rules go for determining a format).
