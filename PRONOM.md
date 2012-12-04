@@ -253,6 +253,12 @@ implicit_has-attribute:format_62
 * https://github.com/digital-preservation/droid/issues/17 github does not build
 * ["Full" CSV dump from DROID command line?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DRmKU1qyGIk)
 
+## Relation to IANA's MIME Media Types
+
+* [one](https://docs.google.com/spreadsheet/ccc?key=0An6DPgi6eOuIdDRJcVNIMmZUamVLZ3l4Q2NmWXd2VVE#gid=0) and [two](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdDRHOFd1VEpmaDd1eUk4YXZaN01jMFE&pli=1#gid=0) google spreadsheets to track the mapping between PRONOM and MIME
+* PRONOM formats cites some mime types.
+* PRONOM is more granular, since they distinguish among versions.
+
 ## Related work 
 
 * Nick Del Rio pointed out NASA [Giovanni](http://disc.sci.gsfc.nasa.gov/giovanni/overview/index.html) was working on something called DataProbe that was supposed to do the things DROID does, but DataProbe might not be as flexible as DROID (as far as the set of rules go for determining a format).
