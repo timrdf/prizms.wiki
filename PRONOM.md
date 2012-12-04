@@ -255,7 +255,7 @@ implicit_has-attribute:format_62
 
 ## Relation to IANA's MIME Media Types
 
-* [one](https://docs.google.com/spreadsheet/ccc?key=0An6DPgi6eOuIdDRJcVNIMmZUamVLZ3l4Q2NmWXd2VVE#gid=0) and [two](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdDRHOFd1VEpmaDd1eUk4YXZaN01jMFE&pli=1#gid=0) google spreadsheets to track the mapping between PRONOM and MIME
+* [one](https://docs.google.com/spreadsheet/ccc?key=0An6DPgi6eOuIdDRJcVNIMmZUamVLZ3l4Q2NmWXd2VVE#gid=0) and [two](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdDRHOFd1VEpmaDd1eUk4YXZaN01jMFE&pli=1#gid=0) DRAFT google spreadsheets to track the mapping between PRONOM and MIME
 * PRONOM formats cites some mime types.
 * PRONOM is more granular, since they distinguish among versions.
 
