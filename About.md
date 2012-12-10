@@ -104,3 +104,4 @@ For the cognitive science community:
 * Tableaux is not open
 * VIVO looks at academic publication network (reuse their ontology - and system?)
 * http://lists.okfn.org/pipermail/ckan-dev/2012-November/003369.html
+* The [naked objects pattern](http://en.wikipedia.org/wiki/Naked_objects) - Based on the premise that if you have a good enough domain model, the user interface can simply be a reflection of this domain model; and that if you require the user interface to be a direct reflection of the domain model then this will force the design of a better domain model. [Dan Haywood's book](http://pragprog.com/book/dhnako/domain-driven-design-using-naked-objects)
