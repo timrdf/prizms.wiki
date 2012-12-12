@@ -262,4 +262,4 @@ implicit_has-attribute:format_62
 ## Related work 
 
 * Nick Del Rio pointed out NASA [Giovanni](http://disc.sci.gsfc.nasa.gov/giovanni/overview/index.html) was working on something called DataProbe that was supposed to do the things DROID does, but DataProbe might not be as flexible as DROID (as far as the set of rules go for determining a format).
-* GDFR (Global Digital Format Registry) and UDFR (Unified Digital Format Registry) are the "new alternatives" to PREMIS.
+* [GDFR](http://www.gdfr.info/) (Global Digital Format Registry) and UDFR (Unified Digital Format Registry) are the "new alternatives" to PREMIS.
