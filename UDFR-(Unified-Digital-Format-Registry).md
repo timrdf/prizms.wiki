@@ -9,5 +9,7 @@ What UDFR is and how we can use it. We start by talking about accessing their co
 * The ontology can be downloaded from http://udfr.org/onto/onto.rdf
 * The only outward-facing data seems to be through http://udfr.org/registry
 * They don't follow the VoID convention: http://udfr.org/void.ttl 404s
-* The [manual](http://udfr.org/docs/UDFR-Users-Guide-v1.0.0.pdf) points to http://udfr.org/ontowiki/sparql/
+* The [manual](http://udfr.org/docs/UDFR-Users-Guide-v1.0.0.pdf) points to http://udfr.org/ontowiki/sparql, but responds with no content
+** go here for the actual sparql UI: http://udfr.org/ontowiki/queries/editor/?m=http%3A%2F%2Fudfr.org%2Fudfr%2F
+** this looks like it works too: http://udfr.org/ontowiki/queries/editor
 * The manual lists some instance counts of [[PRONOM]] when they grabbed it in Feb 2012 - it looks like there's more available that I didn't get.
