@@ -7,3 +7,4 @@
 * The ontology can be downloaded from http://udfr.org/onto/onto.rdf
 * The only outward-facing data seems to be through http://udfr.org/registry
 * They don't follow the VoID convention: http://udfr.org/void.ttl 404s
+* The [manual](http://udfr.org/docs/UDFR-Users-Guide-v1.0.0.pdf) points to http://udfr.org/ontowiki/sparql/
