@@ -1,6 +1,6 @@
 ## What is first
 
-* [[PRONOM]] joined forces with GDFR to create UDFR. We grabbed file formats from [[PRONOM]] before we found out about UDFR.
+* [[PRONOM]] joined forces with GDFR ([Global Digital Format Registry](http://www.gdfr.info/index.html)) to create UDFR. We grabbed file formats from [[PRONOM]] before we found out about UDFR.
 
 ## What we will cover
 
