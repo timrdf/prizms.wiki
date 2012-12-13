@@ -1,5 +1,7 @@
 ## What is first
 
+* [[PRONOM]] joined forces with GDFR to create UDFR. We grabbed file formats from [[PRONOM]] before we found out about UDFR.
+
 ## What we will cover
 
 What UDFR is and how we can use it. We start by talking about accessing their contents (which is proving difficult).
