@@ -2,6 +2,8 @@
 
 ## What we will cover
 
+What UDFR is and how we can use it. We start by talking about accessing their contents (which is proving difficult).
+
 ## Let's get to it!
 
 * The ontology can be downloaded from http://udfr.org/onto/onto.rdf
