@@ -114,7 +114,8 @@ bash-3.2$ java -Xmx2048m -jar droid-binary-6.1-bin/droid-command-line-6.1.jar --
 ...
 ```
 
-The above command does not give the full output that the GUI provides; It only gives the node and its format. It does not provide, but we'd like to get:
+* The above command does not seem to accept a file name -- it seems to demand a directory name.
+* The above command does not give the full output that the GUI provides; It only gives the node and its format. It does not provide, but we'd like to get:
 
 * the file nesting structure ("parent node")
 * md5 of the node
