@@ -257,6 +257,7 @@ implicit_has-attribute:format_62
         * http://support.apple.com/kb/DL1572 delivers improved security, reliability, and compatibility by updating Java SE 6 to 1.6.0_37.
 * https://github.com/digital-preservation/droid/issues/17 github does not build
 * ["Full" CSV dump from DROID command line?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DRmKU1qyGIk)
+* [is droidWorkDir == droidUserDir?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/_xdbDMa1tR8)
 
 ## Relation to IANA's MIME Media Types
 
