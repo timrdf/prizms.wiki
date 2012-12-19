@@ -245,6 +245,10 @@ implicit_has-attribute:format_62
 .
 ```
 
+## Issues
+
+* `java.io.IOException: No space left on device (/srv/twc-healthdata/data/source/hub-healthdata-gov/drug-label-data/version/2012-Oct-10/source/ucm241597.zip)` when the drive has 5TB available.
+
 ## Reported issues
 
 * https://github.com/digital-preservation/droid/issues/15 -p vs. --profile vs. --profile(s)
