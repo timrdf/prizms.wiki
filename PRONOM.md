@@ -258,6 +258,7 @@ implicit_has-attribute:format_62
 * https://github.com/digital-preservation/droid/issues/17 github does not build
 * ["Full" CSV dump from DROID command line?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DRmKU1qyGIk)
 * [is droidWorkDir == droidUserDir?](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/_xdbDMa1tR8)
+* [java.io.IOException: No space left on device](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/DOepuVyFF6g)
 
 ## Relation to IANA's MIME Media Types
 
