@@ -11,7 +11,7 @@
 
 Description (400 words)
 
-__As the saying goes, "Garbage in, Garbage out".__
+_As the saying goes, "Garbage in, Garbage out"._
 
 #### Alvaro's talk: ??
 
