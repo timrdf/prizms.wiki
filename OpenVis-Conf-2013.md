@@ -13,6 +13,9 @@ Description (400 words)
 
 _As the saying goes, "Garbage in, Garbage out"._
 
+Data processing & analysis, Data process, Architecture & control flow
+
+
 #### Alvaro's talk: ??
 
 
