@@ -11,6 +11,8 @@
 
 Description (400 words)
 
+As the saying goes, "Garbage in, Garbage out".
+
 #### Alvaro's talk: ??
 
 
