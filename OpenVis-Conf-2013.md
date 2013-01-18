@@ -13,7 +13,9 @@ Description (400 words)
 
 _As the saying goes, "Garbage in, Garbage out"._
 
+data visualization for the open web
 Data processing & analysis, Data process, Architecture & control flow
+best practices
 
 
 #### Alvaro's talk: ??
