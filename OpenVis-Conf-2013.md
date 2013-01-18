@@ -1,6 +1,7 @@
 ### What is first
 
-http://openvisconf.com
+* http://openvisconf.com
+* [Call for speakers](https://docs.google.com/spreadsheet/viewform?formkey=dGI1NzZFb2FwVW96MDM1UTlpT2tuNUE6MQ)
 
 ### What we will cover
 
@@ -8,6 +9,7 @@ http://openvisconf.com
 
 #### Tim's talk: Preparing for a Visualization: Techniques for Linked Open Data Gardening
 
+Description (400 words)
 
 #### Alvaro's talk: ??
 
