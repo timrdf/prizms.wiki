@@ -18,7 +18,5 @@ _Questions about a visualization can vary in type, and we describe three here. T
 
 data visualization for the open web Data processing & analysis, Data process, Architecture & control flow best practices
 
-#### Alvaro's talk: ??
-
 
 ### What is next
