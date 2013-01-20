@@ -7,9 +7,9 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 
 ### Let's get to it!
 
-* http://www.ebi.ac.uk/arrayexpress/browse.html?keywords=melanoma lists datasets that we would like to integrate.
-* http://data.melagrid.org is a CKAN instance where all of the datasets from http://www.ebi.ac.uk/arrayexpress/browse.html?keywords=melanoma will be listed.
-* http://data.melagrid.org/en/dataset/e-geod-33614 is an example CKAN dataset entry from EBI that Prizms will integrate.
+* The original EBI site http://www.ebi.ac.uk/arrayexpress/browse.html?keywords=melanoma lists datasets that we would like to integrate.
+* The CKAN instance http://data.melagrid.org will maintain an analogous list of datasets.
+* The CKAN entry http://data.melagrid.org/en/dataset/e-geod-33614 is an example that is created from one of EBI's dataset.
 * The melagrid prizms will use the github repository https://github.com/jimmccusker/melagrid to maintain its code and metadata.
 
 ### What is next
