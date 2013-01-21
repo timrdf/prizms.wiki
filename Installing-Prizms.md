@@ -35,5 +35,7 @@ This script will determine and use the following parameters to install an instan
  --upstream-ckan : [optional] the URL of a CKAN from which to pull dataset listings    (e.g. http://data.melagrid.org)
 ```
 
+* Step 5: Run the installer
+    * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
 
 ### What is next
