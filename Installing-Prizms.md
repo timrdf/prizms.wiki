@@ -16,10 +16,10 @@ The steps:
 
 * Step 1: if you don't have git, install it with `sudo apt-get install git-core`
 * Step 2: Choose wherever you'd like to install Prizms:
-    * e.g. `cd ~/projects`
+    * e.g. `cd ~/opt`
 * Step 3: Clone Prizms: `$ git clone git://github.com/timrdf/prizms.git`
     * e.g. `git clone git://github.com/timrdf/prizms.git`
 * Step 4: Run the installer.
-    * e.g. `lebot@melagrid:~/projects$ prizms/bin/install.sh`
+    * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
 
 ### What is next
