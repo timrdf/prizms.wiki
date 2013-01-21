@@ -19,7 +19,7 @@ The steps:
     * e.g. `cd ~/opt`
 * Step 3: Clone Prizms: `$ git clone git://github.com/timrdf/prizms.git`
     * e.g. `git clone git://github.com/timrdf/prizms.git`
-* Step 4: Run the installer.
-    * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
+* Step 4: Run the installer's `--help` for an overview
+    * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
 ### What is next
