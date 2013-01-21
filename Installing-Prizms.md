@@ -12,4 +12,7 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 * The CKAN entry http://data.melagrid.org/en/dataset/e-geod-33614 is an example that is created from one of EBI's dataset.
 * The melagrid prizms will use the github repository https://github.com/jimmccusker/melagrid to maintain its code and metadata.
 
+* Step 1: if you don't have git, install it with `sudo apt-get install git-core`
+* Step 2: Clone Prizms: `$ git clone git://github.com/timrdf/prizms.git`
+
 ### What is next
