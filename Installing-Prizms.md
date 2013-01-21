@@ -22,4 +22,18 @@ The steps:
 * Step 4: Run the installer's `--help` for an overview
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
+```
+usage: install.sh [--me <your-URI>] [--proj-user <user>] [--repos <code-repo>] [--upstream-ckan] <ckan>]
+
+This script will determine and use the following parameters to install an instance of Prizms:
+
+ --me            : [optional] the project administrator's URI                          (e.g. http://jsmith.me/foaf#me)
+                 : the project developer's (i.e. your) user name (determined by whois) (e.g. jsmith)
+                   ^- this user will need sudo privileges.
+ --proj-user     : the project's                       user name                       (e.g. melagrid)
+ --repos         : the project's code repository                                       (e.g. git@github.com:jimmccusker/melagrid.git)
+ --upstream-ckan : [optional] the URL of a CKAN from which to pull dataset listings    (e.g. http://data.melagrid.org)
+```
+
+
 ### What is next
