@@ -17,7 +17,7 @@ _Questions about a visualization can vary in type, and we describe three here. T
 
 _Although, having "good" data is not strictly necessary for making visualizations, it helps all the participants involved in the lifecycle of visual representations of data: Designers can have a better idea of the meaning of the data, which lowers their efforts to engage and create. This is especially critical when they are using data from third parties. Observers can also benefit from having data sources that can be linked from the visualization itself, so they can explore and obtain more details about such data. Finally, for developers and other designers, good Linked Data simplifies the task of reusing the data for their own purposes._
 
-_We present a methodology and a toolkit to curate data and create compelling visualization using semantic technologies. The methodology and toolkit provides a complete system to convert, enhance and visualize data using Web-friendly standards. The results of the process described are a set of visualizations available on the Web, based on high quality data that can later be explored and consumed by thirds parties._
+_We present a methodology and a toolkit to curate data and create compelling visualizations using semantic technologies. The methodology and toolkit provides a complete system to convert, enhance and visualize data using Web-friendly standards. The results of the process described are a set of visualizations available on the Web, based on high quality data that can later be explored and consumed by thirds parties._
 
 
 data visualization for the open web Data processing & analysis, Data process, Architecture & control flow best practices
