@@ -20,7 +20,4 @@ _Although, having "good" data is not strictly necessary for making visualization
 _We present a methodology and a toolkit to curate data and create compelling visualizations using semantic technologies. The methodology and toolkit provides a complete system to convert, enhance and visualize data using Web-friendly standards. The results of the process described are a set of visualizations available on the Web, based on high quality data that can later be explored and consumed by thirds parties._
 
 
-data visualization for the open web Data processing & analysis, Data process, Architecture & control flow best practices
-
-
 ### What is next
