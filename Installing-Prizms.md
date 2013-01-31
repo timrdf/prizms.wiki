@@ -23,8 +23,8 @@ The steps:
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
 ```
-usage: install.sh [--me <your-URI>] [--my-email <your-email>] [--proj-user <user>] [--repos <code-repo>] [--upstream-ckan <ckan>]
-                  [--our-base-uri <uri>] [--our-source-id <source-id>]
+usage: install.sh [--me <your-URI>] [--my-email <your-email>] [--proj-user <user>] [--repos <code-repo>] 
+                     [--upstream-ckan <ckan>] [--our-base-uri <uri>] [--our-source-id <source-id>]
 
 This script will determine and use the following parameters to install an instance of Prizms:
 
