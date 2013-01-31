@@ -7,7 +7,7 @@
 
 ### Let's get to it
 
-#### Tim's talk: Preparing for a Visualization: Techniques for Linked Open Data Gardening   *i think we should rethink the title.  if we use a word like garden in the title, i think we want to mention it in the description
+#### Better, connected data for better, connected visualizations   *i think we should rethink the title.  if we use a word like garden in the title, i think we want to mention it in the description
 
 Description (400 words)
 
