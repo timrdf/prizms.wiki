@@ -23,16 +23,35 @@ The steps:
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
 ```
-usage: install.sh [--me <your-URI>] [--proj-user <user>] [--repos <code-repo>] [--upstream-ckan] <ckan>]
+usage: install.sh [--me <your-URI>] [--my-email <your-email>] [--proj-user <user>] [--repos <code-repo>] [--upstream-ckan <ckan>]
+                  [--our-base-uri <uri>] [--our-source-id <source-id>]
 
 This script will determine and use the following parameters to install an instance of Prizms:
 
- --me            : [optional] the project administrator's URI                          (e.g. http://jsmith.me/foaf#me)
-                 : the project developer's (i.e. your) user name (determined by whois) (e.g. jsmith)
-                   ^- this user will need sudo privileges.
- --proj-user     : the project's                       user name                       (e.g. melagrid)
- --repos         : the project's code repository                                       (e.g. git@github.com:jimmccusker/melagrid.git)
- --upstream-ckan : [optional] the URL of a CKAN from which to pull dataset listings    (e.g. http://data.melagrid.org)
+ --me            | [optional] the project developer's  URI                              (e.g. http://jsmith.me/foaf#me)
+
+ --my-email      |            the project developer's  email address                    (e.g. me@jsmith.me)
+                 : the project developer's (i.e. your) user name (determined by whoami) (e.g. jsmith)
+                 : ^- this user will need sudo privileges.
+
+ --proj-user     | the project's                       user name                        (e.g. melagrid)
+
+ --repos         | the project's code repository                                        (e.g. git@github.com:jimmccusker/melagrid.git)
+
+ --upstream-ckan | [optional] the URL of a CKAN from which to pull dataset listings     (e.g. http://data.melagrid.org)
+: see https://github.com/jimmccusker/twc-healthdata/wiki/Retrieving-CKAN%27s-Dataset-Distribution-Files
+
+ --our-base-uri  | the HTTP namespace for all datasets in the Prizms that we are making (e.g. http://lod.melagrid.org)
+                 : see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name
+
+ --our-source-id | the identifier for *us* as an organization that produces datasets.   (e.g. melagrid-org)
+                 : see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name
+
+If the required parameters are not known, the script will ask for them interactively before installing anything.
+The installer will ask permission before performing each install step, so that you know what it's doing.
+
+https://github.com/timrdf/prizms/wiki
+https://github.com/timrdf/prizms/wiki/Installing-Prizms
 ```
 
 * Step 5: Run the installer
