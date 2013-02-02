@@ -59,7 +59,7 @@ https://github.com/timrdf/prizms/wiki/Installing-Prizms
     * If you know some of the settings already, specify them to avoid a lengthy interview e.g. 
 
 ```
-lebot@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user melagrid --repos git@github.com:jimmccusker/melagrid.git --upstream-ckan http://data.melagrid.org --our-base-uri http://lod.melagrid.org --our-source-id melagrid-org
+lebot@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user melagrid --repos git@github.com:jimmccusker/melagrid.git --upstream-ckan http://data.melagrid.org --our-base-uri http://lod.melagrid.org --our-source-id melagrid-org --our-datahub-id melagrid
 ```
 
 ### What is next
