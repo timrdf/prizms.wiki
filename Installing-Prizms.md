@@ -14,12 +14,12 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 
 The steps:
 
-* Step 1: If you don't have git installed, install it with `sudo apt-get install git-core`
-* Step 2: Choose where you'd like to install Prizms. Please choose within your user space.
+* Step 1: Choose where you'd like to install Prizms. Please choose within your user space.
     * e.g. `cd ~/opt`
-* Step 3: Clone Prizms: `$ git clone git://github.com/timrdf/prizms.git`
+* Step 2: Clone Prizms: `$ git clone git://github.com/timrdf/prizms.git`
     * e.g. `git clone git://github.com/timrdf/prizms.git`
-* Step 4: Run the installer's `--help` for an overview
+    * If you don't have git, install it with `sudo apt-get install git-core`
+* Step 3: Run the installer's `--help` for an overview
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
 ```
@@ -54,7 +54,7 @@ https://github.com/timrdf/prizms/wiki
 https://github.com/timrdf/prizms/wiki/Installing-Prizms
 ```
 
-* Step 5: Run the installer
+* Step 4: Run the installer
     * If you want to be walked through each setting, just use e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
     * If you know some of the settings already, specify them to avoid a lengthy interview e.g. 
 
