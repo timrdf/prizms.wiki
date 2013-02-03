@@ -37,7 +37,7 @@ This script will determine and use the following parameters to install an instan
 
  --proj-user      | the project's                       user name                        (e.g. melagrid)
 
- --repos          | the project's code repository                                        (e.g. git@github.com:jimmccusker/melagrid.git)
+ --repos          | the project's code repository                         (e.g. git@github.com:jimmccusker/melagrid.git)
 
  --upstream-ckan  | [optional] the URL of a CKAN from which to pull dataset listings     (e.g. http://data.melagrid.org)
                   : see https://github.com/jimmccusker/twc-healthdata/wiki/Retrieving-CKAN%27s-Dataset-Distribution-Files
