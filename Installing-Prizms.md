@@ -14,7 +14,7 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 
 The steps:
 
-* Step 1: Choose where you'd like to install Prizms. The location should be within your user space, and not `~/prizms` since this is where the installer puts your development environment. When in doubt, just use `~/opt~`.
+* Step 1: Choose where you'd like to install Prizms. The location should be within your user space, and not `~/prizms` since this is where the installer puts your development environments for each prizms project. When in doubt, just use `~/opt~`.
     * e.g. `mkdir -p opt; cd opt`
 * Step 2: Clone Prizms: `$ git clone git://github.com/timrdf/prizms.git`
     * e.g. `git clone git://github.com/timrdf/prizms.git`
