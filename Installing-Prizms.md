@@ -67,4 +67,10 @@ https://github.com/timrdf/prizms/wiki/Installing-Prizms
 lebot@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user melagrid --repos git@github.com:jimmccusker/melagrid.git --upstream-ckan http://data.melagrid.org --our-base-uri http://lod.melagrid.org --our-source-id melagrid-org --our-datahub-id melagrid
 ```
 
+Running as a second developer, only the URI of the person changes:
+
+```
+jimmccusker@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/JamesMcCusker --proj-user melagrid --repos git@github.com:jimmccusker/melagrid.git --upstream-ckan http://data.melagrid.org --our-base-uri http://lod.melagrid.org --our-source-id melagrid-org --our-datahub-id melagrid
+```
+
 ### What is next
