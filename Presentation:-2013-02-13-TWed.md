@@ -1,4 +1,5 @@
 * Title: Prizms: Better Visualizations Catalyzed by Better Data
+* [Timothy Lebo](http://tw.rpi.edu/instances/TimLebo)
 * 13 Feb 2013 [TWed](http://tw.rpi.edu/web/TWed)
 
 ### Abstract
