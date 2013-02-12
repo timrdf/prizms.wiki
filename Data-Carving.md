@@ -13,3 +13,6 @@ Before creating a visualization, a designer needs to be familiar with both the c
 ### Related Work
 
 * A Data Carving specification can look similar to OLAP's [Snowflake pattern](http://en.wikipedia.org/wiki/Snowflake_schema).
+
+
+### What is next
