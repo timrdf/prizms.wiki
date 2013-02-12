@@ -3,4 +3,4 @@
 
 ### Abstract
 
-Currently, Prizms is an agglomeration of several tools developed by the Tetherless World Constellation, each of which has been used to creation dozens of semantic web applications.
+Currently, Prizms is an agglomeration of several tools developed by the Tetherless World Constellation, each of which has been used to create a variety of semantic web applications.
