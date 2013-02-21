@@ -3,10 +3,6 @@
 * http://openvisconf.com
 * [Call for speakers](https://docs.google.com/spreadsheet/viewform?formkey=dGI1NzZFb2FwVW96MDM1UTlpT2tuNUE6MQ)
 
-### What we will cover
-
-### Let's get to it
-
 #### Better connected data for better connected visualizations
 
 Description (400 words)
