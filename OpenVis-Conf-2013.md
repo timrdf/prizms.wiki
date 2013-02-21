@@ -7,7 +7,7 @@
 
 ### Let's get to it
 
-#### Better, connected data for better, connected visualizations   *i think we should rethink the title.  if we use a word like garden in the title, i think we want to mention it in the description
+#### Better connected data for better connected visualizations
 
 Description (400 words)
 
