@@ -7,4 +7,4 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Apr 2013 - present) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at http://aquarius.tw.rpi.edu/projects/datafaqstest/ 
 * (Apr 2013 - present) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu 
 
-The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms.
+The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms. Prizms nodes use this group to find other Prizms nodes to connect with.
