@@ -1,4 +1,4 @@
-The following version control repositories are used to deploy Prizms nodes, listed from oldest to newest:
+The following version control repositories are used to deploy Prizms nodes:
 
 * (Jun 2012 - Jan 2013) [jimmccusker/twc-healthdata](https://github.com/jimmccusker/twc-healthdata) at http://healthdata.tw.rpi.edu 
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org 
