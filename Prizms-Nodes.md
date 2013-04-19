@@ -5,7 +5,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org 
 * (Feb 2013 - present) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) at [forthcoming]
 * (Mar 2013 - present) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu 
-* (Apr 2013 - present) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at http://aquarius.tw.rpi.edu/projects/datafaqstest/ 
+* (Apr 2013 - present) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
 * (Apr 2013 - present) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu 
 
 The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms. Prizms nodes use this group to find other Prizms nodes to connect with.
