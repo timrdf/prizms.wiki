@@ -271,3 +271,4 @@ implicit_has-attribute:format_62
 * Nick Del Rio pointed out NASA [Giovanni](http://disc.sci.gsfc.nasa.gov/giovanni/overview/index.html) was working on something called DataProbe that was supposed to do the things DROID does, but DataProbe might not be as flexible as DROID (as far as the set of rules go for determining a format).
 * [GDFR](http://www.gdfr.info/) (Global Digital Format Registry) and PREMIS joined forces to create [UDFR](http://www.udfr.org/) (Unified Digital Format Registry).
 * Chris Prom's [blog feed](http://e-records.chrisprom.com/tag/pronom/) about pronom.
+* Stian's [example for using dcterms:format](https://gist.github.com/stain/4635250#file-mediatypes-ttl).
