@@ -5,3 +5,5 @@ The following repositories are used to deploy Prizms nodes, listed from oldest t
 * (March 2013 - present) https://github.com/timrdf/ieeevis at http://ieeevis.tw.rpi.edu 
 * (April 2013 - present) https://github.com/timrdf/lodcloud at http://aquarius.tw.rpi.edu/projects/datafaqstest/ 
 * (April 2013 - present) https://github.com/timrdf/lofd at http://lofd.tw.rpi.edu 
+
+The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms.
