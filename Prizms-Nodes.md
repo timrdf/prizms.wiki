@@ -1,7 +1,7 @@
-Listed from oldest to newest:
+The following repositories are used to deploy Prizms nodes, listed from oldest to newest:
 
-* https://github.com/jimmccusker/twc-healthdata at http://healthdata.tw.rpi.edu
-* https://github.com/jimmccusker/melagrid at http://lod.melagrid.org
-* https://github.com/timrdf/ieeevis at http://ieeevis.tw.rpi.edu
-* https://github.com/timrdf/lodcloud at http://aquarius.tw.rpi.edu/projects/datafaqstest/
-* https://github.com/timrdf/lofd at http://lofd.tw.rpi.edu
+* https://github.com/jimmccusker/twc-healthdata at http://healthdata.tw.rpi.edu (Summer 2012 to Jan 2013)
+* https://github.com/jimmccusker/melagrid at http://lod.melagrid.org (Dec 2013 to Jan 2013)
+* https://github.com/timrdf/ieeevis at http://ieeevis.tw.rpi.edu (March 2013 to present)
+* https://github.com/timrdf/lodcloud at http://aquarius.tw.rpi.edu/projects/datafaqstest/ (April 2013 to present)
+* https://github.com/timrdf/lofd at http://lofd.tw.rpi.edu (April 2013 to present)
