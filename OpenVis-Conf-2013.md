@@ -3,7 +3,14 @@
 * http://openvisconf.com
 * [Call for speakers](https://docs.google.com/spreadsheet/viewform?formkey=dGI1NzZFb2FwVW96MDM1UTlpT2tuNUE6MQ)
 
-#### Better connected data for better connected visualizations
+#### Materials
+
+* http://vallandingham.me/force_talk/#0
+
+* https://gist.github.com/moebio/5601071
+* http://intuitionanalytics.com/pleiades/#m:1&n:1500&openvisconf
+
+#### Proposal (declined): Better connected data for better connected visualizations
 
 Description (400 words)
 
