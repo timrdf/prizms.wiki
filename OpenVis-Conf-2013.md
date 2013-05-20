@@ -5,7 +5,7 @@
 
 #### Materials
 
-* http://vallandingham.me/force_talk/#0
+* [vlandham](https://twitter.com/@vlandham)'s tour de force on d3 force directed layouts: http://vallandingham.me/force_talk/#0 from 
 
 * https://gist.github.com/moebio/5601071
 * http://intuitionanalytics.com/pleiades/#m:1&n:1500&openvisconf
