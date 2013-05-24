@@ -1,4 +1,5 @@
 * [[Installing Prizms]]
+* List of [[Prizms Nodes]]
 
 Presentations:
 * [Towards Data-Centric Digital Communities: An example for the Department of Health and Human Services](frbr:issues2012)
