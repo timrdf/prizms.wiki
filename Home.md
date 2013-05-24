@@ -1,5 +1,5 @@
-* [[Installing Prizms]]
 * List of [[Prizms Nodes]]
+* [[Installing Prizms]]
 
 Presentations (newest on top):
 * [Bottom Up Lifting Schemes: The HHS Health Data Metadata Developer Challenge](https://github.com/jimmccusker/twc-healthdata/wiki/2013-June-Datapooza-IV-presentation)
