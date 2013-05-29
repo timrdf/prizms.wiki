@@ -15,7 +15,7 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 
 The steps:
 
-The bootstrap performs Steps 1 and 2: `bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
+The bootstrap performs Steps 1 and 2: `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
 
 * Step 1: Choose where you'd like to install Prizms. The location should be within your user space, and not `~/prizms` since this is where the installer puts your development environments for each prizms project. When in doubt, just use `~/opt`.
     * e.g. `mkdir -p opt; cd opt`
