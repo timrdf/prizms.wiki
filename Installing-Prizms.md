@@ -13,20 +13,27 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 * The CKAN entry http://data.melagrid.org/en/dataset/e-geod-33614 is an example that is created from one of EBI's dataset.
 * The melagrid prizms will use the github repository https://github.com/jimmccusker/melagrid to maintain its code and metadata.
 
-What you need before getting started:
+#### What you need before getting started:
 
 * An initialized git repository. This repo will be used to version-control all dataset metadata, and coordinate between development and production.
 * A datahub.io account (and it's API Key)
 
-The steps:
+#### Bootstrap Prizms
 
-The bootstrap performs Steps 1 and 2: `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")` (run within bash)
+Do one of the two:
+
+The bootstrap performs Steps 1 and 2: `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
+
+OR: 
 
 * Step 1: Choose where you'd like to install Prizms. The location should be within your user space, and not `~/prizms` since this is where the installer puts your development environments for each prizms project. When in doubt, just use `~/opt`.
     * e.g. `mkdir -p opt; cd opt`
 * Step 2: Clone Prizms: `$ git clone git://github.com/timrdf/prizms.git`
     * e.g. `git clone git://github.com/timrdf/prizms.git`
     * If you don't have git, install it with `sudo apt-get install git-core`
+
+#### See the eight configuration arguments
+
 * Step 3: Run the installer's `--help` for an overview
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
@@ -66,6 +73,8 @@ The installer will ask permission before performing each install step, so that y
 https://github.com/timrdf/prizms/wiki
 https://github.com/timrdf/prizms/wiki/Installing-Prizms
 ```
+
+#### Install with eight configuration arguments
 
 * Step 4: Run the installer
     * If you want to be walked through each setting, just use e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
