@@ -22,7 +22,8 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 
 Do one of the two:
 
-The bootstrap performs Steps 1 and 2: `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
+Run the bootstrap command in bash; it performs the two steps below:
+* `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
 
 OR: 
 
