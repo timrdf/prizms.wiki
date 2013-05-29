@@ -11,3 +11,8 @@ The following version control repositories are used to deploy Prizms nodes:
 * (May 2013 - present) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [forthcoming]
 
 The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms. Prizms nodes use this group to find other Prizms nodes to connect with.
+
+
+### What is next
+
+* [[Installing Prizms]]
