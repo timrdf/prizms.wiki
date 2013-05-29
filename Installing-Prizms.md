@@ -33,7 +33,7 @@ OR:
     * e.g. `git clone git://github.com/timrdf/prizms.git`
     * If you don't have git, install it with `sudo apt-get install git-core`
 
-#### Next, See the Eight Configuration Arguments
+#### Next, See and Determine the Eight Configuration Arguments
 
 * Step 3: Run the installer's `--help` for an overview
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
