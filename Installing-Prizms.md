@@ -18,7 +18,7 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 * An initialized git repository. This repo will be used to version-control all dataset access and enhancement metadata. It will coordinate between your development and production environments. The repository isn't used to store data -- only its access metadata. This keeps the repository trim and enables others to replicate your work.
 * A datahub.io account (and it's API Key). This will be needed to publish your Linked Data listing in http://datahub.io/tag/lod, so that it can get curated into http://datahub.io/group/lodcloud (The [LOD Cloud diagram](http://lod-cloud.net/) listing).
 
-#### Bootstrap Prizms
+#### First, Bootstrap Prizms
 
 Do one of the two:
 
@@ -33,7 +33,7 @@ OR:
     * e.g. `git clone git://github.com/timrdf/prizms.git`
     * If you don't have git, install it with `sudo apt-get install git-core`
 
-#### See the eight configuration arguments
+#### Next, See the Eight Configuration Arguments
 
 * Step 3: Run the installer's `--help` for an overview
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
@@ -75,7 +75,7 @@ https://github.com/timrdf/prizms/wiki
 https://github.com/timrdf/prizms/wiki/Installing-Prizms
 ```
 
-#### Install with eight configuration arguments
+#### Finally, Install with the Eight Configuration Arguments
 
 * Step 4: Run the installer
     * If you want to be walked through each setting, just use e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
