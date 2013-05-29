@@ -13,6 +13,11 @@ This page describes how to install Prizms. It uses data.melagrid.org as an examp
 * The CKAN entry http://data.melagrid.org/en/dataset/e-geod-33614 is an example that is created from one of EBI's dataset.
 * The melagrid prizms will use the github repository https://github.com/jimmccusker/melagrid to maintain its code and metadata.
 
+What you need before getting started:
+
+* An initialized git repository. This repo will be used to version-control all dataset metadata, and coordinate between development and production.
+* A datahub.io account (and it's API Key)
+
 The steps:
 
 The bootstrap performs Steps 1 and 2: `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
