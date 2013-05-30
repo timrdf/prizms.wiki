@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This page describes how to install Prizms. It uses ieeevis.tw.rpi.edu and data.melagrid.org as a examples.
+This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and http://data.melagrid.org as a examples.
 
 ### Let's get to it!
 
