@@ -75,6 +75,11 @@ https://github.com/timrdf/prizms/wiki
 https://github.com/timrdf/prizms/wiki/Installing-Prizms
 ```
 
+The following figure illustrates the configuration arguments.
+
+<img src="https://raw.github.com/timrdf/prizms/master/doc/diagrams/installation-parameter-dependencies.png"/>
+
+
 #### Finally, Install with the Eight Configuration Arguments
 
 * Step 4: Run the installer
