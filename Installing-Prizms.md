@@ -13,7 +13,7 @@ This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and
 * An initialized git repository. This repo will be used to version-control all dataset access and enhancement metadata. It will coordinate between your development and production environments. The repository isn't used to store data -- only its access metadata. This keeps the repository trim and enables others to replicate your work.
 * A datahub.io account (and it's API Key). This will be needed to publish your Linked Data listing in http://datahub.io/tag/lod, so that it can get curated into http://datahub.io/group/lodcloud (The [LOD Cloud diagram](http://lod-cloud.net/) listing).
 
-#### First, Bootstrap Prizms
+#### (1/3) First: Bootstrap Prizms
 
 Do one of the two:
 
@@ -28,7 +28,7 @@ OR:
     * e.g. `git clone git://github.com/timrdf/prizms.git`
     * If you don't have git, install it with `sudo apt-get install git-core`
 
-#### Next, Review, Understand, and Set the Eight Configuration Parameters
+#### (2/3) Next: Review, Understand, and Set the Eight Configuration Parameters
 
 * Step 3: Run the installer's `--help` for an overview of the configuration parameters
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
@@ -86,7 +86,7 @@ The following figure illustrates the configuration parameters.
 <img src="https://raw.github.com/timrdf/prizms/master/doc/diagrams/installation-parameter-dependencies.png"/>
 
 
-#### Finally, Install with the Eight Configuration Parameters
+#### (3/3) Finally: Install with the Eight Configuration Parameters
 
 * Step 4: Run the installer
     * If you want to be walked through each setting, omit the parameters e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
