@@ -35,7 +35,7 @@ OR:
 
 #### Next, See and Determine the Eight Configuration Parameters
 
-* Step 3: Run the installer's `--help` for an overview
+* Step 3: Run the installer's `--help` for an overview of the configuration parameters
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
 ```
