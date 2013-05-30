@@ -86,8 +86,8 @@ The following figure illustrates the configuration parameters.
 #### Finally, Install with the Eight Configuration Parameters
 
 * Step 4: Run the installer
-    * If you want to be walked through each setting, just use e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
-    * If you know some of the settings already, specify them to avoid a lengthy interview e.g. 
+    * If you want to be walked through each setting, omit the parameters e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh`
+    * If you know some of the settings already, specify them to avoid a lengthy interview. For example:
 
 ```
 lebot@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user melagrid --repos git@github.com:jimmccusker/melagrid.git --upstream-ckan http://data.melagrid.org --our-base-uri http://lod.melagrid.org --our-source-id melagrid-org --our-datahub-id melagrid
