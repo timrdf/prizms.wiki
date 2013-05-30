@@ -76,6 +76,14 @@ https://github.com/timrdf/prizms/wiki/Installing-Prizms
 ```
 
 The following figure illustrates the configuration arguments.
+* `--me` is your foaf:Person URI, 
+* `--my-email` is used to create an ssh key (if you don't have one in `.ssh`), and is set in your local git configuration (as [user.email](https://help.github.com/articles/setting-your-email-in-git) ).
+* `--proj-user` is a unix user name that will be created (if it doesn't exist) to publish your Linked Data. It will share permissions in your htdocs directory and own the cronjob that it runs to analyze your Linked Data.
+* `--repos` is a git repository URL which is traditionally hosted on GitHub. Prizms will use (or create if it's not there) some directories such as `data/source` and commit them back into the repository. Your unix account is a Prizms development environment and you push to your production environment via this git repository. `--proj-user` will the pull the same repository and react to the metadata that it finds to retrieve, convert, and publish new datasets that are in your project.
+* `--upstream-ckan` is an OPTIONAL argument. If your Prizms node is focused on converting the datasets listed in an existing CKAN site (such as http://catalog.data.gov or http://data.gov.uk or http://data.melagrid.org), then setting this argument will tell Prizms to pull the appropriate access metadata and start converting it.
+* `--our-base-uri` is the URI namespace for your data. For example, http://logd.tw.rpi.edu, http://healthdata.tw.rpi.edu, or http://ieeevis.tw.rpi.edu. Prizms will use this namespace to create URIs for all entities that it identifies, e.g. http://ieeevis.tw.rpi.edu/id/venue/vast/2006
+* `--our-source-id` is the short string identifier for *your* [source organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name#step-1-of-3-establish-an-identifier-for-the-source) which is creating this Prizms data site. Some reasonable values for this value are 1) a trimmed form of your namespace (e.g. ieeevis-tw-rpi-edu), 2) the same value as `--proj-user` (e.g. ieeevis), 3) a short reference to you (e.g. `us`).
+* `--our-datahub-id` is used to construct the URL for your datahub.io dataset entry. Listing your Prizms data site on http://datahub.io will let others find your data. The value of this parameter is appended to the string `http://datahub.io/dataset/`, and metadata specific to the LOD Cloud Diagram are automatically submitted to that dataset entry. Be sure that if you're creating a new dataset that the entry does not already exist. If it *doesn't* exist, then Prizms will create the CKAN entry for you.
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/diagrams/installation-parameter-dependencies.png"/>
 
