@@ -80,7 +80,7 @@ The following figure illustrates the configuration parameters.
 * `--our-source-id` is the short string identifier for *your* [source organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name#step-1-of-3-establish-an-identifier-for-the-source) which is creating this Prizms data site. Some reasonable values for this value are 
     * 1) a trimmed and tidied form of your namespace (e.g. ieeevis-tw-rpi-edu), 
     * 2) the same value as `--proj-user` (e.g. ieeevis), 
-    * 3) a short reference to you (e.g. `us`).
+    * 3) a short reference to you (e.g. `us` as in "we").
 * `--our-datahub-id` is used to construct the URL for your datahub.io dataset entry. Listing your Prizms data site on http://datahub.io will let others find your data. The value of this parameter is appended to the string `http://datahub.io/dataset/`, and metadata specific to the LOD Cloud Diagram are automatically submitted to that dataset entry. Be sure that if you're creating a new dataset that the entry does not already exist. If it *doesn't* exist, then Prizms will create the CKAN entry for you.
 
 <img src="https://raw.github.com/timrdf/prizms/master/doc/diagrams/installation-parameter-dependencies.png"/>
