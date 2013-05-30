@@ -8,11 +8,6 @@ This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and
 
 ### Let's get to it!
 
-* The original [EBI site](http://www.ebi.ac.uk/arrayexpress/browse.html?keywords=melanoma) lists datasets that we would like to integrate.
-* The CKAN instance http://data.melagrid.org will maintain an analogous list of datasets.
-* The CKAN entry http://data.melagrid.org/en/dataset/e-geod-33614 is an example that is created from one of EBI's dataset.
-* The melagrid prizms will use the github repository https://github.com/jimmccusker/melagrid to maintain its code and metadata.
-
 #### What you need before getting started:
 
 * An initialized git repository. This repo will be used to version-control all dataset access and enhancement metadata. It will coordinate between your development and production environments. The repository isn't used to store data -- only its access metadata. This keeps the repository trim and enables others to replicate your work.
@@ -103,5 +98,14 @@ Running as a second developer, only the URI of the person changes:
 ```
 jimmccusker@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/JamesMcCusker --proj-user melagrid --repos git@github.com:jimmccusker/melagrid.git --upstream-ckan http://data.melagrid.org --our-base-uri http://lod.melagrid.org --our-source-id melagrid-org --our-datahub-id melagrid
 ```
+
+#### Examples
+
+##### Melagrid
+
+* The original [EBI site](http://www.ebi.ac.uk/arrayexpress/browse.html?keywords=melanoma) lists datasets that we would like to integrate.
+* The CKAN instance http://data.melagrid.org will maintain an analogous list of datasets.
+* The CKAN entry http://data.melagrid.org/en/dataset/e-geod-33614 is an example that is created from one of EBI's dataset.
+* The melagrid prizms will use the github repository https://github.com/jimmccusker/melagrid to maintain its code and metadata.
 
 ### What is next
