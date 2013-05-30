@@ -109,3 +109,5 @@ jimmccusker@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instanc
 * The melagrid prizms will use the github repository https://github.com/jimmccusker/melagrid to maintain its code and metadata.
 
 ### What is next
+
+* A list of [[Prizms Nodes]]
