@@ -17,7 +17,7 @@ This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and
 
 Do one of the two:
 
-Run the bootstrap command in bash; it performs Steps 1 and 2 in a single command:
+Run the following bootstrap command in bash; it performs Steps 1 and 2 (listed below) in a single command:
 * `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
 
 OR: 
