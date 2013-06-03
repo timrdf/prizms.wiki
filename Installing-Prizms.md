@@ -114,3 +114,4 @@ jimmccusker@melagrid:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instanc
 ### What is next
 
 * A list of [[Prizms Nodes]]
+* [[Implementation notes for Prizms installer]]
