@@ -7,6 +7,7 @@ if bootstrapping
 else
    usage
    parameters
+
    function change_source_me 
    function offer_install_aptget 
    function enable_apache_module
@@ -14,4 +15,23 @@ else
    function restart_apache
    interview (project user, repo, upstream, person URI, source-id, base-uri, datahub-id,)
    recap
+
+   if
+      create user
+
+   git clone csv2rdf4lod, datafaqs, vsr, etc.
+
+   pushd; cd
+      pushd prizms
+         if not exists repo-dir
+            if not: git config global email
+            if not: ssh key
+            git clone repo
+         if exists repo-dir
+            pushd repo-dir
+               .refresh
+               git pull repo
+               confirm: create default directories if not exist
+               data/source/.gitignore
+
 ```
