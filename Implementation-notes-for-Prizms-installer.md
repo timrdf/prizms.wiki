@@ -18,7 +18,7 @@ else
    recap parameters
 
    if not exists user
-d     create user
+^     create user
 
    git clone csv2rdf4lod, datafaqs, vsr, etc.
 
