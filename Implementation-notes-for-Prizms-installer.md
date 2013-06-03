@@ -25,14 +25,50 @@ else
    pushd; cd
       pushd prizms
          if not exists repo-dir
-            if not: git config global email
-            if not: ssh key
+^           if not: git config global email
+^           if not: ssh key
             git clone repo
          if exists repo-dir
             pushd repo-dir
-               .refresh
+^              .refresh
                git pull repo
-               confirm: create default directories if not exist
-               data/source/.gitignore
+^              confirm: create default directories if not exist
+^              data/source/.gitignore
+^              data/source/csv2rdf4lod-source-me-for-$project_user_name.sh
+^              data/source/csv2rdf4lod-source-me-on-$project_user_name.sh
+^              data/source/csv2rdf4lod-source-me-as-$project_user_name.sh
+               for dev, proj:
+^                 data/source/csv2rdf4lod-source-me-as-$user.sh
+               ~/.bashrc
+
+^              localhost hack
+               install-csv2rdf4lod-dependencies.sh
+               install-datafaqs-dependencies.sh
+               if virtuoso installed
+^                 /var/lib/virtuoso/db/virtuoso.ini
+^                 /etc/prizms/$project_user_name/triple-store/virtuoso/csv2rdf4lod-source-me-for-virtuoso-credentials.sh
+^                 /etc/apache2/sites-available/default
+^                 data/source/csv2rdf4lod-source-me-for-$project_user_name.sh#CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT
+^                 data/source/csv2rdf4lod-source-me-for-$project_user_name.sh#CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT
+^                 data/source/csv2rdf4lod-source-me-as-$project_user_name.sh#CSV2RDF4LOD_PUBLISH_VIRTUOSO
+^                 data/source/csv2rdf4lod-source-me-as-$project_user_name.sh#CSV2RDF4LOD_PUBLISH_SUBSET_SAMPLES
+
+               if tomcat installed
+^                 /etc/apache2/sites-available/default
+
+               for dev, proj:
+                  data/source/csv2rdf4lod-source-me-as-$user.sh#JENAROOT
+
+               $www/services
+
+^              /etc/prizms/$project_user_name/ckan/datahub.io/csv2rdf4lod-source-me-for-ckan-credentials.sh
+
+^              data/source/csv2rdf4lod-source-me-credentials.sh
+
+               $www/source ownership
+
+_              $PROJECT_PRIZMS_HOME/repos/DataFAQs/services/.htaccess
+
+               /etc/apache2/envvars
 
 ```
