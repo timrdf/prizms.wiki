@@ -17,8 +17,8 @@ else
    interview parameters (project-user, repo, upstream, person-uri, source-id, base-uri, datahub-id)
    recap parameters
 
-   if
-      create user
+   if not exists user
+d     create user
 
    git clone csv2rdf4lod, datafaqs, vsr, etc.
 
