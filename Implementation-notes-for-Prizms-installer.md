@@ -14,7 +14,7 @@ else
    function enable_htaccess 
    function restart_apache
 
-   interview (project user, repo, upstream, person URI, source-id, base-uri, datahub-id,)
+   interview (project user, repo, upstream, person URI, source-id, base-uri, datahub-id)
    recap
 
    if
