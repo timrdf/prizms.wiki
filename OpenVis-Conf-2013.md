@@ -5,6 +5,8 @@
 
 #### Materials
 
+[youtube channel](http://www.youtube.com/playlist?list=PLlgxAbM67lYIQ5jid9cXsm72wEpHhAnyb)
+
 * [vlandham](https://twitter.com/@vlandham)'s tour de force on d3 force directed layouts: http://vallandingham.me/force_talk/#0 from 
 
 * https://gist.github.com/moebio/5601071
