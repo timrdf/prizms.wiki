@@ -5,8 +5,8 @@ http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec
    a http://purl.org/dc/terms/FileFormat .
 ```
 
-When we load that page, we want to end up at the following URL:
+When we request that URI, we want to end up at:
 
-http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec.html
-
+* http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec.html if we're a human
+* http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec if we request non-human representations.
 
