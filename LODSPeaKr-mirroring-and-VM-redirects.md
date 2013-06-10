@@ -1,4 +1,4 @@
-We want to publish the following triple:
+We want to publish the following triple as Linked Data:
 
 ```
 http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec
