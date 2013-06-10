@@ -18,7 +18,7 @@ When we request that URI, we want to end up at:
 
 ### What we get
 
-When we request http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec we get a redirect to a URI within the http://provenanceweb.tw.rpi.edu namespace. This latter namespace should never been seen by our audience, since it's distracting at best.
+When we request http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec we get a redirect to a URI within the `http://provenanceweb.tw.rpi.edu` namespace. This latter namespace should never been seen by our audience, since it's distracting at best.
 
 ```
 curl -I http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec
