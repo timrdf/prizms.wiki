@@ -1,6 +1,6 @@
-First principle: We never want to see `http://provenanceweb.tw.rpi.edu/` in any URI that a client sees. Our namespace is `http://provenanceweb.org`.
-
 ### What we want 
+
+First principle: We never want to see `http://provenanceweb.tw.rpi.edu/` in any URI that a client sees. Our namespace is `http://provenanceweb.org`.
 
 We want to publish the following triple as Linked Data:
 
