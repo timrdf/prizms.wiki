@@ -33,3 +33,25 @@ Location: http://provenanceweb.tw.rpi.edu/format/mime/application/1d-interleaved
 ```
 
 http://provenanceweb.org/instances/dcterms:FileFormat lists a bunch of instance URIs, including http://provenanceweb.tw.rpi.edu/format/mime/application/1d-interleaved-parityfec
+
+### settings.inc.php#basedir
+
+Changing
+
+```
+$conf['basedir'] = 'http://provenanceweb.blah.rpi.edu/';
+```
+
+and re-requesting results in a redirect to within `http://provenanceweb.blah.rpi.edu`:
+
+```
+curl -I http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec
+HTTP/1.1 303 See Other
+Date: Mon, 10 Jun 2013 16:02:52 GMT
+Server: Apache/2.2.14 (Ubuntu)
+X-Powered-By: PHP/5.3.2-1ubuntu4.18
+Vary: Accept-Encoding
+Content-Type: text/html
+Via: 1.1 provenanceweb.org
+Location: http://provenanceweb.blah.rpi.edu/format/mime/application/1d-interleaved-parityfec.html
+``
