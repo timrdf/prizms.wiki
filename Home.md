@@ -7,6 +7,12 @@ Presentations (newest on top):
 * [Prizms: Better Visualizations Catalyzed by Better Data](Presentation: 2013 02 13 TWed)
 * [Towards Data-Centric Digital Communities: An example for the Department of Health and Human Services](frbr:issues2012)
 
+Prizms incorporates these independent Linked Data software:
+
+* https://github.com/timrdf/csv2rdf4lod-automation/wiki
+* https://github.com/timrdf/DataFAQs/wiki
+* https://github.com/timrdf/vsr/wiki
+* http://alangrafu.github.io/lodspeakr/
 
 Long Term Objective:
 * [[About]]
