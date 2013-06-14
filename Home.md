@@ -10,9 +10,9 @@ Presentations (newest on top):
 Prizms incorporates these independent Linked Data software:
 
 * [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) provides transparent, reproducible, RDF conversion
-* [DataFAQs](https://github.com/timrdf/DataFAQs/wiki) LINKED DATA QUALITY REPORTS
-* [vsr](https://github.com/timrdf/vsr/wiki) Visual Strategies for RDF
-* [LODSPeaKr](http://alangrafu.github.io/lodspeakr) Linked Data server
+* [DataFAQs](https://github.com/timrdf/DataFAQs/wiki), a framework for LINKED DATA QUALITY REPORTS
+* [vsr](https://github.com/timrdf/vsr/wiki), Visual Strategies for RDF, brings Linked Data into the visual itself
+* [LODSPeaKr](http://alangrafu.github.io/lodspeakr) Linked Data servering to humans and machines
 
 Long Term Objective:
 * [[About]]
