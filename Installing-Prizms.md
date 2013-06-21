@@ -51,16 +51,17 @@ usage: install.sh [--me <your-URI>] [--my-email <your-email>] [--proj-user <user
                   [--our-datahub-id]
 
 This script will determine and use the following parameters to install an instance of Prizms:
+  (these arguments must be provided in the order listed)
 
  --me             | [optional] the project developer's  URI                              (e.g. http://jsmith.me/foaf#me)
 
  --my-email       |            the project developer's  email address                    (e.g. me@jsmith.me)
-                  : the project developer's (i.e. your) user name (determined by whoami) (e.g. jsmith)
-                  : ^- this user will need sudo privileges.
+                  : This email will be used to create an SSH key (if none exists; with your confirmation)
+                  : This email will be set as git's user.email setting (with your confirmation)
 
  --proj-user      | the project's                       user name                        (e.g. melagrid)
 
- --repos          | the project's code repository                         (e.g. git@github.com:jimmccusker/melagrid.git)
+ --repos          | the project's code repository                                        (e.g. git@github.com:jimmccusker/melagrid.git)
 
  --upstream-ckan  | [optional] the URL of a CKAN from which to pull dataset listings     (e.g. http://data.melagrid.org)
                   : see https://github.com/jimmccusker/twc-healthdata/wiki/Retrieving-CKAN%27s-Dataset-Distribution-Files
