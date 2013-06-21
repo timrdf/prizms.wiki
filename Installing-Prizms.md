@@ -19,7 +19,7 @@ This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and
 
 #### What would be good to have before getting started:
 
-You don't need these, but they'll help if you have them.
+You don't need these, but you get other freebies if you have them.
 
 * A datahub.io account (and it's API Key).
     * This will be needed to publish your Linked Data listing in http://datahub.io/tag/lod, so that it can get curated into http://datahub.io/group/lodcloud (The [LOD Cloud diagram](http://lod-cloud.net/) listing).
