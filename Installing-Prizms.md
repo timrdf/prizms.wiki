@@ -45,7 +45,7 @@ OR:
 * Step 3: Run the installer's `--help` for an overview of the configuration parameters
     * e.g. `lebot@melagrid:~/opt$ prizms/bin/install.sh --help`
 
-(Note: the syntax highlighting is unintentional)
+(Note: the syntax highlighting is unintentional, it is meaningless.)
 
 ```
 usage: install.sh [--me <your-URI>] [--my-email <your-email>] [--proj-user <user>] [--repos <code-repo>] 
