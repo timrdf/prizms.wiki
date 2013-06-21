@@ -10,7 +10,7 @@ This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and
 
 #### What you need before getting started:
 
-* An initialized git repository. This repo will be used to version-control all dataset access and enhancement metadata. It will coordinate between your development and production environments. The repository isn't used to store data -- only its access metadata. This keeps the repository trim and enables others to replicate your work.
+* An [initialized git repository](https://help.github.com/articles/create-a-repo). This repo will be used to version-control all dataset access and enhancement metadata. It will coordinate between your development and production environments. The repository isn't used to store data -- only its access metadata. This keeps the repository trim and enables others to replicate your work.
 * A datahub.io account (and it's API Key). This will be needed to publish your Linked Data listing in http://datahub.io/tag/lod, so that it can get curated into http://datahub.io/group/lodcloud (The [LOD Cloud diagram](http://lod-cloud.net/) listing).
 
 #### (1/3) First: Bootstrap Prizms
