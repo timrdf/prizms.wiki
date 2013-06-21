@@ -15,7 +15,7 @@ This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and
     * Make sure the repository has been initialized and has at least one file committed.
     * This repo will be used to version-control all dataset access and enhancement metadata.
     * It will coordinate between your development and production environments. 
-    * The repository isn't used to store data -- only its access metadata. This keeps the repository trim and enables others to replicate your work.
+    * The repository isn't used to store data -- only its access metadata. This keeps the repository trim and enables others to reproduce your work.
 
 #### What would be good to have before getting started:
 
