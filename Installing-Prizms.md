@@ -11,7 +11,7 @@ This page describes how to install Prizms. It uses http://ieeevis.tw.rpi.edu and
 #### What you need before getting started:
 
 * An address to a [git repository](https://help.github.com/articles/create-a-repo) (e.g., `git@github.com:timrdf/ieeevis.git`).
-    * You find the address on your project page (e.g. https://github.com/timrdf/ieeevis).
+    * You can find the address on your GitHub project page (e.g. https://github.com/timrdf/ieeevis).
     * Make sure the repository has been initialized and has at least one file committed.
     * This repo will be used to version-control all dataset access and enhancement metadata.
     * It will coordinate between your development and production environments. 
