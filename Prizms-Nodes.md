@@ -1,7 +1,7 @@
 The following version control repositories are used to deploy Prizms nodes:
 
 * (Jun 2012 - Jan 2013) [jimmccusker/twc-healthdata](https://github.com/jimmccusker/twc-healthdata) at http://healthdata.tw.rpi.edu 
-* (Oct 2012 - present) [timrdf/provenanceweb](https://github.com/timrdf/provenanceweb) at http://provenanceweb.tw.rpi.edu/
+* (Oct 2012 - present) [timrdf/provenanceweb](https://github.com/timrdf/provenanceweb) at http://provenanceweb.tw.rpi.edu
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org 
 * (Feb 2013 - present) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) at [forthcoming]
 * (Mar 2013 - present) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu 
@@ -9,7 +9,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Apr 2013 - present) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu 
 * (May 2013 - present) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) at [forthcoming]
 * (May 2013 - present) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [forthcoming]
-* (Jun 2013 - present) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu/
+* (Jun 2013 - present) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu
 
 The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms. Prizms nodes use this group to find other Prizms nodes to connect with.
 
