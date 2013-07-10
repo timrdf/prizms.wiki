@@ -10,6 +10,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (May 2013 - present) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) at [forthcoming]
 * (May 2013 - present) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [forthcoming]
 * (Jun 2013 - present) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu
+* (Jul 2013 - present) [difrad/sociam-web-observatory](https://github.com/difrad/sociam-web-observatory) at [forthcoming]
 
 The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms. Prizms nodes use this group to find other Prizms nodes to connect with.
 
