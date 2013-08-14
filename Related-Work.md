@@ -2,3 +2,4 @@
 * http://www.data2semantics.org/about/
 * http://linkedscotland.org/products-and-services became https://github.com/Swirrl/publish_my_data
 * http://dataincubator.org/
+* http://data.linkededucation.org/linkedup/devtalk/?p=104
