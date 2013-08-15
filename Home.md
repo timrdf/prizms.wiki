@@ -1,5 +1,7 @@
 ### Background and Motivation
-Thanks to the many efforts of people around the world, a wealth of Linked Data is available for reuse. But, after seven years of development, the methods used to collect, organize, transform, and publish Linked Data remain immature and _ad hoc_. Despite the claims that interconnected data sources can lead to greater insights on a particular problem, a myriad of practical aspects prevent most kinds of data analysis that consumers wish to perform. Linked Data sources are hard to find, access, and understand; their publishers are hard to contact; and most are not maintained and out of date. Although the diversity in tools is a sign of an emerging and promising technology, it also makes it difficult for broader communities to adopt Linked Data as a means to publish their data.
+Thanks to the many efforts of people around the world, a wealth of Linked Data is available for reuse. But, after seven years of development, the methods used to collect, organize, transform, and publish Linked Data remain immature and _ad hoc_. Despite the claims that interconnected data sources can lead to greater insights on a particular problem, a myriad of practical aspects prevent most kinds of data analysis that consumers wish to perform. Linked Data sources are hard to find, access, and understand; their publishers are hard to contact; and most corpora are not maintained, out of date, and not easily reproducible by third parties. 
+
+Although the diversity in tools is a sign of an emerging and promising technology, it also makes it difficult for broader communities to adopt Linked Data as a means to publish their data.
 
 ### Prizms
 * List of [[Prizms Nodes]]
