@@ -6,6 +6,8 @@ Prizms is a tool resulting from four years of Linked Data collection, organizati
 
 * Prizms provides an organizational structure that enables a data scientist to collect many **versions** of the many **datasets** that are provided by many **source organizations**. This so-called "SDV" organization is organized hierarchically on the file system, and is also reflected in the URI space for the resulting Linked Data. The file system is version-controlled using git, allowing for change tracking, distributed collaboration, and reproducibility.
 * Prizms provides an organizational structure that facilitates the distinction among **source** data (that which we received from a publisher), our **manual** preparations of that source data for transformation into Linked Data, the **automatic** output of reproducible scripts, and the final RDF package to **publish**. This organization of workflow artifacts is called the "conversion cockpit" because it is the fixed location that a curator should sit to focus on the best possible Linked Data representation of the given data.
+* Prizms captures **provenance** throughout each step to retrieve, prepare, transform, and publish Linked Data. Provenance is captured automatically and can be manually asserted using the available scripts. The Linked Data published by a Prizms node is traceable from the first URL retrieval to the final SPARQL endpoint named graph load.
+* Prizms generates a wealth of **metadata** using both best practice vocabularies (DCTerms, DCAT, VoID) and our own extensions (SPO Balance, Between-The-Edges). This metadata facilitates third party access to the Linked Data contents of a Prizms node.
 
 ### Prizms
 * List of [[Prizms Nodes]]
