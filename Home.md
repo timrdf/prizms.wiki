@@ -1,4 +1,4 @@
-### Background
+### Background and Motivation
 Thanks to organizations from around the world, a wealth of Linked Data is available for reuse. But, after five years of development, the methods used to collect, organize, transform, and publish Linked Data remain immature and ad hoc. Although the diversity in tools is a sign of an emerging and promising technology, it also makes it difficult for broader communities to adopt Linked Data as a means to publish their data.
 
 ### Prizms
