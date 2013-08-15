@@ -9,6 +9,8 @@ Prizms is a tool resulting from four years of Linked Data collection, organizati
 * Prizms captures **provenance** throughout each step to retrieve, prepare, transform, and publish Linked Data. Provenance is captured automatically and can be manually asserted using the available scripts. The Linked Data published by a Prizms node is traceable from the first URL retrieval to the final SPARQL endpoint named graph load.
 * Prizms generates a wealth of **metadata** using both best practice vocabularies (DCTerms, DCAT, VoID) and our own extensions (SPO Balance, Between-The-Edges). This metadata facilitates third party access to the Linked Data contents of a Prizms node.
 
+(coming up: an explanation for how Prizms leverages CKAN and LODSPeaKer capabilities)
+
 ### Prizms
 * List of [[Prizms Nodes]]
 * [[Installing Prizms]]
