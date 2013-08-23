@@ -39,7 +39,7 @@ http://www.alchemyapi.com/api/concept-tagging/
 The modeling above is straight forward, but could be improved with:
 
 * `aapi:Language` should be [dcterms:language](http://dublincore.org/documents/dcmi-terms/#terms-language) with a Resource value of type [dcterms:LinguisticSystem](http://dublincore.org/documents/dcmi-terms/#terms-LinguisticSystem)
-* `aapi:URL` should be a Resource value, not Literal. They're talking about the document at the time they analyzed it, so it should be [prov:specializationOf](http://www.w3.org/TR/prov-o/#specializationOf). Its temporal context should also be described with [dcterms:date](http://dublincore.org/documents/dcmi-terms/#terms-date).
+* `aapi:URL` should be a Resource value, not Literal. They're talking about the document at the time they analyzed it, so it should be [prov:specializationOf](http://www.w3.org/TR/prov-o/#specializationOf). Its temporal context should also be described with [dcterms:date](http://dublincore.org/documents/dcmi-terms/#terms-date). Further, `aapi:DocInfo` can really just be the document itself. How about foaf:Document?
 * `aapi:Doc` should be a Resource value, with a value in the namespace `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#`
 * `aapi:Name` should be [rdfs:label](http://www.w3.org/TR/rdf-schema/#ch_label)
 * `aapi:Relevance` should be lowercase and datatyped `aapi:relevance` "0.952323"^^[xsd:decimal](http://www.w3.org/TR/xmlschema-2/#decimal)
