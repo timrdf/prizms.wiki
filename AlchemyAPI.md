@@ -38,6 +38,7 @@ http://www.alchemyapi.com/api/concept-tagging/
 
 The modeling above is straight forward, but could be improved with:
 
+* The URIs under `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#` do not resolve. They should be placed into our own namespace with [owl:sameAs](http://www.w3.org/TR/owl-ref/#sameAs-def) theirs.
 * `aapi:Language` should be [dcterms:language](http://dublincore.org/documents/dcmi-terms/#terms-language) with a Resource value of type [dcterms:LinguisticSystem](http://dublincore.org/documents/dcmi-terms/#terms-LinguisticSystem)
 * `aapi:URL` should be a Resource value, not Literal. They're talking about the document at the time they analyzed it, so it should be [prov:specializationOf](http://www.w3.org/TR/prov-o/#specializationOf). Its temporal context should also be described with [dcterms:date](http://dublincore.org/documents/dcmi-terms/#terms-date). Further, `aapi:DocInfo` can really just be the document itself. How about foaf:Document?
 * `aapi:Doc` should be a Resource value, with a value in the namespace `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#`
