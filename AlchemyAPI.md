@@ -46,6 +46,32 @@ The modeling above is straight forward, but could be improved with:
 * [owl:sameAs](http://www.w3.org/TR/owl-ref/#sameAs-def) is a stretch. The occurrence/reference/mention of a thing isn't the same as the thing.
 * One would really want [dcterms:references](http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#references) between the document and the concept mentioned.
 
+```
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix aapi: <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix geo:  <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+
+# First, some description about the document that was analyzed:
+
+<http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>
+    dcterms:language <http://dbpedia.org/resource/English_language>;
+    prov:specializationOf <http://blogs.cisco.com/smallbusiness/cloud-computing-vs-virtualization-the-differences-and-benefits/>;
+    a foaf:Document .
+
+<http://dbpedia.org/resource/English_language> rdfs:label "english" .
+
+# Then, a concept that was found in the document:
+
+<http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982-gc_0>
+    dcterms:isReferencedBy <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>;
+    rdfs:label "Small business";
+    aapi:relevance 0.952323;
+    owl:sameAs <http://dbpedia.org/resource/Small_business>, 
+               <http://rdf.freebase.com/ns/m.01pdc4>, 
+               <http://sw.opencyc.org/concept/Mx4rvoHnrpwpEbGdrcN5Y29ycA>, 
+               <http://yago-knowledge.org/resource/Small_business> .
+```
 
 ### CategoryExtraction
 
