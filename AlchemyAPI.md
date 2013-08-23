@@ -55,7 +55,7 @@ The modeling above is straight forward, but could be improved with:
 
 # First, some description about the document that was analyzed:
 
-<source/alchemyapi-com/responses/de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>
+<source/alchemyapi-com/doc/de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>
     owl:sameAs <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>;
     dcterms:language <http://dbpedia.org/resource/English_language>;
     prov:specializationOf <http://blogs.cisco.com/smallbusiness/cloud-computing-vs-virtualization-the-differences-and-benefits/>;
@@ -65,9 +65,9 @@ The modeling above is straight forward, but could be improved with:
 
 # Then, a concept that was found in the document:
 
-<source/alchemy-api/responses/de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982-gc_0>
+<source/alchemy-api/doc/de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982-gc_0>
     owl:sameAs <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982-gc_0>;
-    dcterms:isReferencedBy <source/alchemyapi-com/responses/de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>;
+    dcterms:isReferencedBy <source/alchemyapi-com/doc/de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>;
     rdfs:label "Small business";
     aapi:relevance 0.952323;
     owl:sameAs <http://dbpedia.org/resource/Small_business>, 
