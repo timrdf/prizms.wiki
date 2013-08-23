@@ -6,6 +6,8 @@ http://www.alchemyapi.com provides some really nice NLP descriptions of flat tex
 
 ### ConceptTagging
 
+http://www.alchemyapi.com/api/concept-tagging/
+
 ```
 @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix aapi: <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#> .
