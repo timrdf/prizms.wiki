@@ -57,7 +57,6 @@ Following these recommendations would result in:
 <http://dbpedia.org/resource/English_language> rdfs:label "english" .
 ```
 
-
 ### ConceptTagging
 
 http://www.alchemyapi.com/api/concept-tagging/
@@ -132,7 +131,6 @@ The modeling above is straight forward, but could be improved with:
 
 ### RankedNamedEntities
 
-
 ```
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix aapi: <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#> .
@@ -181,6 +179,8 @@ The modeling above is straight forward, but could be improved with:
 ```
 
 ### RelationExtraction
+
+This is less yummy.
 
 ```
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
