@@ -2,7 +2,7 @@ http://www.alchemyapi.com provides some really nice NLP descriptions of flat tex
 
 * [SDKs](http://www.alchemyapi.com/developers/sdks/)
 
-@prefix aapi <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema> .
+@prefix aapi <<http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema>> .
 
 ### CategoryExtraction
 
