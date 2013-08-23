@@ -2,7 +2,9 @@ http://www.alchemyapi.com provides some really nice NLP descriptions of flat tex
 
 * [SDKs](http://www.alchemyapi.com/developers/sdks/)
 
-### CategoryExtraction.ttl
+@prefix aapi <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema> .
+
+### CategoryExtraction
 
 ### ConceptTagging
 
@@ -46,7 +48,7 @@ The modeling above is straight forward, but could be improved with:
 * [owl:sameAs](http://www.w3.org/TR/owl-ref/#sameAs-def) is a stretch. The occurrence/reference/mention of a thing isn't the same as the thing.
 * One would really want [dcterms:references](http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#references) between the document and the concept mentioned.
 
-### RankedNamedEntities.rdf
+### RankedNamedEntities
 
 
-### RelationExtraction.rdf
+### RelationExtraction
