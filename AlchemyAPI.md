@@ -35,10 +35,12 @@ The modeling above is straight forward, but could be improved with:
 Following these recommendations would result in:
 
 ```
-@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix aapi: <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#> .
-@prefix owl:  <http://www.w3.org/2002/07/owl#> .
-@prefix geo:  <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix prov:    <http://www.w3.org/ns/prov#>.
+@prefix schema:  <http://schema.org/>.
+@prefix aapi:    <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#>.
 
 <source/alchemy-api/doc/d65132a039ca9966664d2b298e4fd548940f7bf6b>
     owl:sameAs <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#d65132a039ca9966664d2b298e4fd548940f7bf6b>;
