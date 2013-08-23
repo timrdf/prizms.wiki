@@ -180,6 +180,70 @@ http://www.alchemyapi.com/api/entity-extraction/
                <http://yago-knowledge.org/resource/Cisco_Systems> .
 ```
 
+The modeling above is straight forward, but could be improved with:
+
+* The URIs under `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#` do not resolve. They should be placed into our own namespace with [owl:sameAs](http://www.w3.org/TR/owl-ref/#sameAs-def) theirs.
+* `aapi:Language` should be [dcterms:language](http://dublincore.org/documents/dcmi-terms/#terms-language) with a Resource value of type [dcterms:LinguisticSystem](http://dublincore.org/documents/dcmi-terms/#terms-LinguisticSystem)
+* `aapi:URL` should be a Resource value, not Literal. They're talking about the document at the time they analyzed it, so it should be [prov:specializationOf](http://www.w3.org/TR/prov-o/#specializationOf). Its temporal context should also be described with [dcterms:date](http://dublincore.org/documents/dcmi-terms/#terms-date). Further, `aapi:DocInfo` can really just be the document itself. How about foaf:Document?
+* `aapi:Doc` should be dcterms:isReferencedBy with a Resource value, with a value in the namespace `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#`
+* `aapi:EntityType` should be rdf:type with a Resource value.
+* `aapi:Name` should be [rdfs:label](http://www.w3.org/TR/rdf-schema/#ch_label)
+* `aapi:NumOccurs` should be sio:count
+* `aapi:URL` on a Disambiguation should be foaf:page, with a Resource value.
+
+Following these suggestions would result in:
+
+```
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix aapi: <http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+
+<source/alchemyapi-com/doc/d9003a03fbcec79e77426a541050dee41f9e6d9cb>   
+    owl:sameAs <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#d9003a03fbcec79e77426a541050dee41f9e6d9cb>;
+    dcterms:language <http://dbpedia.org/resource/English_language>;
+    prov:specializationOf <http://blogs.cisco.com/smallbusiness/cloud-computing-vs-virtualization-the-differences-and-benefits/>;
+    a foaf:Document .
+
+<http://dbpedia.org/resource/English_language> rdfs:label "english" .
+
+<source/alchemyapi-com/entity/d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_3>
+    owl:sameAs <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_3>;
+    dcterms:isReferencedBy <source/alchemyapi-com/doc/d9003a03fbcec79e77426a541050dee41f9e6d9cb>;
+    rdf:type <source/alchemyapi-com/type/FieldTerminology>;
+    rdfs:label "server virtualization" ;
+    sio:count 1 ;
+    our:relevance 0.207318 ;
+    a aapi:EntityOccurrences .
+
+<source/alchemyapi-com/doc/d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_4>
+    owl:sameAs <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_4>;
+    dcterms:isReferencedBy <source/alchemyapi-com/doc/d9003a03fbcec79e77426a541050dee41f9e6d9cb>;
+    rdf:type <source/alchemyapi-com/type/FieldTerminology>;
+    rdfs:label "storage virtualization";
+    sio:count 2;
+    our:relevance 0.1971 ;
+    a aapi:EntityOccurrences .
+
+<source/alchemyapi-com/doc/d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_5>
+    owl:sameAs <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_5>;
+    aapi:Disambiguation <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_5> ;
+    dcterms:isReferencedBy <source/alchemyapi-com/doc/d9003a03fbcec79e77426a541050dee41f9e6d9cb> ;
+    aapi:EntityGUID "gd4d23e3c6c18d09d25fd977e82e9a2e14f451fb9" ;
+    rdf:type <source/alchemyapi-com/type/Company> ;
+    rdfs:label "Cisco" ;
+    sio:count "2" ;
+    our:relevance 0.104109 ;
+    our:resolvedName "Cisco Systems" ;
+    foaf:page <http://www.cisco.com> ;
+    a aapi:Disambiguation, aapi:EntityOccurrences ;
+    owl:sameAs <http://dbpedia.org/resource/Cisco_Systems>, 
+               <http://rdf.freebase.com/ns/m.0dmtp>, 
+               <http://sw.opencyc.org/concept/Mx4rv0Uvz5wpEbGdrcN5Y29ycA>, 
+               <http://umbel.org/umbel/ne/wikipedia/Cisco_Systems>, 
+               <http://yago-knowledge.org/resource/Cisco_Systems> .
+```
+
 ### RelationExtraction
 
 This is less yummy.
