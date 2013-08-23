@@ -68,7 +68,7 @@ http://www.alchemyapi.com/api/concept-tagging/
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
 @prefix geo:  <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 
-# First, some description of the document that was analyzed:
+# First, a description of the document that was analyzed:
 
 <http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#de1b2b8f4c6592e0d96566d1ccf09a3e993ff4982>
     aapi:Language "english" ;
