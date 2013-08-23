@@ -36,6 +36,16 @@ http://www.alchemyapi.com/api/concept-tagging/
                <http://yago-knowledge.org/resource/Small_business> .
 ```
 
+The modeling above is straight forward, but could be improved with:
+
+* aapi:Language should be dcterms:language
+* aapi:URL should be a Resource value, not Literal. They're talking about the document at the time they analyzed it, so it should be prov:specializationOf
+* aapi:Doc should be a Resource value, with a value in the namespace `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#`
+* aapi:Name should be rdfs:label
+* aapi:Relevance should be lowercase and datatyped aapi:relevance "0.952323"^^xsd:decimal
+* owl:sameAs is a stretch. The occurrence of a thing isn't the same as the thing.
+* One would really want dcterms:references.
+
 ### RankedNamedEntities.rdf
 
 
