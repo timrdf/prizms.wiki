@@ -180,6 +180,21 @@ http://www.alchemyapi.com/api/entity-extraction/
                <http://yago-knowledge.org/resource/Cisco_Systems> .
 ```
 
+It seems as though the API is confusing entities:
+
+```
+    <rdf:Description rdf:ID="d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_5">
+        <rdf:type rdf:resource="http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#EntityOccurrences"/>
+        <aapi:Doc>d9003a03fbcec79e77426a541050dee41f9e6d9cb</aapi:Doc>
+        <aapi:EntityType>Company</aapi:EntityType>
+        <aapi:NumOccurs>2</aapi:NumOccurs>
+        <aapi:Relevance>0.104109</aapi:Relevance>
+        <aapi:Name>Cisco</aapi:Name>
+        <aapi:Disambiguation>
+            <rdf:Description rdf:about="#d9003a03fbcec79e77426a541050dee41f9e6d9cb-ge_5"> <!-- This should probably be distinct -->
+                <rdf:type rdf:resource="http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema#Disambiguation"/>
+```
+
 The modeling above is straight forward, but could be improved with:
 
 * The URIs under `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#` do not resolve. They should be placed into our own namespace with [owl:sameAs](http://www.w3.org/TR/owl-ref/#sameAs-def) theirs.
