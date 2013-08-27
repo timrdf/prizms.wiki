@@ -14,6 +14,35 @@ pr-spobal-ng.sh is a script that a Prizms node uses to self-analyze the RDF grap
 Finding the named graphs that need to be summarized.
 Avoiding summarizing our own summary named graphs.
 
+```
+prefix sd:   <http://www.w3.org/ns/sparql-service-description#>
+prefix prov: <http://www.w3.org/ns/prov#>
+prefix void: <http://rdfs.org/ns/void#>
+prefix vsr:  <http://purl.org/twc/vocab/vsr#>
+
+select distinct ?unsummarized
+where {
+
+  # Summarize any named graph ...
+  graph ?unsummarized {
+     [] a []
+  }
+
+  filter not exists {
+     # ... that has not been summarized [in another graph] ...
+     graph ?summary {
+        ?spo a vsr:SPODataset; prov:wasDerivedFrom [ sd:name ?unsummarized ] .
+     }
+  }
+  filter not exists {
+     # ... and is not a summary itself.
+     graph ?unsummarized {
+        ?spo a vsr:SPODataset; prov:wasDerivedFrom [ sd:name [] ] .
+     }
+  }
+}
+```
+
 ### What is next
 
 [[pr-spobal-full-dump]] does the same thing as `pr-spobal-ng`, but for the full Prizms node data dump instead of for each named graph.
