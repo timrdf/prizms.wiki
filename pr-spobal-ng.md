@@ -1,6 +1,6 @@
 ### What is first
 
-* `pr-spobal-ng.sh` follows csv2rdf4lod-automation's [Trigger pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers).
+* Prizms uses `pr-spobal-ng.sh` follows csv2rdf4lod-automation's [Trigger pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) to produce the [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) of all named graphs in its SPARQL endpoint.
 * `pr-spobal-ng.sh` is one [Secondary Derived Dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets)
 
 ### What we will cover
