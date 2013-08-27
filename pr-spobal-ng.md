@@ -45,6 +45,8 @@ where {
 }
 ```
 
+Use [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) to get the query results against our own endpoint.
+
 ### What is next
 
 [[pr-spobal-full-dump]] does the same thing as `pr-spobal-ng`, but for the full Prizms node data dump instead of for each named graph.
