@@ -12,4 +12,4 @@ pr-spobal-ng.sh is a script that a Prizms node uses to self-analyze the RDF grap
 
 ### What is next
 
-[[pr-spobal-datadump]] does the same thing as `pr-spobal-ng`, but for the full Prizms node data dump instead of for each named graph.
+[[pr-spobal-full-dump]] does the same thing as `pr-spobal-ng`, but for the full Prizms node data dump instead of for each named graph.
