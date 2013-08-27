@@ -1,5 +1,6 @@
 ### What is first
 
+* `pr-spobal-ng.sh` follows csv2rdf4lod-automation's [Trigger pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers).
 
 ### What we will cover
 
