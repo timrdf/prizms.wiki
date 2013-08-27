@@ -40,6 +40,8 @@ where {
         ?spo a vsr:SPODataset; prov:wasDerivedFrom [ sd:name [] ] .
      }
   }
+  filter(?unsummarized != <http://www.openlinksw.com/schemas/virtrdf#>)
+  filter(?unsummarized != <http://www.w3.org/2002/07/owl#>)
 }
 ```
 
