@@ -9,7 +9,7 @@
 
 ### Let's get to it!
 
-pr-spobal-ng.sh is a script that a Prizms node uses to self-analyze the RDF graph structure of all named graphs within its own SPARQL endpoint. The results of this analysis form a new dataset and are served in the same way as all other datasets in a Prizms node (with "SDV" organization, VoID/DCTerms/DCAT metadata, full RDF dump files, provenance of endpoint load, etc.
+pr-spobal-ng.sh is a script that a Prizms node uses to self-analyze the RDF graph structure of all named graphs within its own SPARQL endpoint. The results of this analysis form a new dataset and are served in the same way as all other datasets in a Prizms node (with "SDV" organization, VoID/DCTerms/DCAT metadata, full RDF dump files, provenance of endpoint load, etc.)
 
 ### What is next
 
