@@ -1,6 +1,7 @@
 ### What is first
 
 * `pr-spobal-ng.sh` follows csv2rdf4lod-automation's [Trigger pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers).
+* `pr-spobal-ng.sh` is one [Secondary Derived Dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets)
 
 ### What we will cover
 
