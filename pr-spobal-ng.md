@@ -48,7 +48,7 @@ Use [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scr
 
 Query endpoint [CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables)
 
-[CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables)
+Dataset is maintained at data/source/[$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables)/pr-spobal-ng
 
 ### What is next
 
