@@ -50,6 +50,8 @@ Query endpoint [CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT](https://github.com
 
 Dataset is maintained at `data/source/`[$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables)`/pr-spobal-ng`
 
+pr-spobal-ng.sh --enable soft links `data/source/`[$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables)`/pr-spobal-ng/retrieve.sh` to within the local Prizms clone `~/opt/prizms/bin/`
+
 ### What is next
 
 [[pr-spobal-full-dump]] does the same thing as `pr-spobal-ng`, but for the full Prizms node data dump instead of for each named graph.
