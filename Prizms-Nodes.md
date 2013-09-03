@@ -1,6 +1,6 @@
 The following version control repositories are used to deploy Prizms nodes:
 
-* (Jun 2012 - Jan 2013) [jimmccusker/twc-healthdata](https://github.com/jimmccusker/twc-healthdata) at http://healthdata.tw.rpi.edu 
+* (Jun 2012 - Jan 2013) [jimmccusker/twc-healthdata](https://github.com/jimmccusker/twc-healthdata) at http://healthdata.tw.rpi.edu ([Pre-Prizms infrastructure notes](https://github.com/jimmccusker/twc-healthdata/wiki/VM-Installation-Notes))
 * (Oct 2012 - present) [timrdf/provenanceweb](https://github.com/timrdf/provenanceweb) at http://provenanceweb.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/provenanceweb/wiki/Using-Prizms))
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org ([Using Prizms notes](https://github.com/jimmccusker/melagrid/wiki/Installing-melagrid))
 * (Feb 2013 - present) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) at [forthcoming]
