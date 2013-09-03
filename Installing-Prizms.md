@@ -30,7 +30,7 @@ Do one of the two:
 
 Run the following **bootstrap command** in bash; it performs Steps 1 and 2 (listed below) in a single command:
 * `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
-    * (if you don't have curl installed, do so with `apt-get install curl`)
+    * (if you don't have curl installed, do so with `sudo apt-get update; sudo apt-get install curl`)
 
 OR: 
 
