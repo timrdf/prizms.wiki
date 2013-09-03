@@ -86,7 +86,7 @@ https://github.com/timrdf/prizms/wiki/Installing-Prizms
 ```
 
 The following figure illustrates the configuration parameters.
-<a id="me"></a>* `--me` is your foaf:Person URI, 
+* `--me` is your foaf:Person URI, <a id="me"></a>
 * `--my-email` is used to create an ssh key (if you don't have one in `.ssh`), and is set in your local git configuration (as [user.email](https://help.github.com/articles/setting-your-email-in-git) ).
 * `--proj-user` is a unix user name that will be created (if it doesn't exist) to publish your Linked Data. It will share permissions in your htdocs directory and own the cronjob that it runs to analyze your Linked Data.
 * `--repos` is a git repository URL which is traditionally hosted on GitHub. Prizms will use (or create if it's not there) some directories such as `data/source` and commit them back into the repository. Your unix account is a Prizms development environment and you push to your production environment via this git repository. `--proj-user` will the pull the same repository and react to the metadata that it finds to retrieve, convert, and publish new datasets that are in your project.
