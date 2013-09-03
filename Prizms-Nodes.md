@@ -6,7 +6,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Feb 2013 - present) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) at [forthcoming]
 * (Mar 2013 - present) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu 
 * (Apr 2013 - present) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
-* (Apr 2013 - present) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu 
+* (Apr 2013 - present) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/lofd/wiki/Using-Prizms))
 * (May 2013 - present) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) at [forthcoming]
 * (May 2013 - present) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [forthcoming]. ([Using Prizms notes](https://github.com/difrad/semantic-asthma-files/wiki/using-prizms))
 * (May 2013 - present) [tetherless-world/iogds](https://github.com/tetherless-world/iogds) at http://iogds.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/iogds/wiki/Using-Prizms))
