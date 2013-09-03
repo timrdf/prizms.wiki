@@ -12,7 +12,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (May 2013 - present) [tetherless-world/iogds](https://github.com/tetherless-world/iogds) at http://iogds.tw.rpi.edu/
 * (Jun 2013 - present) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu
 * (Jul 2013 - present) [difrad/sociam-web-observatory](https://github.com/difrad/sociam-web-observatory) at [forthcoming]
-* (Sept 2013 - present) [tetherless-world/hub](https://github.com/tetherless-world/hub) at [forthcoming]. ([notes](https://github.com/tetherless-world/hub/wiki/Using-Prizms))
+* (Sept 2013 - present) [tetherless-world/hub](https://github.com/tetherless-world/hub) at [forthcoming]. ([Using Prizms notes](https://github.com/tetherless-world/hub/wiki/Using-Prizms))
 
 The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms. Prizms nodes use this group to find other Prizms nodes to connect with.
 
