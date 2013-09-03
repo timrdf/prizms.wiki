@@ -4,7 +4,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Oct 2012 - present) [timrdf/provenanceweb](https://github.com/timrdf/provenanceweb) at http://provenanceweb.tw.rpi.edu
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org 
 * (Feb 2013 - present) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) at [forthcoming]
-* (Mar 2013 - present) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu 
+* (Mar 2013 - present) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/ieeevis/wiki/Using-Prizms))
 * (Apr 2013 - present) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
 * (Apr 2013 - present) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/lofd/wiki/Using-Prizms))
 * (May 2013 - present) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) at [forthcoming]
