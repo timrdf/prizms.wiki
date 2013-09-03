@@ -8,7 +8,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Apr 2013 - present) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
 * (Apr 2013 - present) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu 
 * (May 2013 - present) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) at [forthcoming]
-* (May 2013 - present) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [forthcoming]
+* (May 2013 - present) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [forthcoming]. ([Using Prizms notes](https://github.com/difrad/semantic-asthma-files/wiki/using-prizms))
 * (May 2013 - present) [tetherless-world/iogds](https://github.com/tetherless-world/iogds) at http://iogds.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/iogds/wiki/Using-Prizms))
 * (Jun 2013 - present) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu. ([Using Prizms nodes](https://github.com/jluciano/ichoose/wiki/Using-Prizms))
 * (Jul 2013 - present) [difrad/sociam-web-observatory](https://github.com/difrad/sociam-web-observatory) at [forthcoming]
