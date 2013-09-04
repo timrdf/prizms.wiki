@@ -9,7 +9,7 @@ This page describes how Prizms incorporates the SemantEco's csv2rdf4lod annotato
 
 ### Let's get to it!
 
-https://orion.tw.rpi.edu/jenkins/job/semanteco-prizms-support/lastStableBuild/edu.rpi.tw.escience%24semanteco-annotator-webapp/artifact/*zip*/archive.zip expands to:
+[archive.zip](https://orion.tw.rpi.edu/jenkins/job/semanteco-prizms-support/lastStableBuild/edu.rpi.tw.escience%24semanteco-annotator-webapp/artifact/*zip*/archive.zip) expands to:
 
 ```
 semanteco-annotator-webapp/archive/edu.rpi.tw.escience/semanteco-annotator-webapp/4.2-SNAPSHOT/semanteco-annotator-webapp-4.2-SNAPSHOT.war
