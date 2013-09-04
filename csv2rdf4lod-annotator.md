@@ -18,4 +18,9 @@ semanteco-annotator-webapp/archive/edu.rpi.tw.escience/semanteco-annotator-webap
 
 Get it to `/var/lib/tomcat6/webapps/annotator.war` and it'll be available at http://hub.tw.rpi.edu:8080/annotator.
 
+This is implemented at:
+
+* [bin/install/prizms-dependency-repos.sh](https://github.com/timrdf/prizms/blob/master/bin/install/prizms-dependency-repos.sh#L43) to retrieve the zipped .war.
+* [bin/install.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L1967) to move the .war into webapps directory.
+
 ### What is next
