@@ -16,5 +16,6 @@ semanteco-annotator-webapp/archive/edu.rpi.tw.escience/semanteco-annotator-webap
 semanteco-annotator-webapp/archive/edu.rpi.tw.escience/semanteco-annotator-webapp/4.2-SNAPSHOT/semanteco-annotator-webapp-4.2-SNAPSHOT.pom
 ```
 
+Get it to `/var/lib/tomcat6/webapps/semanteco-annotator-webapp-4.2-SNAPSHOT.war` and it'll be available at http://hub.tw.rpi.edu:8080/semanteco-annotator-webapp-4.2-SNAPSHOT (rename the jar to get a better URL).
 
 ### What is next
