@@ -5,6 +5,7 @@
 
 ### What we will cover
 
+This page describes how Prizms incorporates the SemantEco's csv2rdf4lod annotator webapp UI.
 
 ### Let's get to it!
 
