@@ -1,4 +1,4 @@
-* http://wifo5-03.informatik.uni-mannheim.de/bizer/silk/
+* homepage: http://wifo5-03.informatik.uni-mannheim.de/bizer/silk/
 * Silk Language (XML): https://www.assembla.com/wiki/show/silk/Link_Specification_Language
 * Running on a single machine: https://www.assembla.com/wiki/show/silk/Silk_Single_Machine
 * Workbench UI: https://www.assembla.com/spaces/silk/wiki/Silk_Workbench
