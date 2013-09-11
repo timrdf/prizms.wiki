@@ -22,9 +22,11 @@ When `CSV2RDF4LOD_HOME` is `http://purl.org/twc/hub` and redirects to `http://hu
 <http://purl.org/twc/hub/id/sdService2c141caa-c010-49b6-98dc-48fe377482cd> 
   prov:wasAttributedTo <http://purl.org/twc> .
 
-<http://purl.org/twc/hub/source/hub/dataset/pr-neighborlod/version/2013-Sep-11> dcterms:references <http://hub.tw.rpi.edu/source/hub/file/cr-void/version/2013-Sep-04/conversion/hub-cr-void-2013-Sep-04.vo
+<http://purl.org/twc/hub/source/hub/dataset/pr-neighborlod/version/2013-Sep-11> 
+  dcterms:references <http://hub.tw.rpi.edu/source/hub/file/cr-void/version/2013-Sep-04/conversion/hub-cr-void-2013-Sep-04.vo
 id.ttl> .
-<http://hub.tw.rpi.edu/source/hub/file/cr-void/version/2013-Sep-04/conversion/hub-cr-void-2013-Sep-04.void.ttl> prov:wasAttributedTo <http://hub.tw.rpi.edu> .
+<http://hub.tw.rpi.edu/source/hub/file/cr-void/version/2013-Sep-04/conversion/hub-cr-void-2013-Sep-04.void.ttl> 
+  prov:wasAttributedTo <http://hub.tw.rpi.edu> .
 ```
 
 * Uses [vsr-follow.sh](https://github.com/timrdf/vsr/wiki/Content-augmentation) to walk the `dcterms:references` objects.
