@@ -5,3 +5,7 @@
 * Workbench UI: https://www.assembla.com/spaces/silk/wiki/Silk_Workbench
     * [Workspace](https://www.assembla.com/wiki/show/silk/Workspace)
     * [Linkage Rule Editor](https://www.assembla.com/wiki/show/silk/Linkage_Rule_Editor)
+
+## Related work
+
+* [Sarven](http://csarven.ca/linked-sdmx-data) uses [LIMES](http://aksw.org/Projects/limes) ([paper](http://www.dit.unitn.it/~p2p/OM-2011/om2011_Tpaper1.pdf))
