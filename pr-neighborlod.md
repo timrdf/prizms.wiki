@@ -11,7 +11,7 @@
 * Submits [unknown-domain.rq](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod/unknown-domain.rq) to the Prizms node's SPARQL endpoint to find URIs that have not yet been analyzed by `pr-neighborlod.sh`.
 * Considers a URI to be "internal" if it is within [CSV2RDF4LOD_HOME](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_HOME) or the namespace that [CSV2RDF4LOD_HOME](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_HOME) redirects to during an HTTP request.
 
-When `CSV2RDF4LOD_HOME` is `http://purl.org/twc/hub` and redirects to `http://hub.tw.rpi.edu`, internal.ttl looks like:
+When `CSV2RDF4LOD_HOME` is http://purl.org/twc/hub and redirects to http://hub.tw.rpi.edu, `automatic/internal.ttl` looks like:
 
 ```
 <http://purl.org/twc/hub/source/hub/dataset/pr-neighborlod/version/2013-Sep-11>
