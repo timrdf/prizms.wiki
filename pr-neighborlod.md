@@ -28,6 +28,20 @@ When `CSV2RDF4LOD_HOME` is http://purl.org/twc/hub and redirects to http://hub.t
   prov:wasAttributedTo <http://hub.tw.rpi.edu> .
 ```
 
+and `automatic/external.ttl` describes all URIs that are *not* in this Prizms node's namespace:
+
+```
+<http://purl.org/twc/hub/source/hub/dataset/pr-neighborlod/version/2013-Sep-11> 
+  dcterms:references <http://www.openlinksw.com/virtrdf-data-formats#default-iid> .
+<http://www.openlinksw.com/virtrdf-data-formats#default-iid> 
+  prov:wasAttributedTo <http://www.openlinksw.com> .
+
+<http://purl.org/twc/hub/source/hub/dataset/pr-neighborlod/version/2013-Sep-11> 
+  dcterms:references <http://www.openlinksw.com/virtrdf-data-formats#default-iid-nullable> .
+<http://www.openlinksw.com/virtrdf-data-formats#default-iid-nullable> 
+  prov:wasAttributedTo <http://www.openlinksw.com> .
+```
+
 * Uses [vsr-follow.sh](https://github.com/timrdf/vsr/wiki/Content-augmentation) to walk the `dcterms:references` objects.
 
 ### What is next
