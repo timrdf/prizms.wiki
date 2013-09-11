@@ -23,8 +23,7 @@ When `CSV2RDF4LOD_HOME` is `http://purl.org/twc/hub` and redirects to `http://hu
   prov:wasAttributedTo <http://purl.org/twc> .
 
 <http://purl.org/twc/hub/source/hub/dataset/pr-neighborlod/version/2013-Sep-11> 
-  dcterms:references <http://hub.tw.rpi.edu/source/hub/file/cr-void/version/2013-Sep-04/conversion/hub-cr-void-2013-Sep-04.vo
-id.ttl> .
+  dcterms:references <http://hub.tw.rpi.edu/source/hub/file/cr-void/version/2013-Sep-04/conversion/hub-cr-void-2013-Sep-04.void.ttl> .
 <http://hub.tw.rpi.edu/source/hub/file/cr-void/version/2013-Sep-04/conversion/hub-cr-void-2013-Sep-04.void.ttl> 
   prov:wasAttributedTo <http://hub.tw.rpi.edu> .
 ```
