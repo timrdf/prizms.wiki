@@ -2,6 +2,8 @@ Prizms nodes provide a wealth of metadata at `/void`
 
 e.g.: http://hub.tw.rpi.edu/void
 
+#### Prizms node's void:Linksets to other LOD bubbles
+
 #### Prizms node dataset as a doap:Project
 
 ```
