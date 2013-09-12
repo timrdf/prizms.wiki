@@ -1,4 +1,4 @@
-Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://purl.org/twc/hub/void (see [[Prizms Nodes]] for more). Prizms nodes use their own metadata at `/void` to populate their datahub.io lodcloud entry (e.g. http://datahub.io/dataset/twc-hub). So, they only way for the information to enter datahub.io is if *anybody* could have accessed the same information and submitted it themselves.
+Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://purl.org/twc/hub/void (see [[Prizms Nodes]] for more). Prizms nodes use their own metadata at `/void` to populate their datahub.io lodcloud entry (e.g. http://datahub.io/dataset/twc-hub). So, the only way for the information to enter datahub.io is if *anybody* could have accessed the same information and submitted it themselves. This is an example of the design objective that a Prizms node is its *own third party*.
 
 #### Prizms node's void:Linksets to other LOD bubbles
 
