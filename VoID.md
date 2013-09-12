@@ -6,6 +6,8 @@ This page outlines the kinds of metadata available in a Prizms node's `/void` me
 
 #### Fulfilling lodcloud's datahub.io metadata requirements
 
+http://validator.lod-cloud.net/validate.php
+
 #### Prizms node's void:Linksets to other LOD bubbles
 
 #### Prizms node dataset as a doap:Project
