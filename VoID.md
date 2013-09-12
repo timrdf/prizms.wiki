@@ -1,6 +1,4 @@
-Prizms nodes provide a wealth of metadata at `/void`
-
-e.g.: http://hub.tw.rpi.edu/void
+Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://hub.tw.rpi.edu/void (see [[Prizms Nodes]] for more)
 
 #### Prizms node's void:Linksets to other LOD bubbles
 
