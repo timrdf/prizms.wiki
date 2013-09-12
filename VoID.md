@@ -2,9 +2,11 @@ Prizms nodes provide a wealth of metadata at `/void`
 
 e.g.: http://hub.tw.rpi.edu/void
 
+#### Prizms node dataset as a doap:Project
+
 ```
 <http://hub.tw.rpi.edu/void>
-    a doap:Project
+    a doap:Project;
     doap:repository :github_https,
                     :github_git;
 .
