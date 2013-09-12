@@ -27,12 +27,12 @@ Prizms strives for universal replicability (by oneself) and reproducibility (by 
 <http://purl.org/twc/hub/void/repo/git/https>
    a doap:GitRepository, doap:Repository;
    doap:location <https://github.com/tetherless-world/hub.git>;
-   prov:alternateOf :github_git;
+   prov:alternateOf <http://purl.org/twc/hub/void/repo/git>;
 .
 
 <http://purl.org/twc/hub/void/repo/git>
    a doap:GitRepository, doap:Repository;
-   prov:alternateOf :github_https;
+   prov:alternateOf <http://purl.org/twc/hub/void/repo/git/https>;
    doap:location <git@github.com:tetherless-world/hub.git>;
 .
 ````
