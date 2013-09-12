@@ -12,7 +12,7 @@ http://validator.lod-cloud.net/validate.php
 
 #### Prizms node dataset as a doap:Project
 
-Prizms strives for universal replicability (by oneself) and reproducibility (by others). To facilitate others' reproducibility of a given Prizms node, Prizms provides a pointer to the Git repository used to maintain all of the metadata and [triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) it uses to retrieve, prepare, convert, and publish the data it provides. Below is a sketch of the a [DOAP](https://github.com/edumbill/doap/wiki) description of the Prizms node's Git repository.
+Prizms strives for universal replicability (by oneself) and reproducibility (by others). To facilitate others' reproducibility of a given Prizms node, Prizms provides a pointer to the Git repository used to maintain all of the metadata and [triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) it uses to retrieve, prepare, convert, and publish the data it provides. Below is a sketch of the [DOAP](https://github.com/edumbill/doap/wiki) description that a Prizms node provides about its Git repository.
 
 ```
 @prefix doap: <http://usefulinc.com/ns/doap#>.
