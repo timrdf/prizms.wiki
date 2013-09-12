@@ -4,6 +4,8 @@ Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://hub.tw.rpi.ed
 
 #### Prizms node dataset as a doap:Project
 
+Prizms strives for universal reliability (by oneself) and reproducibility (by others). To facilitate others' reproducibility of a given Prizms node, Prizms provides a pointer to the Git repository used to maintain all of the metadata and [triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) it uses to retrieve, prepare, convert, and publish the data it provides.
+
 ```
 <http://hub.tw.rpi.edu/void>
     a doap:Project;
