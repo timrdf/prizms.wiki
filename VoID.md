@@ -4,6 +4,8 @@ Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://purl.org/twc/
 
 This page outlines the kinds of metadata available in a Prizms node's `/void` metadata.
 
+#### Fulfilling lodcloud's datahub.io metadata requirements
+
 #### Prizms node's void:Linksets to other LOD bubbles
 
 #### Prizms node dataset as a doap:Project
