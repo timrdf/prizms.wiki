@@ -1,4 +1,4 @@
-Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://hub.tw.rpi.edu/void (see [[Prizms Nodes]] for more)
+Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://hub.tw.rpi.edu/void (see [[Prizms Nodes]] for more). Prizms nodes use the metadata available at `/void` to populate their own datahub.io lodcloud entry (e.g. http://datahub.io/dataset/twc-hub).
 
 #### Prizms node's void:Linksets to other LOD bubbles
 
