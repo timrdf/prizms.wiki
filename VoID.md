@@ -1,4 +1,4 @@
-Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://hub.tw.rpi.edu/void (see [[Prizms Nodes]] for more). Prizms nodes use their own metadata at `/void` to populate their datahub.io lodcloud entry (e.g. http://datahub.io/dataset/twc-hub). So, they only way for the information to enter datahub.io is if *anybody* could have accessed the same information and submitted it themselves.
+Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://purl.org/twc/hub/void (see [[Prizms Nodes]] for more). Prizms nodes use their own metadata at `/void` to populate their datahub.io lodcloud entry (e.g. http://datahub.io/dataset/twc-hub). So, they only way for the information to enter datahub.io is if *anybody* could have accessed the same information and submitted it themselves.
 
 #### Prizms node's void:Linksets to other LOD bubbles
 
@@ -7,7 +7,7 @@ Prizms nodes provide a wealth of metadata at `/void`, e.g.: http://hub.tw.rpi.ed
 Prizms strives for universal reliability (by oneself) and reproducibility (by others). To facilitate others' reproducibility of a given Prizms node, Prizms provides a pointer to the Git repository used to maintain all of the metadata and [triggers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers) it uses to retrieve, prepare, convert, and publish the data it provides.
 
 ```
-<http://hub.tw.rpi.edu/void>
+<http://purl.org/twc/hub/void>
     a doap:Project;
     doap:repository :github_https,
                     :github_git;
