@@ -4,3 +4,4 @@
 * http://dataincubator.org/
 * http://data.linkededucation.org/linkedup/devtalk/?p=104
 * http://datagraph.org/
+* http://thomaslevine.com/!/open-data-licensing/
