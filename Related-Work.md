@@ -5,3 +5,4 @@
 * http://data.linkededucation.org/linkedup/devtalk/?p=104
 * http://datagraph.org/
 * http://thomaslevine.com/!/open-data-licensing/
+* Carol's reproducibility [keynote at iswc 2013](http://www.slideshare.net/carolegoble/ismb2013-keynotecleangoble)
