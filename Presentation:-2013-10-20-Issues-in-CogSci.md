@@ -2,4 +2,4 @@
 
 ## Abstract
 
-Visual analytics is the science of analytical reasoning facilitated by visual interactive interfaces. The discipline advances science and technology in analytical reasoning, interaction, data transformations and representations for computation and visualization, analytic reporting, and technology transition.
+Visual analytics is the science of analytical reasoning facilitated by visual interactive interfaces. As a discipline, it has advanced science and technology in analytical reasoning, interaction, data transformations and representations for computation and visualization, analytic reporting, and technology transition. Despite it's successes, many practical challenges are still being reported by corporate data analysts.
