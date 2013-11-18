@@ -1,0 +1,1 @@
+[last year's talk](frbr:issues2012)
