@@ -1,4 +1,5 @@
 * Title: Content-Preserving Graphics
+* Author: [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)
 * Date: 20 November 2013
 * My annual talk at [Issues in Cognitive Sciene](http://www.cogsci.rpi.edu/pl/issues-cognitive-science)
 * [Slides](ieeevis.tw.rpi.edu/2013.11.20_lebo_content-preserving_issues) (16 MB, PDF)
