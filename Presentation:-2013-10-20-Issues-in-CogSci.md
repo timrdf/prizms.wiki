@@ -13,11 +13,11 @@ Visual analytics is the science of analytical reasoning facilitated by visual in
 
 ## Questions of Talk
 
-* "I visited http://purl.org/twc/content-preserved, but nothing's there!"
+* *I visited http://purl.org/twc/content-preserved, but nothing's there!*
     * "We're working on it :-)"
-* "What's the difference between content and context?"
-* "How do you tackle relevance?"
-* "Couldn't this be used maliciously?"
+* *What's the difference between content and context?*
+* *How do you tackle relevance?*
+* *Couldn't this be used maliciously?*
 
 ## Our previous work
 
