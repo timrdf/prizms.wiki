@@ -1,2 +1,1 @@
-
-http://adn.agi.com/SatelliteDatabase/KmlNetworkLink.aspx
+http://adn.agi.com/SatelliteDatabase/KmlNetworkLink.aspx shows more than 14,000 satellites in orbit.
