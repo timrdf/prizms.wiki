@@ -2,7 +2,7 @@
 * Author: [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)
 * Date: 20 November 2013
 * My annual talk at [Issues in Cognitive Sciene](http://www.cogsci.rpi.edu/pl/issues-cognitive-science) ([Department talk homepage](http://www.cogsci.rpi.edu/pl/issues-cognitive-science/issues-cognitive-science-lecture-series-100003573))
-* [Slides](ieeevis.tw.rpi.edu/2013.11.20_lebo_content-preserving_issues) (16 MB, PDF)
+* [Slides](http://ieeevis.tw.rpi.edu/2013.11.20_lebo_content-preserving_issues) (16 MB, PDF)
 * Previous issues talks: [Fall 2012](frbr:issues2012), [Spring 2012](https://github.com/timrdf/DataFAQs/wiki/frbr:lebo2012issues), [Spring 2011](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:-Issues-in-Cognitive-Science-talk-2011), [Spring 2010 (second talk at @36 minutes)](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-video-archive?vid=118&egid=&pageid=509&siteid=26)
 
 ## Abstract
