@@ -32,3 +32,9 @@ testing WAVE...ok
 testing ODT Document...ok
 testing Zip File...ok
 ```
+
+
+## What is next?
+
+* [[PRONOM]]
+* [[Apache Tika]]
