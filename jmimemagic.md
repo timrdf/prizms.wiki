@@ -1,4 +1,4 @@
-* http://digital-preservation.github.io/droid/
+* https://github.com/arimus/jmimemagic
 * http://sourceforge.net/projects/jmimemagic/
 
 ```
