@@ -272,3 +272,8 @@ implicit_has-attribute:format_62
 * [GDFR](http://www.gdfr.info/) (Global Digital Format Registry) and PREMIS joined forces to create [UDFR](http://www.udfr.org/) (Unified Digital Format Registry).
 * Chris Prom's [blog feed](http://e-records.chrisprom.com/tag/pronom/) about pronom.
 * Stian's [example for using dcterms:format](https://gist.github.com/stain/4635250#file-mediatypes-ttl).
+
+## What's next?
+
+* [[jmimemagic]]
+* [[Apache Tika]]
