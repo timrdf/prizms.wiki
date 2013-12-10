@@ -1,5 +1,6 @@
 * https://github.com/arimus/jmimemagic
-* http://sourceforge.net/projects/jmimemagic/
+    * [magic.xml](https://github.com/arimus/jmimemagic/blob/master/src/main/resources/magic.xml)
+* older site: http://sourceforge.net/projects/jmimemagic/
 
 ```
 -------------------------------------------------------
