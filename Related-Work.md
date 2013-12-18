@@ -6,3 +6,4 @@
 * http://datagraph.org/
 * http://thomaslevine.com/!/open-data-licensing/
 * Carol's reproducibility [keynote at iswc 2013](http://www.slideshare.net/carolegoble/ismb2013-keynotecleangoble)
+* http://ckan.org/2013/12/18/ckan-meets-the-datatank/
