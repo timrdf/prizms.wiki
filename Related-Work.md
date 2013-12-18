@@ -7,3 +7,4 @@
 * http://thomaslevine.com/!/open-data-licensing/
 * Carol's reproducibility [keynote at iswc 2013](http://www.slideshare.net/carolegoble/ismb2013-keynotecleangoble)
 * http://ckan.org/2013/12/18/ckan-meets-the-datatank/
+* http://linkedup-project.eu/2013/11/05/launching-the-vidi-competition/
