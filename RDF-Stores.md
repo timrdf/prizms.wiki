@@ -1,0 +1,1 @@
+* [Bigdata Release 1.3.0 (High Availability)](http://www.bigdata.com/blog/?p=568)
