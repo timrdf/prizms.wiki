@@ -1,1 +1,3 @@
-http://lov.okfn.org/dataset/lov/Recommendations_Vocabulary_Design.pdf
+Linking Open Vocabularies is **amazing**. Just visit http://lov.okfn.org/dataset/lov/ and search for classes and properties that you can reuse for your next Linked Data modeling project. For example, [search "Blog"](http://lov.okfn.org/dataset/lov/search/#s=Blog).
+
+LOV expects [some conventions](http://lov.okfn.org/dataset/lov/Recommendations_Vocabulary_Design.pdf) for the vocabularies that they catalog. Believe me, Bernard has bugged me more than once for the vocabularies that I've produced.
