@@ -29,7 +29,7 @@ The http://www.alchemyapi.com/api/text-categorization/ service can categorize th
 The modeling above is straight forward, but could be improved with:
 
 * The URIs under `http://rdf.alchemyapi.com/rdf/v1/r/response.rdf#` do not resolve. They should be placed into our own namespace with [owl:sameAs](http://www.w3.org/TR/owl-ref/#sameAs-def) theirs.
-* `aapi:DocCateg` should be [schema:category](http://schema.org/category] with a a Resource value.
+* `aapi:DocCateg` should be [schema:category](http://schema.org/category) with a a Resource value.
 * `aapi:DocCategScore` should be lowercase, its value should be typed to [xsd:decimal](http://www.w3.org/TR/xmlschema-2/#decimal), and how about a readable local name that aligns with the category property?
 * `aapi:Language` should be [dcterms:language](http://dublincore.org/documents/dcmi-terms/#terms-language) with a Resource value of type [dcterms:LinguisticSystem](http://dublincore.org/documents/dcmi-terms/#terms-LinguisticSystem)
 * `aapi:URL` should be a Resource value, not Literal. They're talking about the document at the time they analyzed it, so it should be [prov:specializationOf](http://www.w3.org/TR/prov-o/#specializationOf). Its temporal context should also be described with [dcterms:date](http://dublincore.org/documents/dcmi-terms/#terms-date). Further, `aapi:DocInfo` can really just be the document itself. How about foaf:Document?
