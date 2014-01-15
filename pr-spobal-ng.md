@@ -64,6 +64,7 @@ VSR's [vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo
 #### Limitations
 
 * High memory usage to do summary.
+* LIMIT 10,000 issue when asking the SPARQL endpoint.
 * Summaries are larger than what they're summarizing.
 * Summarizes are highly connected to what they are summarizing, and thus could skew other "interconnectedness" algorithms. Would want to ignore summaries in those analyses.
 
