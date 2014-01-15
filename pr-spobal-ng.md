@@ -59,6 +59,13 @@ Dataset is maintained at `data/source/`[$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](http
 
 `pr-spobal-ng.sh --enable` (or, equivalently, `pr-enable-dataset.sh pr-spobal-ng`) soft links `data/source/`[$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables)`/pr-spobal-ng/retrieve.sh` to within the local Prizms clone `~/opt/prizms/bin/`
 
+VSR's [vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo-balance.sh) is used to calculate the summary, with [arguments](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh#L141) `vsr-spo-balance.sh -s "$endpoint" . "$sd_name"`.
+
+#### Limitations
+
+* High memory usage to do summary.
+* Summaries are larger than what they're summarizing.
+
 ### What is next
 
 * [[pr-spobal-full-dump]] does the same thing as `pr-spobal-ng`, but for the full Prizms node data dump instead of for each named graph.
