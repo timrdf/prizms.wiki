@@ -59,7 +59,7 @@ Dataset is maintained at `data/source/`[$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](http
 
 `pr-spobal-ng.sh --enable` (or, equivalently, `pr-enable-dataset.sh pr-spobal-ng`) soft links `data/source/`[$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables)`/pr-spobal-ng/retrieve.sh` to within the local Prizms clone `~/opt/prizms/bin/`
 
-VSR's [vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo-balance.sh) is used to calculate the summary, with [arguments](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh#L141) `vsr-spo-balance.sh -s "$endpoint" . "$sd_name"`.
+VSR's [vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo-balance.sh) is used to calculate the summary, with [arguments](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh#L141) `vsr-spo-balance.sh -s "$endpoint" . "$sd_name"`. Some of the java implementation is [here[(https://github.com/timrdf/vsr/tree/master/src/java/edu/rpi/tw/data/rdf/sesame/querylets/summary/spobalance) -- we need to make sure all of it is committed to GitHub.
 
 #### Limitations
 
