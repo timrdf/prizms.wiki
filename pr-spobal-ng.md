@@ -67,7 +67,7 @@ VSR's [vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo
 * LIMIT 10,000 issue when asking the SPARQL endpoint.
 * Summaries are larger than what they're summarizing.
 * Summarizes are highly connected to what they are summarizing, and thus could skew other "interconnectedness" algorithms. Would want to ignore summaries in those analyses.
-* The pvload provenance is added to every named graph that's loaded. This skews the distinctions among each RDF graph. pvload should switch to making a second named graph about the loads of another.
+* The [pvload](https://github.com/timrdf/csv2rdf4lod-automation/wiki/vload) provenance is added to every named graph that's loaded. This skews the distinctions among each RDF graph. pvload should switch to making a second named graph about the loads of another.
 
 ### What is next
 
