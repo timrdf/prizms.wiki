@@ -65,6 +65,7 @@ VSR's [vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo
 
 * High memory usage to do summary.
 * Summaries are larger than what they're summarizing.
+* Summarizes are highly connected to what they are summarizing, and thus could skew other "interconnectedness" algorithms. Would want to ignore summaries in those analyses.
 
 ### What is next
 
