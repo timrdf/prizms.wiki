@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This page describes how [Prizms](https://github.com/timrdf/prizms/wiki) implements the W3C PROV-AQ [pingback feature](http://www.w3.org/TR/prov-aq/#provenance-pingback).
+This page describes how [Prizms](https://github.com/timrdf/prizms/wiki) implements the W3C PROV Provenance Access and Query [pingback feature](http://www.w3.org/TR/prov-aq/#provenance-pingback).
 
 #### Implementation
 
