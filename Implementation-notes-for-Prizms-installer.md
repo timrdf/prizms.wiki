@@ -1,7 +1,7 @@
 This page contains notes for implementing [bin/install.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh); see [[Installing Prizms]] for how to use it.
 
 ```
-if bootstrapping
+[if bootstrapping](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L8)
    install git
    git clone
 else
