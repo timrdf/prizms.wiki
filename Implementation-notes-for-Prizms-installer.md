@@ -18,9 +18,8 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
    function restart_apache
 ```
 * [function restart_tomcat](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L479)
+* [interview parameters](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L501) (project-user, repo, upstream, person-uri, source-id, base-uri, datahub-id)
 ```
-
-   interview parameters (project-user, repo, upstream, person-uri, source-id, base-uri, datahub-id)
    recap parameters
 
    if not exists user
