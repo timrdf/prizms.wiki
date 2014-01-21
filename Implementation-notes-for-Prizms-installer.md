@@ -48,8 +48,10 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
                ~/.bashrc
 
 ^              localhost hack
-               install-csv2rdf4lod-dependencies.sh
-               install-datafaqs-dependencies.sh
+```
+* [install-csv2rdf4lod-dependencies.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L1576)
+* [install-datafaqs-dependencies.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L1582)
+```
                if virtuoso installed
 ^                 /var/lib/virtuoso/db/virtuoso.ini
 ^                 /etc/prizms/$project_user_name/triple-store/virtuoso/csv2rdf4lod-source-me-for-virtuoso-credentials.sh
