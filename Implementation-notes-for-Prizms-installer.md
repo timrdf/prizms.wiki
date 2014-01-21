@@ -16,6 +16,9 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
    function enable_apache_module
    function enable_htaccess 
    function restart_apache
+```
+* [function restart_tomcat](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L479)
+```
 
    interview parameters (project-user, repo, upstream, person-uri, source-id, base-uri, datahub-id)
    recap parameters
