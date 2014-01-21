@@ -6,8 +6,8 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
    git clone
 ```
 
+[else](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L46)
 ```
-else
    usage
    parameters
 
