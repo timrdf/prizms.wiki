@@ -15,6 +15,8 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
    function offer_install_aptget 
    function enable_apache_module
    function enable_htaccess 
+   function add_proxy_pass
+   function rewritebase
    function restart_apache
 ```
 * [function restart_tomcat](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L479)
