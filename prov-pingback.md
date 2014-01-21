@@ -10,7 +10,7 @@ This page describes how [Prizms](https://github.com/timrdf/prizms/wiki) implemen
 #### Implementation
 
 Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py), using [Flask](http://flask.pocoo.org/).
-* `app.run(port=port)` [changes the Flask port](http://stackoverflow.com/questions/5085656/how-to-get-the-current-port-number-in-flask).
+* `app.run(port=1234)` [changes the Flask port](http://stackoverflow.com/questions/5085656/how-to-get-the-current-port-number-in-flask).
 
 ### What is next
 
