@@ -13,3 +13,5 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
 * [Changing port in Flask](http://stackoverflow.com/questions/5085656/how-to-get-the-current-port-number-in-flask)
 
 ### What is next
+
+* See how Prizms prov-pingback is used to [add provenance to OPeNDAP requests](https://github.com/tetherless-world/opendap/wiki/PROV-Access-and-Query).
