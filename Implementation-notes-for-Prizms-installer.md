@@ -74,8 +74,9 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
 ^              data/source/csv2rdf4lod-source-me-credentials.sh
 
                $www/source ownership
-
-_              $PROJECT_PRIZMS_HOME/repos/DataFAQs/services/.htaccess
+```
+    * `_` [$PROJECT_PRIZMS_HOME/repos/DataFAQs/services/.htaccess](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2305)
+```
 
                /etc/apache2/envvars
 
