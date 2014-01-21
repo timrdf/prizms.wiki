@@ -1,6 +1,7 @@
 ### What is first
 
-* Example implementation is running at http://opendap.tw.rpi.edu/prov-pingback
+* The design of Prizms' prov-pingback service follows Prizms' [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization).
+* Example implementation is running at http://opendap.tw.rpi.edu/prov-pingback.
 
 ### What we will cover
 
