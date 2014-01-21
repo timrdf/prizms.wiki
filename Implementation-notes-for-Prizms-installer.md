@@ -25,8 +25,10 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
    if not exists user
 ^     create user
 
-   git clone csv2rdf4lod, datafaqs, vsr, etc.
+```
+* [git clone csv2rdf4lod, datafaqs, vsr, etc.](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L785)
 
+```
    pushd; cd
       pushd prizms
          if not exists repo-dir
