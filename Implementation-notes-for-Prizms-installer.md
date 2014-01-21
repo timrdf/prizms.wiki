@@ -30,8 +30,7 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
 ```
 * [git clone csv2rdf4lod, datafaqs, vsr, etc.](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L785)
 ```
-   pushd; cd
-      pushd prizms
+   pushd $user_home/prizms
          if not exists repo-dir
 ^           if not: git config global email
 ^           if not: ssh key
