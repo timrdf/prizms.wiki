@@ -81,3 +81,8 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
                /etc/apache2/envvars
 ```
 * [LODSPeaKr + config + upstream LODSPeaKr instances](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2365)
+* [robots.txt](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2784)
+* [DCAT from upstream CKAN](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2831)
+* [Secondary Derived Datasets](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2868)
+* [cr-cron.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2932)
+* [Clean up and commit/push to Prizms repo](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L3027)
