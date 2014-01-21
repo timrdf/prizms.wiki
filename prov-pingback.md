@@ -7,6 +7,8 @@
 This page describes how Prizms implements the W3C PROV-AQ [pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback).
 
 #### Implementation
-Using Flask. [change port](http://stackoverflow.com/questions/5085656/how-to-get-the-current-port-number-in-flask)
+
+Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py) using [Flask](http://flask.pocoo.org/).
+* [Changing port in Flask](http://stackoverflow.com/questions/5085656/how-to-get-the-current-port-number-in-flask)
 
 ### What is next
