@@ -80,4 +80,4 @@ This page contains notes for implementing [bin/install.sh](https://github.com/ti
 
                /etc/apache2/envvars
 ```
-* [LODSPeaKr + config](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2365)
+* [LODSPeaKr + config + upstream LODSPeaKr instances](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L2365)
