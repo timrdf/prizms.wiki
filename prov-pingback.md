@@ -16,6 +16,7 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
 
 * The number of versions does not scale beyond the [filesystem's limit for number of directories permitted in a single directory](http://stackoverflow.com/questions/494730/how-many-sub-directories-should-be-put-into-a-directory).
 * Potential for spam. One could query within opendap-prov to determine the URIs that would be acceptable to http://opendap.tw.rpi.edu/prov-pingback. To avoid this, we need to return an additional token that is ONLY given at request time in the HTTP Link: header. For example, http://opendap.tw.rpi.edu/prov-pingback/REQUEST-ID/REQUESTER-ID. The pairing would then need to be maintained server side and verified.
+    * One possible solution is to use a [response-specific key](https://github.com/tetherless-world/opendap/issues/24).
 
 ### What is next
 
