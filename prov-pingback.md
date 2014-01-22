@@ -12,7 +12,7 @@ This page describes how [Prizms](https://github.com/timrdf/prizms/wiki) implemen
 Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py), using [Flask](http://flask.pocoo.org/).
 * `app.run(port=1234)` [changes the Flask port](http://stackoverflow.com/questions/5085656/how-to-get-the-current-port-number-in-flask).
 
-#### Shortcomings
+#### Limitations
 
 * The number of versions does not scale beyond the filesystem's limit for number of directories permitted in a single directory.
 
