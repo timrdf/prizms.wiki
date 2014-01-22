@@ -12,6 +12,12 @@ This page describes how [Prizms](https://github.com/timrdf/prizms/wiki) implemen
 Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py), using [Flask](http://flask.pocoo.org/).
 * `app.run(port=1234)` [changes the Flask port](http://stackoverflow.com/questions/5085656/how-to-get-the-current-port-number-in-flask).
 
+```
+<my_figure>
+  prov:wasDerivedFrom
+   <http://opendap.tw.rpi.edu/source/us/dataset/opendap-prov/version/20140121-1390404237-df2b/response>
+```
+
 #### Limitations
 
 * The number of versions does not scale beyond the [filesystem's limit for number of directories permitted in a single directory](http://stackoverflow.com/questions/494730/how-many-sub-directories-should-be-put-into-a-directory).
