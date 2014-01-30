@@ -10,3 +10,4 @@
 * http://linkedup-project.eu/2013/11/05/launching-the-vidi-competition/
 * [Intella](https://www.vound-software.com/home) is a commercialization of Aduna's clustermap.
 * http://search.crossref.org/fundref
+* Via http://ideacite.org/ : http://figshare.com/articles/_/912571
