@@ -26,7 +26,7 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
 
 ### Other materials
 
-* Patrick West presents a design using pingback when [adding provenance to OPeNDAP](http://tw.rpi.edu/media/2013/12/09/dc5e/AGU2013-IN53C-1575.pptx) Dec 2013.
+* Patrick West presents a design using pingback to [add provenance to OPeNDAP](http://tw.rpi.edu/media/2013/12/09/dc5e/AGU2013-IN53C-1575.pptx) Dec 2013.
 * Olaf Hartig presents a [PROV-AQ overview](https://cs.uwaterloo.ca/~ohartig/files/Slides-PROV-AQ.pdf), 27 May 2013.
 
 ### What is next
