@@ -26,7 +26,7 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
 
 ### Other materials
 
-* Olaf Hartig presents a [PROV-AQ overview](https://cs.uwaterloo.ca/~ohartig/files/Slides-PROV-AQ.pdf), 27 May 2013
+* Olaf Hartig presents a [PROV-AQ overview](https://cs.uwaterloo.ca/~ohartig/files/Slides-PROV-AQ.pdf), 27 May 2013.
 
 ### What is next
 
