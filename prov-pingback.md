@@ -28,7 +28,7 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
 
 * Patrick West presents a design using pingback to [add provenance to OPeNDAP](http://tw.rpi.edu/media/2013/12/09/dc5e/AGU2013-IN53C-1575.pptx) Dec 2013.
 * Olaf Hartig presents a [PROV-AQ overview](https://cs.uwaterloo.ca/~ohartig/files/Slides-PROV-AQ.pdf), 27 May 2013.
-* The PROV-WG discussed prov-pingback with 48 emails between 13 Nov 2012 and 20 March 2013 (according to Tim Lebo's Mail.app search "pingback" within folder "prov-wg" on 30 Jan 2014).
+* The [PROV-WG](http://www.w3.org/2011/prov/wiki) discussed prov-pingback with 48 emails between 13 Nov 2012 and 20 March 2013 (according to Tim Lebo's Mail.app search "pingback" within folder "prov-wg" on 30 Jan 2014).
     * 13 in [Apr 2013](http://lists.w3.org/Archives/Public/public-prov-wg/2013Apr/)
     * 18 in [Mar 2013](http://lists.w3.org/Archives/Public/public-prov-wg/2013Mar/)
     * 13 in [Feb 2013](http://lists.w3.org/Archives/Public/public-prov-wg/2013Feb/)
