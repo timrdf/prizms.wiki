@@ -29,6 +29,23 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
 * Patrick West presents a design using pingback to [add provenance to OPeNDAP](http://tw.rpi.edu/media/2013/12/09/dc5e/AGU2013-IN53C-1575.pptx) Dec 2013.
 * Olaf Hartig presents a [PROV-AQ overview](https://cs.uwaterloo.ca/~ohartig/files/Slides-PROV-AQ.pdf), 27 May 2013.
 
+### Related work
+
+During the PROV-WG, Luc pointed to Paul Groth's thesis as an alternative to prov-pingback in [this March 2013 email](http://lists.w3.org/Archives/Public/public-prov-wg/2013Mar/0106.html).
+
+```
+4.  There is actually  some precedent here.  Someone, called Paul Groth, discussed how a client and a service
+    can share the locations of the stores in which they respectively record provenance.
+    See section 4.3.3 http://users.ecs.soton.ac.uk/pg03r/Thesis.pdf
+
+    In short, transposed to the PAQ, a get request could contain a provenance-uri/provenance-service-uri indicating where provenance
+     related to the current request can be found ...  linked to it, we will find the response, and any statement made by the client about
+     the retrieved resource.
+
+     No more ping back, no more posting of provenance-uris to pingback uri, just make sure you exchange
+     provenance-uri/provenance-service-uri in both request and response.
+```
+
 ### What is next
 
 * See how Prizms prov-pingback is used to [add provenance to OPeNDAP requests](https://github.com/tetherless-world/opendap/wiki/PROV-Access-and-Query).
