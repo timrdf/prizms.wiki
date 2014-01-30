@@ -34,7 +34,9 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
     * 13 in [Feb 2013](http://lists.w3.org/Archives/Public/public-prov-wg/2013Feb/)
     * 1 in [Dec 2012](http://lists.w3.org/Archives/Public/public-prov-wg/2012Dec/)
     * 6 in [Nov 2012](http://lists.w3.org/Archives/Public/public-prov-wg/2012Nov/)
-* "pingback" [first appears](http://www.w3.org/Search/Mail/Public/advanced_search?keywords=pingback&hdr-1-name=subject&hdr-1-query=&hdr-2-name=from&hdr-2-query=&hdr-3-name=message-id&hdr-3-query=&period_month=&period_year=&index-grp=Public__FULL&index-type=t&type-index=public-prov-wg&resultsperpage=100&sortby=date-asc) on the mailing list on 09 Jun 2012
+* The term "pingback" [first appears](http://www.w3.org/Search/Mail/Public/advanced_search?keywords=pingback&hdr-1-name=subject&hdr-1-query=&hdr-2-name=from&hdr-2-query=&hdr-3-name=message-id&hdr-3-query=&period_month=&period_year=&index-grp=Public__FULL&index-type=t&type-index=public-prov-wg&resultsperpage=100&sortby=date-asc) on the mailing list on 09 Jun 2012
+    * "Tim and [Graham] intend to continue talking about provenance pingback"
+    * Though, Paul Groth named it.
 
 ### Related work
 
