@@ -9,3 +9,4 @@
 * http://ckan.org/2013/12/18/ckan-meets-the-datatank/
 * http://linkedup-project.eu/2013/11/05/launching-the-vidi-competition/
 * [Intella](https://www.vound-software.com/home) is a commercialization of Aduna's clustermap.
+* http://search.crossref.org/fundref
