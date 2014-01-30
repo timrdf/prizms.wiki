@@ -31,7 +31,7 @@ Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master
 
 ### Related work
 
-During the PROV-WG, Luc pointed to Paul Groth's thesis as an alternative to prov-pingback in [this March 2013 email](http://lists.w3.org/Archives/Public/public-prov-wg/2013Mar/0106.html).
+During the PROV-WG, Luc pointed to [Paul Groth's thesis](http://users.ecs.soton.ac.uk/pg03r/Thesis.pdf) (section 4.3.3) as an alternative to prov-pingback in [this March 2013 email](http://lists.w3.org/Archives/Public/public-prov-wg/2013Mar/0106.html).
 
 ```
 4.  There is actually  some precedent here.  Someone, called Paul Groth, discussed how a client and a service
