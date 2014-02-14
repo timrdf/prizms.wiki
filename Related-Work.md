@@ -12,3 +12,4 @@
 * http://search.crossref.org/fundref
 * Via http://ideacite.org/ : http://figshare.com/articles/_/912571
 * http://challenges.2014.eswc-conferences.org/index.php/SemPub
+* http://dataprotocols.org/data-packages/
