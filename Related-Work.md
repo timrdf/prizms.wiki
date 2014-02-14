@@ -11,3 +11,4 @@
 * [Intella](https://www.vound-software.com/home) is a commercialization of Aduna's clustermap.
 * http://search.crossref.org/fundref
 * Via http://ideacite.org/ : http://figshare.com/articles/_/912571
+* http://www.trifacta.com/
