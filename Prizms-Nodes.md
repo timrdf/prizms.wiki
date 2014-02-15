@@ -16,7 +16,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Sept 2013 - Nov 2013) [tetherless-world/hub](https://github.com/tetherless-world/hub) at http://hub.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/hub/wiki/Using-Prizms))
 * (Dec 2013 - present) [tetherless-world/opendap](https://github.com/tetherless-world/opendap) at http://opendap.tw.rpi.edu ([Using Prizms notes](https://github.com/tetherless-world/opendap/wiki/Using-Prizms))
 * (Feb 2014 - present) [timrdf/locv](https://github.com/timrdf/locv) at http://locv.tw.rpi.edu ([Using Prizms notes](https://github.com/timrdf/locv/wiki/Using-Prizms))
-* (Feb 2014 - present) [tetherless-world/jefferson](https://github.com/tetherless-world/jefferson) at [forthcoming] ([Using Prizms notes](https://github.com/tetherless-world/jefferson/wiki/Using-Prizms)).
+* (Feb 2014 - present) [tetherless-world/jefferson](https://github.com/tetherless-world/jefferson) at [forthcoming]. ([Using Prizms notes](https://github.com/tetherless-world/jefferson/wiki/Using-Prizms)).
 
 The [prizms datahub group](http://datahub.io/group/prizms) also lists the deployed Prizms. Prizms nodes use this group to find other Prizms nodes to connect with.
 
