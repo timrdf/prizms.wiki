@@ -12,7 +12,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Apr 2013 - Jun 2013) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/lofd/wiki/Using-Prizms))
 * (Apr 2013 - **present**) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
 * (Mar 2013 - **present**) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/ieeevis/wiki/Using-Prizms))
-* (Feb 2013 - Mar 2013) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) at [forthcoming]
+* (Feb 2013 - Mar 2013) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) [retired]
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org ([Using Prizms notes](https://github.com/jimmccusker/melagrid/wiki/Installing-melagrid))
 * (Oct 2012 - **present**) [timrdf/provenanceweb](https://github.com/timrdf/provenanceweb) at http://provenanceweb.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/provenanceweb/wiki/Using-Prizms))
 * (Jun 2012 - Jan 2013) [jimmccusker/twc-healthdata](https://github.com/jimmccusker/twc-healthdata) at http://healthdata.tw.rpi.edu ([Pre-Prizms infrastructure notes](https://github.com/jimmccusker/twc-healthdata/wiki/VM-Installation-Notes))
