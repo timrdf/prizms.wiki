@@ -8,11 +8,11 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Jun 2013 - Oct 2013) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu. ([Using Prizms nodes](https://github.com/jluciano/ichoose/wiki/Using-Prizms))
 * (May 2013 - Sep 2013) [tetherless-world/iogds](https://github.com/tetherless-world/iogds) at http://iogds.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/iogds/wiki/Using-Prizms))
 * (May 2013 - Nov 2013) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [unknown]. ([Using Prizms notes](https://github.com/difrad/semantic-asthma-files/wiki/using-prizms))
-* (May 2013 - Nov 2013) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) at [retired]
+* (May 2013 - Nov 2013) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) *[retired]*
 * (Apr 2013 - Jun 2013) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/lofd/wiki/Using-Prizms))
 * (Apr 2013 - **present**) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
 * (Mar 2013 - **present**) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/ieeevis/wiki/Using-Prizms))
-* (Feb 2013 - Mar 2013) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) [retired]
+* (Feb 2013 - Mar 2013) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) *[retired]*
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org ([Using Prizms notes](https://github.com/jimmccusker/melagrid/wiki/Installing-melagrid))
 * (Oct 2012 - **present**) [timrdf/provenanceweb](https://github.com/timrdf/provenanceweb) at http://provenanceweb.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/provenanceweb/wiki/Using-Prizms))
 * (Jun 2012 - Jan 2013) [jimmccusker/twc-healthdata](https://github.com/jimmccusker/twc-healthdata) at http://healthdata.tw.rpi.edu ([Pre-Prizms infrastructure notes](https://github.com/jimmccusker/twc-healthdata/wiki/VM-Installation-Notes))
