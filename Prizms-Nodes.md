@@ -1,5 +1,5 @@
 The following version control repositories are used to deploy Prizms nodes:
-* (Feb 2014 - **present**) [tetherless-world/jefferson](https://github.com/tetherless-world/jefferson) at [forthcoming]. ([Using Prizms notes](https://github.com/tetherless-world/jefferson/wiki/Using-Prizms))
+* (Feb 2014 - **present**) [tetherless-world/jefferson](https://github.com/tetherless-world/jefferson) at [**forthcoming**]. ([Using Prizms notes](https://github.com/tetherless-world/jefferson/wiki/Using-Prizms))
 * (Feb 2014 - **present**) [timrdf/locv](https://github.com/timrdf/locv) at http://locv.tw.rpi.edu ([Using Prizms notes](https://github.com/timrdf/locv/wiki/Using-Prizms))
 * (Dec 2013 - **present**) [tetherless-world/opendap](https://github.com/tetherless-world/opendap) at http://opendap.tw.rpi.edu ([Using Prizms notes](https://github.com/tetherless-world/opendap/wiki/Using-Prizms))
 * (Sep 2013 - Sep 2013) [tetherless-world/hub](https://github.com/tetherless-world/hub) at http://hub.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/hub/wiki/Using-Prizms))
@@ -9,7 +9,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (May 2013 - Nov 2013) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [unknown]. ([Using Prizms notes](https://github.com/difrad/semantic-asthma-files/wiki/using-prizms))
 * (May 2013 - Jun 2013) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) *[retired]*
 * (Apr 2013 - May 2013) [timrdf/lofd](https://github.com/timrdf/lofd) at http://lofd.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/lofd/wiki/Using-Prizms))
-* (Apr 2013 - **present**) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
+* (Apr 2013 - **present**) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [**forthcoming**]
 * (Mar 2013 - **present**) [timrdf/ieeevis](https://github.com/timrdf/ieeevis) at http://ieeevis.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/ieeevis/wiki/Using-Prizms))
 * (Feb 2013 - Mar 2013) [ashbyb/semmdd](https://github.com/ashbyb/semmdd) *[retired]*
 * (Dec 2013 - Jan 2013) [jimmccusker/melagrid](https://github.com/jimmccusker/melagrid) at http://lod.melagrid.org ([Using Prizms notes](https://github.com/jimmccusker/melagrid/wiki/Installing-melagrid))
