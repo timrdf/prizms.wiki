@@ -5,7 +5,7 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Sep 2013 - Sep 2013) [tetherless-world/hub](https://github.com/tetherless-world/hub) at http://hub.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/hub/wiki/Using-Prizms))
 * (Jul 2013 - Sep 2013) [difrad/sociam-web-observatory](https://github.com/difrad/sociam-web-observatory) at [forthcoming]
 * (Jul 2013 - **present**) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at [forthcoming]
-* (Jun 2013 - Mar 2014) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu. ([Using Prizms nodes](https://github.com/jluciano/ichoose/wiki/Using-Prizms))
+* (Jun 2013 - Oct 2013) [jluciano/ichoose](https://github.com/jluciano/ichoose) at http://ichoose.tw.rpi.edu. ([Using Prizms nodes](https://github.com/jluciano/ichoose/wiki/Using-Prizms))
 * (May 2013 - Sep 2013) [tetherless-world/iogds](https://github.com/tetherless-world/iogds) at http://iogds.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/iogds/wiki/Using-Prizms))
 * (May 2013 - Nov 2013) [difrad/semantic-asthma-files](https://github.com/difrad/semantic-asthma-files) at [forthcoming]. ([Using Prizms notes](https://github.com/difrad/semantic-asthma-files/wiki/using-prizms))
 * (May 2013 - Nov 2013) [ashbyb/semantgeo](https://github.com/ashbyb/semantgeo) at [forthcoming]
