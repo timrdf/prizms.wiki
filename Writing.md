@@ -1,0 +1,1 @@
+* [How to Write a Great Research Paper](http://www.youtube.com/watch?v=g3dkRsTqdDA) talk by [Simon Peyton Jones](http://research.microsoft.com/en-us/people/simonpj/)
