@@ -21,4 +21,4 @@ The [prizms datahub group](http://datahub.io/group/prizms) also lists the deploy
 
 ### What is next
 
-* Join the crowd, [install Prizms](Installing Prizms)
+* Join the crowd, [install Prizms](Installing Prizms).
