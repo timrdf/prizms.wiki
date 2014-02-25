@@ -6,5 +6,7 @@ This page describes our attempts to use the [PROV-O-Viz](https://github.com/Data
 
 ### Let's get to it
 
+The home page: http://semweb.cs.vu.nl/provoviz
+
 
 ### What is next
