@@ -17,7 +17,10 @@ semanteco-annotator-webapp/archive/edu.rpi.tw.escience/semanteco-annotator-webap
 semanteco-annotator-webapp/archive/edu.rpi.tw.escience/semanteco-annotator-webapp/4.2-SNAPSHOT/semanteco-annotator-webapp-4.2-SNAPSHOT.pom
 ```
 
-Get it to `/var/lib/tomcat6/webapps/annotator.war` and it'll be available at e.g. http://jefferson.tw.rpi.edu/annotator.
+Get it to `/var/lib/tomcat6/webapps/annotator.war` and it'll be available at e.g. :
+* http://jefferson.tw.rpi.edu/annotator
+* http://semanteco.tw.rpi.edu/annotator
+* ...
 
 This is implemented at:
 
