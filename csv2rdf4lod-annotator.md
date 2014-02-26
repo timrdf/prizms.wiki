@@ -2,6 +2,7 @@
 
 * SemantEco has a webapp GUI for authoring [csv2rdf4lod enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-tweak-enhancement-parameters), source code [here](https://github.com/ewpatton/SemantEco/tree/develop/annotator-webapp). 
 * Our notes on SemantEco using Prizms are [here](https://github.com/ewpatton/SemantEco/wiki/Using-Prizms).
+* The annotator code is at https://github.com/ewpatton/semanteco-annotator (Feb 2014)
 
 ### What we will cover
 
