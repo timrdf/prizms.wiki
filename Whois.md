@@ -4,6 +4,8 @@
 
 ### What we will cover
 
+This page describes a [Secondary Derivative Datasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#wiki-implementing-a-derived-dataset) that collects the [whois](http://en.wikipedia.org/wiki/Whois) for every domain that appears in our own Prizms node. This was inspired by Hartig's 2009 LDOW [Provenance Information in the Web of Data
+](http://ceur-ws.org/Vol-538/ldow2009_paper18.pdf)
 
 ### Let's get to it
 
