@@ -9,6 +9,8 @@ This page describes a [Secondary Derivative Datasets](https://github.com/timrdf/
 
 ### Let's get to it
 
+Pseudo-code:
+
 * Grab the full dump
     * https://github.com/timrdf/csv2rdf4lod-automation/wiki/One-click-data-dump
     * [source/us/dataset/cr-full-dump/version/latest](http://opendap.tw.rpi.edu/source/us/dataset/cr-full-dump/version/latest)'s void:dataDump is 
