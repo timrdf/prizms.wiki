@@ -16,4 +16,41 @@
 * grep it for a quick triple into automatic/
 * aggregate it.
 
+Results in:
+
+```
+$ head manual/domains.csv 
+http://purl.org/twc/vocab/conversion/AggregateDataset
+http://alvaro.graves.cl
+http://data.lod2.eu/2011/tools/CSV2RDF4LOD
+http://datahub.io/dataset/dbpedia
+http://datahub.io/dataset/twc-opendap
+
+$ cat manual/domain-datahub.io
+datahub.io
+
+$ cat source/datahub.io.txt 
+Domain : datahub.io
+Status : Live
+Expiry : 2014-12-01
+
+NS 1   : ns10.dnsmadeeasy.com
+NS 2   : ns11.dnsmadeeasy.com
+NS 3   : ns12.dnsmadeeasy.com
+NS 4   : ns13.dnsmadeeasy.com
+NS 5   : ns14.dnsmadeeasy.com
+
+Owner  : Rufus Pollock
+Owner  : Open Knowledge Foundation
+Owner  : St John's Innovation Centre
+Owner  : Cambridge
+Owner  : .
+Owner  : GB
+```
+
+Issues:
+* Need to sleep between `whois` requests; they clam up quickly to avoid spamming.
+* Some issues on `.uk` domains. 
+* The responses are irregular and will be difficult to parse fully.
+
 ### What is next
