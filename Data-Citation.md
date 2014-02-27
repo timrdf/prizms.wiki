@@ -5,3 +5,4 @@
 * [Open Data](https://github.com/timrdf/lodcloud/wiki/Open-Data)
 * [Nanopublications](https://github.com/timrdf/DataFAQs/wiki/Nanopublications)
 * [Data quality](https://github.com/timrdf/DataFAQs/wiki/Data-Quality)
+* the PSO ontology, defined by David Shotton and Silvio Peroni http://purl.org/spar/pso
