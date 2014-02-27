@@ -52,9 +52,11 @@ Owner  : .
 Owner  : GB
 ```
 
-Issues:
+Punting, due to issues:
+
 * Need to sleep between `whois` requests; they clam up quickly to avoid spamming.
 * Some issues on `.uk` domains. 
 * The responses are irregular and will be difficult to parse fully.
+* Extensive usage restrictions
 
 ### What is next
