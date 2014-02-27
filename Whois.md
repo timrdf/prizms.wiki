@@ -9,7 +9,7 @@ This page describes a [Secondary Derivative Datasets](https://github.com/timrdf/
 
 ### Let's get to it
 
-Pseudo-code:
+Pseudo-code of [actual implementation](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-whois-domain.sh#L170):
 
 * Grab the full dump
     * https://github.com/timrdf/csv2rdf4lod-automation/wiki/One-click-data-dump
