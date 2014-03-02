@@ -19,4 +19,5 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
     * [Transformation parameters](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/version/opendap-components.csv.e1.params.ttl#L79) to convert the spreadsheet into RDF.
 * Dataset "**S3**"
     * In version control at [source/us/opendap-svn-file-hierarchy](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy)
+    * [[SPARQL query](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-svn-file-hierarchy/src/svn-files.rq) to find SVN file paths.
     * [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) was used to analyze the SVN file paths to create dataset **S3**.
