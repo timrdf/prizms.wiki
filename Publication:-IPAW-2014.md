@@ -7,4 +7,5 @@ The GitHub project for the work described in the paper is at: https://github.com
 * Dataset "**S2**"
     * In version control at [source/us/opendap-components](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components)
 * Dataset "**S3**"
+    * In version control at [source/us/opendap-svn-file-hierarchy](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy)
     * [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) was used to analyze the SVN file paths to create dataset **S3**.
