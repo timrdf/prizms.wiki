@@ -1,5 +1,5 @@
 This pages provides supplemental details of our [IPAW 2014](http://provenanceweek.dlr.de/ipaw/call-participation/) paper: *Walking into the Future with PROV Pingback: An Application to OPeNDAP using Prizms*. 
-* The GitHub project for the work described in the paper is at: https://github.com/tetherless-world/opendap. 
+* The GitHub project for the work described in the paper is at https://github.com/tetherless-world/opendap. 
 * Its [wiki](https://github.com/tetherless-world/opendap/wiki) contains a lot of details and working notes. 
 * The data site is hosted at http://opendap.tw.rpi.edu with SPARQL endpoint at http://opendap.tw.rpi.edu/sparql. 
 * The data site is listed [on datahub.io](http://datahub.io/dataset/twc-opendap).
