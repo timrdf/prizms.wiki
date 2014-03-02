@@ -2,7 +2,7 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 
 ### 3.2 A Concrete Basis: Modeling the Structure of the Host System
 
-[Walk through of details](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-analyzing-the-svn-repository) on the wiki.
+Details about this section can be found on the wiki [here](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-analyzing-the-svn-repository).
 
 * Dataset "**S1**"
     * In version control at [source/opendap-org/opendap/version/svn](https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/opendap/version/svn)
