@@ -4,7 +4,7 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 * The data site is hosted at http://opendap.tw.rpi.edu with SPARQL endpoint at http://opendap.tw.rpi.edu/sparql. 
 * The data site is listed [on datahub.io](http://datahub.io/dataset/twc-opendap).
     * The site doesn't show the [listing's history](http://datahub.io/dataset/history/twc-opendap), which shows the weekly updates that Prizms provides.
-    * e.g. two new vocabularies appear on [Feb 06, 2014](http://datahub.io/revision/fa889b86-f166-4393-aabd-a9006ba22618).
+    * e.g. two new vocabularies are reported on [Feb 06, 2014](http://datahub.io/revision/fa889b86-f166-4393-aabd-a9006ba22618).
 
 ### 3.2 A Concrete Basis: Modeling the Structure of the Host System
 
