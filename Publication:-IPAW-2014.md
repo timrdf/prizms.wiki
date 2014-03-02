@@ -15,7 +15,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
     * XSL to transform the SVN XML log: [source/opendap-org/opendap/src/grddl.xsl](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl)
 * Dataset "**S2**"
     * In version control at [source/us/opendap-components](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components)
-    * [Access metadata](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/access.ttl) to the Google Spreadsheet.
+    * [Access metadata](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/access.ttl#L20) to the Google Spreadsheet.
     * [Transformation parameters](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/version/opendap-components.csv.e1.params.ttl) to convert the spreadsheet into RDF.
 * Dataset "**S3**"
     * In version control at [source/us/opendap-svn-file-hierarchy](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy)
