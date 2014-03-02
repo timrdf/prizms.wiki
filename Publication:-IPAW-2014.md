@@ -2,7 +2,7 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 * The GitHub project for the work described in the paper is at: https://github.com/tetherless-world/opendap. 
 * Its [wiki](https://github.com/tetherless-world/opendap/wiki) contains a lot of details and working notes. 
 * The data site is hosted at http://opendap.tw.rpi.edu with SPARQL endpoint at http://opendap.tw.rpi.edu/sparql. 
-* The data site is listed [on datahub.io](http://datahub.io/dataset/twc-opendap).
+* The data site is listed [on datahub.io](http://datahub.io/dataset/twc-opendap). The site doesn't expose the page: http://datahub.io/dataset/history/twc-opendap, which shows the weekly updates that Prizms provides.
 
 ### 3.2 A Concrete Basis: Modeling the Structure of the Host System
 
