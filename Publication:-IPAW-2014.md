@@ -13,6 +13,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 * Dataset "**S1**"
     * In version control at [source/opendap-org/opendap/version/svn](https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/opendap/version/svn)
     * XSL to transform the SVN XML log: [source/opendap-org/opendap/src/grddl.xsl](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl)
+    * [Example PROV-O modeling of SVN commits](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-an-svn-commit-modeled-as-prov)
 * Dataset "**S2**"
     * In version control at [source/us/opendap-components](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components)
     * [Access metadata](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/access.ttl#L20) to the Google Spreadsheet.
