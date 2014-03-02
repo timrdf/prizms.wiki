@@ -1,6 +1,4 @@
-This pages provides supplemental details of our IPAW 2014 paper: *Walking into the Future with PROV Pingback: An Application to OPeNDAP using Prizms*.
-
-The GitHub project for the work described in the paper is at: https://github.com/tetherless-world/opendap. Its [wiki](https://github.com/tetherless-world/opendap/wiki) contains a lot of details and working notes.
+This pages provides supplemental details of our IPAW 2014 paper: *Walking into the Future with PROV Pingback: An Application to OPeNDAP using Prizms*. The GitHub project for the work described in the paper is at: https://github.com/tetherless-world/opendap. Its [wiki](https://github.com/tetherless-world/opendap/wiki) contains a lot of details and working notes.
 
 ### 3.2 A Concrete Basis: Modeling the Structure of the Host System
 
