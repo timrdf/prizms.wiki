@@ -2,6 +2,8 @@ The GitHub project for the work described in the paper is at: https://github.com
 
 ### 3.2 A Concrete Basis: Modeling the Structure of the Host System
 
+[Walk through of details](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-analyzing-the-svn-repository) on the wiki.
+
 * Dataset "**S1**"
     * In version control at [source/opendap-org/opendap/version/svn](https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/opendap/version/svn)
 * Dataset "**S2**"
