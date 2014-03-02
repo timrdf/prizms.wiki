@@ -10,15 +10,15 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 
 Details about this section can be found [on the wiki](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-analyzing-the-svn-repository).
 
-* Dataset "**S1**"
+* Dataset "**S1**" ([URI](http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn))
     * In version control at [source/opendap-org/opendap/version/svn](https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/opendap/version/svn)
     * [XSL to transform the SVN XML log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl)
     * [Example PROV-O modeling of SVN commits](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-an-svn-commit-modeled-as-prov)
-* Dataset "**S2**"
+* Dataset "**S2**" ([URI](http://opendap.tw.rpi.edu/source/us/dataset/opendap-components/version/2014-Jan-07))
     * In version control at [source/us/opendap-components](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components)
     * [Access metadata](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/access.ttl#L20) to the Google Spreadsheet.
     * [Transformation parameters](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/version/opendap-components.csv.e1.params.ttl#L79) to convert the spreadsheet into RDF.
-* Dataset "**S3**"
+* Dataset "**S3**" ([URI](http://opendap.tw.rpi.edu/source/us/dataset/opendap-svn-file-hierarchy/version/2014-Jan-20))
     * In version control at [source/us/opendap-svn-file-hierarchy](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy)
     * [SPARQL query](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-svn-file-hierarchy/src/svn-files.rq) to find SVN file paths.
     * [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) was used to analyze the SVN file paths.
