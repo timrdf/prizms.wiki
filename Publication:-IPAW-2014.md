@@ -8,7 +8,7 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 
 ### 2 The State of the Linked PROV Cloud
 
-* lodcloud project's [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov)
+* lodcloud project's [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) will re-gather the query results.
 
 ### 3.1 Prizms’ “SDV” Dataset Organization
 
