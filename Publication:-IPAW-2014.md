@@ -26,7 +26,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 ### 3.4 Prizms Publishes Host System’s prov:has provenance Target
 
 * The custom [publishing trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#wiki-4-publication-triggers) to publish the host system's provenance records is at [source/us/opendap-prov/version/publish.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh).
-    * The placement of this script should align with the host system's configuration parameters `Prov.cr_data_root` `Prov.cr_source_id`, and `Prov.cr_dataset_id`.
+    * The placement of this script should align with the host system's configuration parameters [cr_data_root](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-data-root), [cr_source_id](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-provenance-records-sdv-source-identifier), and [cr_dataset_id](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-provenance-records-sdv-dataset-identifier).
 
 ### 3.5 Prizms Accepts Pingback Pointers
 
