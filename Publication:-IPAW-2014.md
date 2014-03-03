@@ -22,3 +22,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
     * In version control at [source/us/opendap-svn-file-hierarchy](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy)
     * [SPARQL query](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-svn-file-hierarchy/src/svn-files.rq) to find SVN file paths.
     * [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) was used to analyze the SVN file paths.
+
+### 3.5 Prizms Accepts Pingback Pointer
+
+* The implementation for http://opendap.tw.rpi.edu/prov-pingback (intentially not up) is at https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py
