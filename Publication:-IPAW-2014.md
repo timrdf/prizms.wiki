@@ -25,7 +25,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 
 ### 3.4 Prizms Publishes Host System’s prov:has provenance Target
 
-* The custom publishing trigger is at [source/us/opendap-prov/version/publish.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh).
+* The custom publishing trigger to publish the host system's provenance records is at [source/us/opendap-prov/version/publish.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh).
     * The placement of this file should align with the host system's configuration parameters `Prov.cr_data_root` `Prov.cr_source_id`, and `Prov.cr_dataset_id`.
 
 ### 3.5 Prizms Accepts Pingback Pointer
