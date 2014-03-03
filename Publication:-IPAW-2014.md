@@ -9,7 +9,7 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 ### 2 The State of the Linked PROV Cloud
 
 * lodcloud project's [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) will reproduce the term occurrence queries.
-    * The analysis itself occupies 2.9G in a development clone of the [lodcloud project](https://github.com/timrdf/lodcloud), which required some manual intervention. Virtually all of that is the 24 million RDF subject URIs of prov:wasDerivedFrom.
+    * The analysis itself occupies 2.9GB in a development clone of the [lodcloud project](https://github.com/timrdf/lodcloud), which required some manual intervention. Virtually all of the 2.9GB is the 24 million RDF subject URIs of prov:wasDerivedFrom.
     * The initial portion without materializing the subjects was replicated into [version 2014-Mar-03](http://purl.org/twc/lodcloud/source/openlinksw-com/dataset/lod-cloud-cache-ns-prov/version/2014-Mar-03). It contains the counts.
 
 ### 3.1 Prizms’ “SDV” Dataset Organization
