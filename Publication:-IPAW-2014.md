@@ -31,6 +31,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 ### 3.5 Prizms Accepts Pingback Pointer
 
 * The implementation for http://opendap.tw.rpi.edu/prov-pingback (<-- intentionally not up) is at [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py).
+    * Its domain white list is [here](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py#L11).
 
 ### 3.6 Prizms Retrieves, Analyzes, and Rehosts Pingback Pointer
 
