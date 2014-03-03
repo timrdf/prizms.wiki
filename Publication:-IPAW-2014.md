@@ -36,4 +36,6 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 ### 3.6 Prizms Retrieves, Analyzes, and Rehosts Pingback Pointers
 
 * The custom [retrieval trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#wiki-1-retrieval-triggers) that filters away pingbacks is a softlink pointing to [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh).
+    * It deletes the retrieval if it's not RDF [here](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh#L85).
+    * It publishes the retrieval ONLY if it contains PROV [here](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh#L92).
 
