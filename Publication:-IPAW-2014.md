@@ -30,4 +30,4 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 
 ### 3.5 Prizms Accepts Pingback Pointer
 
-* The implementation for http://opendap.tw.rpi.edu/prov-pingback (intentially not up) is at [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py)
+* The implementation for http://opendap.tw.rpi.edu/prov-pingback (<-- intentionally not up) is at [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py)
