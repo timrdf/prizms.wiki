@@ -10,6 +10,7 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 
 * lodcloud project's [source/openlinksw-com/lod-cloud-cache-ns-prov](https://github.com/timrdf/lodcloud/tree/master/data/source/openlinksw-com/lod-cloud-cache-ns-prov) will re-gather the query results.
     * The analysis itself occupies 2.9G in a development clone of the [lodcloud project](https://github.com/timrdf/lodcloud). Virtually all of that is the 24 million RDF subject URIs of prov:wasDerivedFrom.
+    * The initial portion was replicated into [version 2014-Mar-03](http://purl.org/twc/lodcloud/source/openlinksw-com/dataset/lod-cloud-cache-ns-prov/version/2014-Mar-03).
 
 ### 3.1 Prizms’ “SDV” Dataset Organization
 
