@@ -25,7 +25,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 
 ### 3.4 Prizms Publishes Host System’s prov:has provenance Target
 
-* The custom publishing trigger to publish the host system's provenance records is at [source/us/opendap-prov/version/publish.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh).
+* The custom [publishing trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#wiki-4-publication-triggers) to publish the host system's provenance records is at [source/us/opendap-prov/version/publish.sh](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/publish.sh).
     * The placement of this file should align with the host system's configuration parameters `Prov.cr_data_root` `Prov.cr_source_id`, and `Prov.cr_dataset_id`.
 
 ### 3.5 Prizms Accepts Pingback Pointers
@@ -35,5 +35,5 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 
 ### 3.6 Prizms Retrieves, Analyzes, and Rehosts Pingback Pointers
 
-* The custom retrieval trigger that filters away pingbacks is a softlink pointing to [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh).
+* The custom [retrieval trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#wiki-1-retrieval-triggers) that filters away pingbacks is a softlink pointing to [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh).
 
