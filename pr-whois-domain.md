@@ -59,6 +59,8 @@ Punting, due to issues:
 * The responses are irregular and will be difficult to parse fully.
 * Extensive usage restrictions
 
+Handling PLDs:
+
 * https://mxr.mozilla.org/mozilla-central/source/netwerk/dns/effective_tld_names.dat?raw=1
 * A PLD function might be in https://code.google.com/p/ldspider
 
