@@ -62,6 +62,6 @@ Punting, due to issues:
 Handling PLDs:
 
 * a list from mozilla of top level domains: https://mxr.mozilla.org/mozilla-central/source/netwerk/dns/effective_tld_names.dat?raw=1
-* A PLD function might be in https://code.google.com/p/ldspider
+* LDSpider has [getPLD(URI url)](https://code.google.com/p/ldspider/source/browse/trunk/src/main/java/com/ontologycentral/ldspider/tld/TldManager.java#73)
 
 ### What is next
