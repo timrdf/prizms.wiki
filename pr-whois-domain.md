@@ -61,7 +61,7 @@ Punting, due to issues:
 
 Handling PLDs:
 
-* https://mxr.mozilla.org/mozilla-central/source/netwerk/dns/effective_tld_names.dat?raw=1
+* a list from mozilla of top level domains: https://mxr.mozilla.org/mozilla-central/source/netwerk/dns/effective_tld_names.dat?raw=1
 * A PLD function might be in https://code.google.com/p/ldspider
 
 ### What is next
