@@ -28,7 +28,11 @@ This is implemented at:
 * [bin/install.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L1967) to move the .war into webapps directory.
 
 
-`/var/lib/tomcat6/webapps/annotator/WEB-INF/classes/semanteco.properties` contains `cr.directories.data-root=java.io.tmpdir`.
+Circa March 2014, Evan updated the annotator to control where it writes to disk.
+
+e.g. `/var/lib/tomcat6/webapps/annotator/WEB-INF/classes/semanteco.properties` contains `cr.directories.data-root=java.io.tmpdir` which is probably `/tmp/tomcat6-tmp/`.
+* /tmp/tomcat6-tmp/tw-rpi-edu/countries/version/2014-02-26/countrylist.csv
+* /var/lib/tomcat6/webapps/annotator/RDF-data
 
 
 ### What is next
