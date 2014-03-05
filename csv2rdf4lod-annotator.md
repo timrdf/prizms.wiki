@@ -27,4 +27,8 @@ This is implemented at:
 * [bin/install/prizms-dependency-repos.sh](https://github.com/timrdf/prizms/blob/master/bin/install/prizms-dependency-repos.sh#L43) to retrieve the zipped .war.
 * [bin/install.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh#L1967) to move the .war into webapps directory.
 
+
+`/var/lib/tomcat6/webapps/annotator/WEB-INF/classes/semanteco.properties` contains `cr.directories.data-root=java.io.tmpdir`.
+
+
 ### What is next
