@@ -1,3 +1,5 @@
+Prizms wants to describes what tools it stitches together, but needs good URIs for them.
+
 * http://semanticweb.org/wiki/Tools
 * http://www.mkbergman.com/sweet-tools/
     * https://github.com/timrdf/lodcloud/tree/master/data/source/mkbergman-com
