@@ -50,3 +50,12 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
     * It deletes the retrieval if it's not RDF [here](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh#L85).
     * It publishes the retrieval ONLY if it contains PROV [here](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh#L92).
 
+### Glossary
+
+* XML - eXtensible Markup Language. http://www.w3.org/XML/
+* URI - Uniform Resource Identifier. http://en.wikipedia.org/wiki/Uniform_resource_identifier
+* URL - Uniform Resource Locator. http://en.wikipedia.org/wiki/Uniform_resource_locator
+* HTTP - Hypertext Transfer Protocol. http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
+* RDF - Resource Description Framework. http://www.w3.org/TR/REC-rdf-syntax/
+* PROV-O - The PROVenance interchange Ontology. http://www.w3.org/TR/prov-o/
+* XSLT - XSL Transformations http://www.w3.org/TR/xslt
