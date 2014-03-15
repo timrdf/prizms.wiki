@@ -55,6 +55,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 * CKAN - Comprehensive Knowledge Archive Network. http://ckan.org
 * DCAT - Data Catalog Vocabulary. http://www.w3.org/TR/vocab-dcat/
 * DOAP - Description of a Project. http://en.wikipedia.org/wiki/DOAP
+* HTML - HyperText Markup Language. http://en.wikipedia.org/wiki/HTML
 * HTTP - Hypertext Transfer Protocol. http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
 * LiDAR - Light Detection and Ranging. http://oceanservice.noaa.gov/facts/lidar.html
 * RDF - Resource Description Framework. http://www.w3.org/TR/REC-rdf-syntax/
