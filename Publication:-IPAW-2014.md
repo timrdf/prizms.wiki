@@ -52,13 +52,18 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 
 ### Glossary
 
+* CKAN - Comprehensive Knowledge Archive Network. http://ckan.org
+* DCAT - Data Catalog Vocabulary. http://www.w3.org/TR/vocab-dcat/
+* DOAP - Description of a Project. http://en.wikipedia.org/wiki/DOAP
 * HTTP - Hypertext Transfer Protocol. http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
 * LiDAR - Light Detection and Ranging. http://oceanservice.noaa.gov/facts/lidar.html
 * RDF - Resource Description Framework. http://www.w3.org/TR/REC-rdf-syntax/
 * SPARQL - SPARQL Query Language for RDF. http://www.w3.org/TR/sparql11-overview/
+* SVN - Subversion. http://svnbook.red-bean.com/
 * PROV-O - The PROVenance interchange Ontology. http://www.w3.org/TR/prov-o/
 * URI - Uniform Resource Identifier. http://en.wikipedia.org/wiki/Uniform_resource_identifier
 * URL - Uniform Resource Locator. http://en.wikipedia.org/wiki/Uniform_resource_locator
 * USGS - United States Geological Survey. http://www.usgs.gov/
+* VoID - Vocabulary of Interlinked Data. http://www.w3.org/TR/void/
 * XML - eXtensible Markup Language. http://www.w3.org/XML/
 * XSLT - XSL Transformations http://www.w3.org/TR/xslt
