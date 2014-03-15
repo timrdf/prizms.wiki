@@ -53,6 +53,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 ### Glossary
 
 * HTTP - Hypertext Transfer Protocol. http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
+* LiDAR - Light Detection and Ranging. http://oceanservice.noaa.gov/facts/lidar.html
 * RDF - Resource Description Framework. http://www.w3.org/TR/REC-rdf-syntax/
 * PROV-O - The PROVenance interchange Ontology. http://www.w3.org/TR/prov-o/
 * URI - Uniform Resource Identifier. http://en.wikipedia.org/wiki/Uniform_resource_identifier
