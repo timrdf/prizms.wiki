@@ -35,5 +35,20 @@ e.g. `/var/lib/tomcat6/webapps/annotator/WEB-INF/classes/semanteco.properties` c
 * /tmp/tomcat6-tmp/tw-rpi-edu/countries/version/2014-02-26/countrylist.csv
 * /var/lib/tomcat6/webapps/annotator/RDF-data
 
+#### March 2014
+
+(Evan)
+
+I spent the majority of my time this week getting integration tests with Sonar analysis up and running for the Annotator, which I'm glad to report are running both on my local dev machine (Mac) and our continuous integration server on orion (Linux). I've written some preliminary documentation on running and writing tests on the Annotator's wiki pages on Github [1]. When you write a test and commit it to the develop branch, it will automatically be built by our Jenkins continuous integration server [2] and the analysis of the results will be made available via our Sonar instance [3]. You can use Sonar to identify areas where we are missing code coverage and either devise tests to cover them or identify them as possible places to remove dead code. Ideally, I think this is a task that we should accomplish before the summer internships start so that we have a somewhat robust, clean solution that people can build off of. Please feel free to assist in documenting or pointing out where you have issues. The more people who poke it with a stick, the better, because it will help us identify weaknesses in the design and make the software more robust.
+
+Thanks,
+Evan
+
+P.S. Note to Tim: This is all on the develop branch, not prizms-support. If you want the latest and greatest you should always be able to merge develop into prizms-support and push it back to Github. Jenkins will pick up on the change and rebuild that branch and make it available at the URL you already have in your Prizms script.
+
+[1] https://github.com/ewpatton/semanteco-annotator/wiki/Development---Writing-and-Running-Annotator-Integration-Tests
+[2] https://orion.tw.rpi.edu/jenkins/job/semanteco-annotator-devel/
+[3] https://orion.tw.rpi.edu/sonar/dashboard/index/482?did=1
+
 
 ### What is next
