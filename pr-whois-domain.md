@@ -66,7 +66,7 @@ Handling PLDs:
 * Explosion of gTLD in 2014: http://todlock.com/introduction-to-the-new-gtlds-generic-top-level-domain-names/
 
 ```
-$ curl -O http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz
+$ curl -LO http://opendap.tw.rpi.edu/source/us/file/cr-full-dump/version/latest/conversion/us-cr-full-dump-latest.ttl.gz
 $ mkdir us-cr-full-dump-latest && cd us-cr-full-dump-latest
 $ uri-nodes.sh ../us-cr-full-dump-latest.ttl.gz | java edu.rpi.tw.string.uri.TldManager +@ > counts.csv 2> errors.txt
 
