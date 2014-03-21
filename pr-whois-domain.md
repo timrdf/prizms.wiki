@@ -95,3 +95,5 @@ $ wc -l rpi.edu
 ```
 
 ### What is next
+
+* PLDs are used a lot to evaluate the [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge) crawls.
