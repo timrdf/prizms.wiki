@@ -65,4 +65,33 @@ Handling PLDs:
 * LDSpider has [getPLD(URI url)](https://code.google.com/p/ldspider/source/browse/trunk/src/main/java/com/ontologycentral/ldspider/tld/TldManager.java#73)
 * Explosion of gTLD in 2014: http://todlock.com/introduction-to-the-new-gtlds-generic-top-level-domain-names/
 
+```
+$ curl -O http://provenanceweb.org/source/provenanceweb/file/opendap-disneyland/version/2014-Mar-03/conversion/provenanceweb-opendap-disneyland-2014-Mar-03.ttl.gz
+$ mkdir us-cr-full-dump-latest && cd us-cr-full-dump-latest
+$ uri-nodes.sh ../us-cr-full-dump-latest.ttl.gz | java edu.rpi.tw.string.uri.TldManager +@ > counts.csv 2> errors.txt
+
+$ cat counts.csv | sort -u -k 2 -n -r
+rpi.edu 1473707
+null 97134
+nohost 61920
+purl.org 33288
+w3.org 119
+provenanceweb.org 103
+openlinksw.com 99
+inference-web.org 48
+usefulinc.com 25
+xmlns.com 18
+rdfs.org 17
+semanticdesktop.org 11
+openprovenance.org 7
+data.gov.uk 5
+uni-leipzig.org 4
+rfc-editor.org 3
+ivan-herman.net 2
+ietf.org 1
+
+$ wc -l rpi.edu 
+ 9787118 rpi.edu
+```
+
 ### What is next
