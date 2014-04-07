@@ -8,4 +8,4 @@ port 5001, configuration is in settings.json
 
 https://gist.github.com/alangrafu/9241581
 
-dependencies: flask, jinja and sparqlwrapper
+dependencies: pip, virtualenv, flask, jinja and sparqlwrapper
