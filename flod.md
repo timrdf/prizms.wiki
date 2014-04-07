@@ -1,3 +1,9 @@
+### April 2014
+
+`bash < <(curl -skL http://lodspeakr.org/flod)`
+
+### Jan 2014
+
 ```
 git clone https://github.com/alangrafu/flod.git
 cd flod
