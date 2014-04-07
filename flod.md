@@ -1,7 +1,5 @@
 ### April 2014
 
-`bash < <(curl -skL http://lodspeakr.org/flod)`
-
 ```
 $ bash < <(curl -skL http://lodspeakr.org/flod)
 Initialized empty Git repository in /home/lebot/TEMP/flod/.git/
