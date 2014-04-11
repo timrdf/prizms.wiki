@@ -7,5 +7,5 @@ Similar visual technique:
 
 Related work:
 
-* Mendes and Sheth Complex Queries for Hypothesis Validation on the Web poster biomedweb2007
+* Mendes and Sheth [Complex Queries for Hypothesis Validation on the Web poster](http://knoesis.wright.edu/students/pablo/download/BiomedWeb2007-CuebeePoster-Print.pdf) biomedweb2007
 * Russel and Smart NITELIGHT: A graphical editor for SPARQL queries. poster 2008.
