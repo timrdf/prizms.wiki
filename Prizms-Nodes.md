@@ -17,6 +17,8 @@ The following version control repositories are used to deploy Prizms nodes:
 * (Oct 2012 - **present**) [timrdf/provenanceweb](https://github.com/timrdf/provenanceweb) at http://provenanceweb.tw.rpi.edu. ([Using Prizms notes](https://github.com/timrdf/provenanceweb/wiki/Using-Prizms))
 * (Jun 2012 - Jan 2013) [jimmccusker/twc-healthdata](https://github.com/jimmccusker/twc-healthdata) at http://healthdata.tw.rpi.edu ([Pre-Prizms infrastructure notes](https://github.com/jimmccusker/twc-healthdata/wiki/VM-Installation-Notes))
 
+Listing on datahub.io:
+
 * The [prizms datahub group](http://datahub.io/group/prizms) should also be listing the deployed Prizms, but group management has become difficult in the new CKAN UI. Prizms nodes use this group to find other Prizms nodes to connect with. 
 * Prizms nodes tag themselves with "[prizms](http://datahub.io/dataset?tags=prizms)" when they list themselves on datahub.io.
 
