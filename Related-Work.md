@@ -14,3 +14,4 @@
 * http://challenges.2014.eswc-conferences.org/index.php/SemPub
 * http://dataprotocols.org/data-packages/
 * Open Semantic Framework is an integrated software stack that combines external open source components with specific enhancements developed by Structured Dynamics. It is a complete foundation to bring semantic technology capabilities to the enterprise. ([wiki](http://wiki.opensemanticframework.org))
+* http://answers.semanticweb.com/questions/9983/wamp-like-package-with-a-triple-store-and-sparql-endpoint
