@@ -50,6 +50,12 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
     * It deletes the retrieval if it's not RDF [here](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh#L85).
     * It publishes the retrieval ONLY if it contains PROV [here](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh#L92).
 
+### 4 Discussion
+
+(thanks to the reviewer for the suggestion to consider Twitter as a medium for pingbacks).
+
+Twitter's [retweet](https://support.twitter.com/articles/20169873-retweeting-another-person-s-tweet) format is `RT @<cited-user-name>`
+
 ### Glossary
 
 * CKAN - Comprehensive Knowledge Archive Network. http://ckan.org
