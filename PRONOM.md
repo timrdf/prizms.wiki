@@ -169,6 +169,8 @@ http://www.semanticdesktop.org/ontologies/nfo/
 
 (Enhancement parameters for the full GUI-based CSV are in `lebot-rpi-edu/data-gov-copies/`, which were taken from the original `domain_instances/tw-data-gov/boulder-svn-on-boulder-datagov/source/lebot-rpi-edu/boulder-datagov-droid/version/2012-Nov-28`)
 
+We use [BTE](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) vocabulary for file extension.
+
 ```
 <http://logd.tw.rpi.edu/source/lebot-rpi-edu/dataset/boulder-datagov-droid/version/2012-Nov-28/412846>
    rdfs:label "412846" ;
