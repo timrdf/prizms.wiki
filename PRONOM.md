@@ -4,6 +4,8 @@ DROID has a [github](http://digital-preservation.github.com/droid/), [Google Gro
 
 PRONOM has a draft [RDFS schema](http://test.linkeddatapronom.nationalarchives.gov.uk/vocabulary/pronom-vocabulary.htm) and [SPARQL endpoint](http://test.linkeddatapronom.nationalarchives.gov.uk/sparql/endpoint.php).
 
+As a result of a lot of the work described below, we now host URIs for every file format that PRONOM offers, plus those from IANA and from a few other sources, at http://provenanceweb.org/instances/dcterms:FileFormat.
+
 ## Descriptions of file formats:
 
 When the DROID output uses format identifier `263`, the page source of http://www.nationalarchives.gov.uk/pronom/fmt/263 contains the form data that can used to obtain XML or CSV descriptions of the format:
