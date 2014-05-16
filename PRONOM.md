@@ -77,6 +77,8 @@ They are now all gathered at `utilities/droid/source/nationalarchives-gov-uk/pro
 
 ## Running DROID from the command line
 
+([cr-droid.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-droid.sh) wraps this functionality.)
+
 The GUI tosses a lot of java exceptions that prevent DROID from profiling the files. Hopefully the command line interface will circumvent these issues. Fortunately, the GUI gives documentation on how to do that. According to [Ross Spencer](https://groups.google.com/forum/?fromgroups=#!topic/droid-list/9n8kpJoWxzU), *"The best way to access help about how to use the command line is from the DROID GUI navigating to: `Help -> Help -> Profiling your files -> Command line control`."*
 
 The documentation doesn't make it obvious where the executable is. It is (from [the zip](https://github.com/downloads/digital-preservation/droid/droid-binary-6.1-bin.zip) mentioned [here](http://digital-preservation.github.com/droid/)):
