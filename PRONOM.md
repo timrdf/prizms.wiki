@@ -167,7 +167,7 @@ pronom:Droid/6.1 a prov:Agent .
 
 http://www.semanticdesktop.org/ontologies/nfo/
 
-(TODO: revisit `domain_instances/tw-data-gov/boulder-svn-on-boulder-datagov/source/lebot-rpi-edu/boulder-datagov-droid/version/2012-Nov-28`)
+(Enhancement parameters for the full GUI-based CSV are in `lebot-rpi-edu/data-gov-copies/`, which were taken from the original `domain_instances/tw-data-gov/boulder-svn-on-boulder-datagov/source/lebot-rpi-edu/boulder-datagov-droid/version/2012-Nov-28`)
 
 ```
 <http://logd.tw.rpi.edu/source/lebot-rpi-edu/dataset/boulder-datagov-droid/version/2012-Nov-28/412846>
