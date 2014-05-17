@@ -1,4 +1,4 @@
-This pages provides supplemental details of our [IPAW 2014](http://provenanceweek.dlr.de/ipaw/call-participation/) paper: *Walking into the Future with PROV Pingback: An Application to OPeNDAP using Prizms*. 
+This pages provides supplemental details of our [IPAW 2014](http://provenanceweek.dlr.de/ipaw/call-participation/) paper: *[Walking into the Future with PROV Pingback: An Application to OPeNDAP using Prizms](https://github.com/timrdf/prizms/blob/master/doc/papers/lebo2014pingback.pdf?raw=true)*. 
 * The GitHub project for the work described in the paper is at https://github.com/tetherless-world/opendap. 
 * Its [wiki](https://github.com/tetherless-world/opendap/wiki) contains a lot of details and working notes, including:
     * [Disneyland use case](https://github.com/tetherless-world/opendap/wiki/Use-case:-Disneyland)
