@@ -32,6 +32,19 @@ To run FLOD, run:
 -----------------------------
 ```
 
+Tried proxy pass:
+
+```
+  ProxyPass /flod http://localhost:5001
+  ProxyPassReverse /flod http://localhost:5001
+  <Location /flod>
+          Order allow,deny
+          allow from all
+          ProxyHTMLURLMap http://localhost:5001/ /
+          SetOutputFilter proxy-html
+  </Location>
+```
+
 ### Jan 2014
 
 ```
