@@ -78,3 +78,5 @@ Twitter's [retweet](https://support.twitter.com/articles/20169873-retweeting-ano
 * VoID - Vocabulary of Interlinked Data. http://www.w3.org/TR/void/
 * XML - eXtensible Markup Language. http://www.w3.org/XML/
 * XSLT - XSL Transformations http://www.w3.org/TR/xslt
+
+(this page's bitly: http://bit.ly/lebo-ipaw-2014)
