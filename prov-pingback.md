@@ -9,6 +9,8 @@ This page describes how [Prizms](https://github.com/timrdf/prizms/wiki) implemen
 
 #### Invoking prov-pingback service
 
+As the "production user":
+
 ```
 cd && python ~/opt/prizms/src/python/prov-pingback.py \
 --host 192.168.1.62 \
