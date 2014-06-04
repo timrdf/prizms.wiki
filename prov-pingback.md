@@ -7,6 +7,10 @@
 
 This page describes how [Prizms](https://github.com/timrdf/prizms/wiki) implements the *W3C PROV Provenance Access and Query* [pingback feature](http://www.w3.org/TR/prov-aq/#provenance-pingback).
 
+#### Invoking prov-pingback service
+
+```
+python prov-pingback.py --host 192.168.1.62 --port 9412 --cr-base-uri=http://opendap.tw.rpi.edu --cr-conversion-root=/home/prizms/prizms/opendap/data/source
 #### Implementation
 
 Implemented with [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py), using [Flask](http://flask.pocoo.org/).
