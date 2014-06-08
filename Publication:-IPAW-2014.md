@@ -60,6 +60,11 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 
 Twitter's [retweet](https://support.twitter.com/articles/20169873-retweeting-another-person-s-tweet) format is `RT @<cited-user-name> <quotation>`. It would be cool to invent the pingback convention `PB @<cited-user-name>+ <cited-users-upstream-antecedent-URL> <downstream-derivation-URL>`.
 
+Examples:
+* [A fix to software in response to a tweet about its use](https://twitter.com/timrdf/status/473798422638899200)
+* [Notifying a Linked Data publisher that their triple store was analyzed by an accepted paper](https://twitter.com/timrdf/status/473178081294053377)
+* [Notifying the PROV-AQ authors about a paper implementing PROV Pingback](https://twitter.com/timrdf/status/467760459517808640)
+
 ### Glossary
 
 * CKAN - Comprehensive Knowledge Archive Network. http://ckan.org
