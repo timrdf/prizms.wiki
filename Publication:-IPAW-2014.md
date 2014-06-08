@@ -58,7 +58,11 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 
 (thanks to the reviewer for the suggestion to consider Twitter as a medium for pingbacks).
 
-Twitter's [retweet](https://support.twitter.com/articles/20169873-retweeting-another-person-s-tweet) format is `RT @<cited-user-name> <quotation>`. It would be cool to invent the pingback convention `PB @<cited-user-name>+ <cited-users-upstream-antecedent-URL> <downstream-derivation-URL>`.
+Twitter's [retweet](https://support.twitter.com/articles/20169873-retweeting-another-person-s-tweet) format is `RT @<cited-user-name> <quotation>`. It would be cool to invent the pingback convention that would be something like:
+
+```
+PB @<cited-user-name>+ <cited-users-upstream-antecedent-URL> <downstream-derivation-URL>
+```
 
 Examples:
 * [A fix to software in response to a tweet about its use](https://twitter.com/timrdf/status/473798422638899200)
