@@ -68,6 +68,7 @@ Examples:
 * [A fix to software in response to a tweet about its use](https://twitter.com/timrdf/status/473798422638899200)
 * [Notifying a Linked Data publisher that their triple store was analyzed by an accepted paper](https://twitter.com/timrdf/status/473178081294053377)
 * [Notifying the PROV-AQ authors about a paper implementing PROV Pingback](https://twitter.com/timrdf/status/467760459517808640)
+* TODO: PB the fact that prefix.cc/bk extended PROV. Find out, see that it's an ontology extension of an ontology in LOV, tell them, and get it to appear at http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html
 
 ### Glossary
 
