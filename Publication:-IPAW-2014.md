@@ -69,6 +69,7 @@ Examples:
 * [Notifying a Linked Data publisher that their triple store was analyzed by an accepted paper](https://twitter.com/timrdf/status/473178081294053377)
 * [Notifying the PROV-AQ authors about a paper implementing PROV Pingback](https://twitter.com/timrdf/status/467760459517808640)
 * TODO: PB the fact that http://prefix.cc/bk extended PROV. Find out, see that it's an ontology extension of an ontology in LOV, tell them, and get it to appear at http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html
+* [Telling the http://git2prov.org authors that we're rehosting their service](https://twitter.com/timrdf/status/475935385869369344)
 
 ### Glossary
 
