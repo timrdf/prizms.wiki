@@ -89,4 +89,4 @@ Examples:
 * XML - eXtensible Markup Language. http://www.w3.org/XML/
 * XSLT - XSL Transformations http://www.w3.org/TR/xslt
 
-(this page's bitly: http://bit.ly/lebo-ipaw-2014)
+(this page's bitly: http://bit.ly/lebo-ipaw-2014, http://bit.ly/prov-pingback-via-twitter)
