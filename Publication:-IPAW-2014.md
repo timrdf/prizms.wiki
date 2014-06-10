@@ -49,6 +49,8 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
 * The implementation for http://opendap.tw.rpi.edu/prov-pingback (<-- intentionally not up) is at [prov-pingback.py](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py).
     * Its domain white list is [here](https://github.com/timrdf/prizms/blob/master/src/python/prov-pingback.py#L11).
 
+(git proxy to track who accesses the repositories, e.g. http://gitprov.org/clone/https://github.com/provbench/ProvenanceCaptureDisparaties).
+
 ### 3.6 Prizms Retrieves, Analyzes, and Rehosts Pingback Pointers
 
 * The custom [retrieval trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#wiki-1-retrieval-triggers) that filters away pingbacks is a softlink pointing to [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh).
