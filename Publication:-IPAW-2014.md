@@ -79,7 +79,7 @@ Examples:
 
 * Q: What about looking for extensions of PROV in your search?
    * A(online): Yes, this needs to be done. Against */sparql not just on datahub.io listings or in OpenLink's LODCache.
-   * A(offline): How to find all extensions of PROV? The listed at http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html only grows when someone manually submits to the curators, who manually include it. It automatically includes any vocab that a listed vocab uses, but that's the *wrong direction* when trying to find *extensions*.
+   * A(offline): How to find all extensions of PROV? Those listed at http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html only grows when someone manually submits to the curators, who manually include it. It automatically includes any vocab that a listed vocab uses, but that's the *wrong direction* when trying to find *extensions*.
 * Q: Security issues
     * A(online): I too am scared to death. Some good work to do here. Centers around the fact that you're retrieving any URL that someone gives you via pingback.
 * Q: OPeNDAP is awesome, but what about the larger workflow that a user goes about to do their job? (OPeNDAP is just the query selection, something inevitably gets computed later).
