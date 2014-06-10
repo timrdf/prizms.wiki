@@ -83,6 +83,7 @@ Examples:
 * Q: What about security issues?
     * A(online): I scared to death of the potential for abuse of pingback. Some good work to do here. Centers around the fact that you're retrieving any URL that someone gives you via pingback. I don't keep the service up because of this risk.
 * Q: OPeNDAP is awesome, but what about the larger workflow that a user goes about to do their job? (OPeNDAP is just the query selection, something inevitably gets computed later).
+    * A(online): I'm not aware of the abstract workflow that a typical OPeNDAP user goes through, but if I were to tackle it to support them with a more complete provenance-enabled system, I would start with my abstract workflow and data organization paradigm called "Situated Computation" (of which [SDV Organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization) is one part). The advantage here is flexibility for the user to do that they need, but with some underlying version control, some methodological structure, and "Linked [meta]Data + PROV" "for free" from the [Prizms](https://github.com/timrdf/prizms/wiki) Linked Data publishing platform.
 
 ### Glossary
 
