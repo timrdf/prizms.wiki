@@ -81,6 +81,8 @@ Examples:
 
 ### Questions at Talk
 
+([Notes for the event](https://github.com/timrdf/provenanceweb/wiki/IPAW-2014))
+
 * Q: What about looking for extensions of PROV in your search? Most application use extensions, not PROV directly...
    * A(online): Yes, this needs to be done. Against */sparql not just on datahub.io listings or in OpenLink's LODCache.
    * A(offline): How to find all extensions of PROV? Those listed at http://lov.okfn.org/dataset/lov/details/vocabulary_prov.html only grows when someone manually submits to the curators, who manually include it. It automatically includes any vocab that a listed vocab uses, but that's the *wrong direction* when trying to find *extensions*.
