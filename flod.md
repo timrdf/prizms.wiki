@@ -1,3 +1,7 @@
+### June 2014
+
+Add "rootPrefix": "foo", in components/settings.json
+
 ### April 2014
 
 ```
