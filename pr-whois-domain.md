@@ -65,6 +65,8 @@ Handling PLDs:
 * a list from mozilla of top level domains: https://mxr.mozilla.org/mozilla-central/source/netwerk/dns/effective_tld_names.dat?raw=1
 * LDSpider has [getPLD(URI url)](https://code.google.com/p/ldspider/source/browse/trunk/src/main/java/com/ontologycentral/ldspider/tld/TldManager.java#73)
 * Explosion of gTLD in 2014: http://todlock.com/introduction-to-the-new-gtlds-generic-top-level-domain-names/
+* [Graph Structure in the Web –
+Aggregated by Pay-Level Domain](http://www.sheridanprinting.com/14-websci4chRV610jmp/docs/p119.pdf)
 
 ```
 $ curl -LO http://opendap.tw.rpi.edu/source/us/file/cr-full-dump/version/latest/conversion/us-cr-full-dump-latest.ttl.gz
