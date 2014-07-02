@@ -36,3 +36,7 @@ Prizms strives for universal replicability (by oneself) and reproducibility (by 
    doap:location <git@github.com:tetherless-world/hub.git>;
 .
 ````
+
+### What is next
+
+* [cr-pingback](https://github.com/timrdf/csv2rdf4lod-automation/wiki/cr-pingback)
