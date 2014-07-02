@@ -2,6 +2,18 @@
 
 Add "rootPrefix": "foo", in components/settings.json
 
+commented out lodspeakr in /var/www/.htaccess:
+
+```
+#RewriteRule ^$ lodspeakr/index.php [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{SCRIPT_FILENAME} !.*/index.php$
+
+#RewriteRule ^(.+)$ lodspeakr/index.php?q=$1 [L]
+```
+
 ### April 2014
 
 ```
