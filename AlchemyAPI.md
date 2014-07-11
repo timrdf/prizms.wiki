@@ -130,7 +130,7 @@ The modeling above is straight forward, but could be improved with:
                <http://yago-knowledge.org/resource/Small_business> .
 ```
 
-See http://www.alchemyapi.com/api/concept/textc.html for how to call the RESTful interface. For example, the string `The City by the Bay; Fog City; San Fran; Frisco; The City that Knows How ; Baghdad by the Bay ; The Paris of the West` from [DBPedia's San Francisco page](http://live.dbpedia.org/page/San_Francisco) would be analyzed by calling http://access.alchemyapi.com/calls/text/TextGetRankedConcepts with parameters `apikey`, `url`, and `outputMode`:
+See http://www.alchemyapi.com/api/concept/textc.html for how to call the RESTful interface. For example, the string `The City by the Bay; Fog City; San Fran; Frisco; The City that Knows How ; Baghdad by the Bay ; The Paris of the West` from [DBPedia's San Francisco page](http://live.dbpedia.org/page/San_Francisco) would be analyzed by calling http://access.alchemyapi.com/calls/text/TextGetRankedConcepts with parameters `apikey`, `url`, and `outputMode` (as [here](https://github.com/timrdf/lodcloud/blob/master/data/source/alchemyapi-com/api-TextGetRankedConcepts/version/2014-Jul-11/retrieve.sh)):
 
 ```
 curl -d '' "http://access.alchemyapi.com/calls/text/TextGetRankedConcepts?apikey=$X_ALCHEMY_API_Key&text=The%20City%20by%20the%20Bay%3b%20Fog%20City%3b%20San%20Fran%3b%20Frisco%3b%20The%20City%20that%20Knows%20How%20%3b%20Baghdad%20by%20the%20Bay%20%3b%20The%20Paris%20of%20the%20West&url=http%3A%2F%2Flive.dbpedia.org%2Fpage%2FSan_Francisco&outputMode=rdf"
