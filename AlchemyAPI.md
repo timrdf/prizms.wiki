@@ -7,7 +7,7 @@ http://www.alchemyapi.com provides some really nice NLP descriptions of flat tex
 
 ### CategoryExtraction
 
-The <strike>http://www.alchemyapi.com/api/text-categorization/</strike>http://www.alchemyapi.com/api/categ service can categorize the entire text.
+The http://www.alchemyapi.com/api/text-categorization/ service can categorize the entire text.
 
 ```
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
