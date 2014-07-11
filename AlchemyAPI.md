@@ -1,5 +1,6 @@
 http://www.alchemyapi.com provides some really nice NLP descriptions of flat text.
 
+* [REST API](http://www.alchemyapi.com/api/calling-the-api/)
 * [SDKs](http://www.alchemyapi.com/developers/sdks/)
 
 @prefix [aapi](http://prefix.cc/aapi) <<http://rdf.alchemyapi.com/rdf/v1/s/aapi-schema>> .
