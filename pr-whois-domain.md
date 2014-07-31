@@ -67,6 +67,7 @@ Handling PLDs:
 * Explosion of gTLD in 2014: http://todlock.com/introduction-to-the-new-gtlds-generic-top-level-domain-names/
 * [Graph Structure in the Web –
 Aggregated by Pay-Level Domain](http://www.sheridanprinting.com/14-websci4chRV610jmp/docs/p119.pdf)
+* Dyldo 2012 [paper](http://events.linkeddata.org/ldow2012/papers/ldow2012-paper-14.pdf) [slides](http://events.linkeddata.org/ldow2012/slides/ldow2012-slides-14.pdf)
 
 ```
 $ curl -LO http://opendap.tw.rpi.edu/source/us/file/cr-full-dump/version/latest/conversion/us-cr-full-dump-latest.ttl.gz
