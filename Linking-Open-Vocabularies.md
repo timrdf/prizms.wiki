@@ -17,3 +17,8 @@ WHERE{
 }  
 ORDER BY ?v ?p
 ```
+
+### Essential core for their model
+
+http://lov.okfn.org/dataset/lov/lov#LOV is the top-level voaf:VocabularySpace.
+Instances of voaf:VocbularySpace have dcterms:hasPart of either other voaf:VocabularySpace or "bottoms out" at the external URIs for voaf:Vocabulary.
