@@ -2,7 +2,7 @@ The [DROID (Digital Record and Object Identification)](http://digital-preservati
 
 DROID has a [github](http://digital-preservation.github.com/droid/), [Google Group](https://groups.google.com/forum/?fromgroups#!forum/droid-list), and [Wikipedia section](http://en.wikipedia.org/wiki/PRONOM_technical_registry#DROID).
 
-PRONOM has a draft [RDFS schema](http://test.linkeddatapronom.nationalarchives.gov.uk/vocabulary/pronom-vocabulary.htm) and [SPARQL endpoint](http://test.linkeddatapronom.nationalarchives.gov.uk/sparql/endpoint.php).
+PRONOM has a draft [RDFS schema](http://test.linkeddatapronom.nationalarchives.gov.uk/vocabulary/pronom-vocabulary.htm) and [SPARQL endpoint](http://test.linkeddatapronom.nationalarchives.gov.uk/sparql/endpoint.php). (discussed [here](http://labs.nationalarchives.gov.uk/wordpress/index.php/2011/01/linked-data-and-pronom/))
 
 As a result of a lot of the work described below, we now host URIs for every file format that PRONOM offers, plus those from IANA and from a few other sources, at http://provenanceweb.org/instances/dcterms:FileFormat.
 
