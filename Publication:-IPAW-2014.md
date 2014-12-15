@@ -4,6 +4,21 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 
 ([paper pdf](https://github.com/timrdf/prizms/blob/master/doc/papers/lebo2014pingback.pdf?raw=true), [talk slides](https://github.com/tetherless-world/opendap/blob/master/doc/presentations/2014.06.10_lebo_prov-pingback_ipaw.odp))
 
+
+```
+
+@incollection{lebo2014walking,
+	Author = {Lebo, Timothy and West, Patrick and McGuinness, Deborah L.},
+	Booktitle = {Provenance and Annotation of Data and Processes},
+	Editor = {Ludaescher, Bertram and Plale, Beth},
+	Keywords = {Data Integration; Transparency; Provenance Granularity; Derived Abstractions; Provenance of Provenance; Linked Data},
+	Publisher = {Springer Berlin Heidelberg},
+	Series = {Lecture Notes in Computer Science},
+	Title = {Walking into the Future with PROV Pingback: An Application to OPeNDAP using Prizms (in press)},
+	Volume = {7525},
+	Year = {2014}}
+```
+
 * The GitHub project for the work described in the paper is at https://github.com/tetherless-world/opendap. 
 * Its [wiki](https://github.com/tetherless-world/opendap/wiki) contains a lot of details and working notes, including:
     * [Disneyland use case](https://github.com/tetherless-world/opendap/wiki/Use-case:-Disneyland)
