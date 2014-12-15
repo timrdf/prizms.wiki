@@ -15,7 +15,6 @@ This pages provides supplemental details of our [IPAW 2014](http://provenancewee
 	Publisher = {Springer Berlin Heidelberg},
 	Series = {Lecture Notes in Computer Science},
 	Title = {Walking into the Future with PROV Pingback: An Application to OPeNDAP using Prizms (in press)},
-	Volume = {7525},
 	Year = {2014}}
 ```
 
