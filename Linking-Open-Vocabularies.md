@@ -4,6 +4,8 @@ They also maintain a page for each vocabulary. For example, [for PROV-O](http://
 
 LOV expects [some conventions](http://lov.okfn.org/dataset/lov/Recommendations_Vocabulary_Design.pdf) for the vocabularies that they catalog. Believe me, Bernard has bugged me more than once for the vocabularies that I've produced.
 
+They also have a [gooogle community](https://plus.google.com/communities/108509791366293651606?cfem=1).
+
 The LOV SPARQL Endpoint is at http://lov.okfn.org/endpoint/lov. [This query](http://lov.okfn.org/endpoint/lov?query=PREFIX+rdf:%3Chttp://www.w3.org/1999/02/22-rdf-syntax-ns%23%3E%0D%0APREFIX+xsd:%3Chttp://www.w3.org/2001/XMLSchema%23%3E%0D%0APREFIX+dcterms:%3Chttp://purl.org/dc/terms/%3E%0D%0APREFIX+rdfs:%3Chttp://www.w3.org/2000/01/rdf-schema%23%3E%0D%0APREFIX+owl:%3Chttp://www.w3.org/2002/07/owl%23%3E%0D%0APREFIX+skos:%3Chttp://www.w3.org/2004/02/skos/core%23%3E%0D%0APREFIX+foaf:%3Chttp://xmlns.com/foaf/0.1/%3E%0D%0APREFIX+void:%3Chttp://rdfs.org/ns/void%23%3E%0D%0APREFIX+bibo:%3Chttp://purl.org/ontology/bibo/%3E%0D%0APREFIX+vann:%3Chttp://purl.org/vocab/vann/%3E%0D%0APREFIX+voaf:%3Chttp://purl.org/vocommons/voaf%23%3E%0D%0APREFIX+frbr:%3Chttp://purl.org/vocab/frbr/core%23%3E%0D%0APREFIX+lov:%3Chttp://lov.okfn.org/dataset/lov/lov%23%3E%0D%0APREFIX+rev:%3Chttp://purl.org/stuff/rev%23%3E%0D%0A%0D%0ASELECT+DISTINCT+%3Fv+%3Fp%0D%0AWHERE{%0D%0A+++++++++%3Fv++%3Fp++%3Chttp://www.w3.org/ns/prov%23%3E+.%0D%0A+++++++++%3Fv+a+voaf:Vocabulary.%0D%0A%0D%0A}++%0D%0AORDER+BY+%3Fv+%3Fp&format=HTML) will give the vocabularies that extend PROV:
 
 ```
