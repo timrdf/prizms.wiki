@@ -44,7 +44,7 @@ Details about this section can be found [on the wiki](https://github.com/tetherl
     * In version control at [source/opendap-org/opendap/version/svn](https://github.com/tetherless-world/opendap/tree/master/data/source/opendap-org/opendap/version/svn)
     * [XSL to transform the SVN XML log](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl)
     * [Example PROV-O modeling of SVN commits](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#wiki-an-svn-commit-modeled-as-prov)
-    * UPDATE: The SVN XML -> PROV-O transformation has since been incorporated into https://github.com/timrdf/pvcs/wiki, where Git and Mercurial are also handled.
+    * **UPDATE**: The SVN XML -> PROV-O transformation has since been incorporated into https://github.com/timrdf/pvcs/wiki, where Git and Mercurial are also handled.
 * Dataset "**S2**" ([URI](http://opendap.tw.rpi.edu/source/us/dataset/opendap-components/version/2014-Jan-07))
     * In version control at [source/us/opendap-components](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-components)
     * [Access metadata](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-components/access.ttl#L20) to the Google Spreadsheet.
