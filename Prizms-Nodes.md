@@ -1,4 +1,5 @@
 The following version control repositories are used to deploy Prizms nodes:
+* (Mar 2015 - **present**) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at http://datafaqs.tw.rpi.edu ([Adopting Prizms](https://github.com/timrdf/lodcloud/wiki/Adopting-Prizms)).
 * (Jun 2014 - **present**) [nicholasdelrio/rim](https://github.com/nicholasdelrio/rim) at **forthcoming** ([Adopting Prizms](https://github.com/timrdf/rim/wiki/Adopting-Prizms)).
 * (May 2014 - **present**) [tetherless-world/demos](https://github.com/tetherless-world/demos) ([Using Prizms Notes](https://github.com/tetherless-world/demos/wiki/Using-Prizms))
 * (Apr 2014 - **present**) [timrdf/snoozl](https://github.com/timrdf/snoozl) ([Using Prizms Notes](https://github.com/timrdf/snoozl/wiki/Using-Prizms))
