@@ -1,3 +1,5 @@
 Prizms is primarily [a Bash shell script](https://github.com/timrdf/prizms/blob/lucid-lynx/bin/install.sh) that was written to install a myriad linked data tools on the Ubuntu 10 OS during the 2012-2015 timeframe. At some points in that interval, prizms was tweaked to also support CentOS and newer versions of Ubuntu 10.
 
 Starting in March 2015, we can finally grow up to Ubuntu 14, and that will be our primary target for the near future. The [lucid-lynx tag](https://github.com/timrdf/prizms/tree/lucid-lynx) marks the last version for Ubuntu 10; subsequent commits will be oriented to Ubuntu 14. The same is true for [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/tree/lucid-lynx) and [DataFAQs](https://github.com/timrdf/DataFAQs/tree/lucid-lynx), which Prizms comprises. YMMV on other OS's.
+
+See also [[Implementation notes for Prizms installer]]
