@@ -1,7 +1,7 @@
 The following version control repositories are used to deploy Prizms nodes:
 * (Jun 2015 - **present**) [tetherless-world/logd](https://github.com/tetherless-world/logd) at http://logd.tw.rpi.edu ([Using Prizms](https://github.com/tetherless-world/logd/wiki/Using-Prizms)).
 * (Mar 2015 - **present**) [timrdf/lodcloud](https://github.com/timrdf/lodcloud) at http://datafaqs.tw.rpi.edu ([Using Prizms](https://github.com/timrdf/lodcloud/wiki/Using-Prizms)).
-* (Jun 2014 - **present**) [nicholasdelrio/rim](https://github.com/nicholasdelrio/rim) at **forthcoming** ([Adopting Prizms](https://github.com/timrdf/rim/wiki/Adopting-Prizms)).
+* (Jun 2014 - Aug 2014) [nicholasdelrio/rim](https://github.com/nicholasdelrio/rim) at *[retired]* ([Adopting Prizms](https://github.com/timrdf/rim/wiki/Adopting-Prizms)).
 * (May 2014 - **present**) [tetherless-world/demos](https://github.com/tetherless-world/demos) ([Using Prizms Notes](https://github.com/tetherless-world/demos/wiki/Using-Prizms))
 * (Apr 2014 - **present**) [timrdf/snoozl](https://github.com/timrdf/snoozl) ([Using Prizms Notes](https://github.com/timrdf/snoozl/wiki/Using-Prizms))
 * (Feb 2014 - **present**) [tetherless-world/jefferson](https://github.com/tetherless-world/jefferson) at http://jefferson.tw.rpi.edu. ([Using Prizms notes](https://github.com/tetherless-world/jefferson/wiki/Using-Prizms))
