@@ -48,14 +48,17 @@ OR:
 (Note: the syntax highlighting is unintentional, it is meaningless.)
 
 ```
-usage: install.sh [--me <your-URI>] [--my-email <your-email>] [--proj-user <user>] [--repos <code-repo>] 
+usage: install.sh [--me <your-URI>] [--my-email <your-email>] 
+                  [--proj-user <user>] [--proj-home <dir>] [--repos <code-repo>] 
                   [--upstream-ckan <ckan>] [--our-base-uri <uri>] [--our-source-id <source-id>]
-                  [--our-datahub-id]
+                  [--our-datahub-id <datahub-id>]
 
 This script will determine and use the following parameters to install an instance of Prizms:
   (these arguments must be provided in the order listed)
 
  --me             | [optional] the project developer's  URI                              (e.g. http://jsmith.me/foaf#me)
+
+ --as             | [optional] the project developer's user name                         (e.g. jsmith)
 
  --my-email       |            the project developer's  email address                    (e.g. me@jsmith.me)
                   : This email will be used to create an SSH key (if none exists; with your confirmation)
@@ -63,7 +66,9 @@ This script will determine and use the following parameters to install an instan
 
  --proj-user      | the project's                       user name                        (e.g. melagrid)
 
- --repos          | the project's code repository                                        (e.g. git@github.com:jimmccusker/melagrid.git)
+ --proj-home      | the project's                       user directory home              (e.g. /data/home)
+
+ --repos          | the project's code repository                                        (e.g. git@github.com:timrdf/ieeevis.git)
 
  --upstream-ckan  | [optional] the URL of a CKAN from which to pull dataset listings     (e.g. http://data.melagrid.org)
                   : see https://github.com/jimmccusker/twc-healthdata/wiki/Retrieving-CKAN%27s-Dataset-Distribution-Files
