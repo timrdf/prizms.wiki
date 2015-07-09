@@ -4,7 +4,7 @@ Since a prizms instance is already set up, you can copy the `~/prizms/*/.refresh
 
 ```
 cd
-cp ~/prizms/*/.refresh-prizms-installation ~/another.prizms.init
+cp ~/prizms/<existing-prizms-instance>/.refresh-prizms-installation ~/another.prizms.init
 <edit ~/another.prizms.init>
 cd && ./another.prizms.init
 ```
