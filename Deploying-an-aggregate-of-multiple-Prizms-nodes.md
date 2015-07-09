@@ -8,3 +8,5 @@ cp ~/prizms/<existing-prizms-instance>/.refresh-prizms-installation ~/another.pr
 <edit ~/another.prizms.init>
 cd && ./another.prizms.init
 ```
+
+Leave the `--our-base-uri ` to the original namespace, and use [CSV2RDF4LOD_BASE_URI_OVERRIDE](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_BASE_URI_OVERRIDE) to tilt the base uri.
