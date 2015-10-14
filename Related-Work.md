@@ -1,3 +1,4 @@
+* https://dockerizing.github.io/images/
 * http://blog.okfn.org/2013/04/24/frictionless-data-making-it-radically-easier-to-get-stuff-done-with-data/
 * https://medium.com/large-scale-data-processing/d4dc84fd691a
 * http://www.data2semantics.org/about/
