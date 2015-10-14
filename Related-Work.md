@@ -1,3 +1,4 @@
+* http://blog.okfn.org/2013/04/24/frictionless-data-making-it-radically-easier-to-get-stuff-done-with-data/
 * https://medium.com/large-scale-data-processing/d4dc84fd691a
 * http://www.data2semantics.org/about/
 * http://linkedscotland.org/products-and-services became https://github.com/Swirrl/publish_my_data
